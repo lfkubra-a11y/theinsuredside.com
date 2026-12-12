@@ -6,6 +6,8 @@ Independent, buyer-side insurance consulting for construction and energy project
 
 I review construction and energy insurance programmes line by line: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, delay in start-up, operational power and oil and gas programmes, and the insurance clauses of your contracts. I work only for the buyer, and I sit beside you with your broker and insurers until the cover is bound.
 
+Book a 30-minute call: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
 The Insured Side is an independent insurance consultancy for construction and energy projects worldwide. We review insurance requirements, quotes and policy wordings for owners, EPC contractors, sponsors and lenders, show the gaps in plain words, and support you in discussions with your broker and insurers. We are not a broker or an insurer, and we earn nothing on commission.
 
 ## One side of the table.

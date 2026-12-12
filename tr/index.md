@@ -6,6 +6,8 @@ Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafın
 
 İnşaat ve enerji sigorta programlarını satır satır inceliyorum: kredi verenlerin sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, işletmeye geçişte gecikme, santral ile petrol ve gaz işletme programları ve sözleşmelerinizin sigorta maddeleri. Yalnızca alıcı için çalışıyorum ve teminat kesinleşene kadar brokerınız ve sigortacılarınızla görüşmelerde yanınızda oluyorum.
 
+30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
 The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağımsız bir sigorta danışmanlığıdır. İşverenler, EPC yüklenicileri, sponsorlar ve kredi verenler için sigorta şartlarını, teklifleri ve poliçe metinlerini inceler, açıkları sade bir dille gösterir, brokerınız ve sigortacılarınızla görüşmelerde size destek oluruz. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
 
 ## Masanın tek bir tarafı.
