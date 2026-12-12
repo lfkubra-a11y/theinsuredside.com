@@ -1,10 +1,63 @@
-# The Insured Side | Pre-Financial Close Insurance Review for construction and energy projects
+# The Insured Side | Independent insurance advisory for construction, infrastructure and energy
 
-Independent, buyer-side insurance review before financial close: draft policy wordings and broker quotes checked against lenders' requirements and contract obligations, for construction and energy projects worldwide. Not a broker. No commission.
+Independent, buyer-side insurance advisory for construction, infrastructure and energy projects worldwide: policy and broker quote reviews, lender and contract requirements, renewals and claims support. Not a broker. No commission.
 
-For project finance teams and sponsors
+Independent insurance advisory for construction, infrastructure & energy
 
-> Pre-Financial Close Insurance Review
+> Know what your insurance will cover before you rely on it.
+
+I help project owners, contractors and finance teams decide what to fix before they bind cover, start testing, move into operations or notify a loss. I read the policy alongside the contract, lender requirements and project schedule, then tell you what to change first and what to take back to your broker.
+
+- **Will the lender accept the cover we can actually buy?** I separate changes to pursue with insurers from gaps that need a lender decision before close.
+- **Can we start testing without a gap in cover?** I check the testing schedule, phased handover and where construction cover ends and operational cover begins. If the dates don't line up, I flag what needs to change before testing starts.
+- **Are the limits and exclusions right for how this asset actually operates?** I test property damage, business interruption, machinery breakdown, liability and specialty cover against the way the asset runs and what a disruption would mean in practice.
+- **We've had a loss. What do we need to do first?** I help you prioritise notification, preserve the evidence and prepare the questions and documents your broker and loss adjuster will need.
+
+A document comparison can tell you what differs. I tell you which difference matters on your project, what to ask for in writing, and who needs to make the decision.
+
+Discuss your insurance issue: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Free first step: a 30-minute call, or one clause with names and figures removed.
+
+## Services
+
+### Project Finance & Lender Requirements
+
+Lenders' insurance requirements tested against what the market will offer, and the Pre-Financial Close Insurance Review, as a one-off file review or with support through to financial close.
+
+- Lenders' insurance schedules and lender clauses
+- Draft wordings and broker quotes checked against lender and contract requirements
+- Loss payee, non-vitiation, notice of cancellation and insurer security
+
+### Construction & Commissioning Insurance
+
+Cover for the build, from mobilisation through testing to handover.
+
+- CAR/EAR: sums insured, deductibles, LEG defects clauses, maintenance period and natural catastrophe limits
+- DSU/ALOP: indemnity period, time excess and critical items
+- Testing and commissioning, hot testing and the handover to operational cover
+- Insurance obligations in EPC, FIDIC and O&M contracts
+
+### Operational Insurance, Liability & Specialty Risks
+
+Cover for assets in operation and the liabilities around them.
+
+- Property damage and business interruption (PDBI) and machinery breakdown
+- Power, energy, oil, gas and petrochemical programmes
+- Third-party and employers' liability
+- Specialty risks such as serial loss, contingent business interruption and control of well
+- Policy and renewal reviews
+
+### Claims Support
+
+Beside you when something goes wrong, on your side only.
+
+- Claim notification and its deadlines
+- Reading the policy conditions that apply
+- Preparing the claim file
+- Support in discussions with loss adjusters and insurers
+
+## Pre-Financial Close Insurance Review
 
 We compare your draft policy wordings and broker quotes against lender requirements and contract obligations. You receive a prioritised list of coverage gaps, recommended amendments, and questions to resolve with your broker before financial close.
 
@@ -24,11 +77,7 @@ We compare your draft policy wordings and broker quotes against lender requireme
 - **One-off file review:** One set of documents, reviewed once: draft wordings, quotes, lenders' requirements and contract clauses. You receive the written gap report. Fixed scope and fee, agreed upfront.
 - **Advisory through financial close:** We stay with you until close: each new draft and quote round reviewed, broker and lender calls joined, and the final programme checked against the lenders' requirements. Scope and fee agreed upfront.
 
-Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
-
-Independent and buyer-side. Not a broker, not an insurer, no commission.
-
-## Illustrative example: energy project
+### Illustrative example: energy project
 
 | Lender requirement | Draft policy | Finding | Recommended action |
 |---|---|---|---|
@@ -40,7 +89,7 @@ Independent and buyer-side. Not a broker, not an insurer, no commission.
 
 *Fictional example for illustration only. No real project, client or employer.*
 
-The Insured Side is an independent insurance consultancy for construction and energy projects worldwide. We review insurance requirements, quotes and policy wordings for owners, EPC contractors, sponsors and lenders, show the gaps in plain words, and support you in discussions with your broker and insurers. We are not a broker or an insurer, and we earn nothing on commission.
+The Insured Side is an independent insurance advisory for construction, infrastructure and energy projects worldwide. We advise project owners, contractors and finance teams from construction and commissioning through to operations: policy and broker quote reviews, lender and contract requirements, renewals and claims. We are not a broker or an insurer, and we earn nothing on commission.
 
 ## One side of the table.
 
@@ -66,18 +115,6 @@ Please do not send a full policy or financing file in your first message. Start 
 - **PD / MB / BI (Power plant operational cover):** Property damage, machinery breakdown and business interruption for gas, steam, wind, solar and hydro plants.
 - **ENERGY (Oil, gas and petrochemical):** Onshore property damage and business interruption for refineries, gas plants, petrochemical units and terminals.
 - **LENDERS (Lenders' insurance requirements):** Facility agreement insurance schedules, lender clauses and what the market will actually offer.
-
-## Services
-
-- **Lenders' insurance requirements:** Lenders' requirements tested against what the market will offer: limits, deductible caps, DSU basis, loss payee, non-vitiation, waiver of subrogation, notice of cancellation and insurer security.
-- **CAR / EAR programme review:** Sums insured, sub-limits, deductibles, LEG 2 and LEG 3 defects clauses, maintenance period, transit, off-site storage, existing property and natural catastrophe limits, on building, infrastructure and energy projects.
-- **Testing and commissioning gaps:** Hot testing period, cover for existing and second-hand plant, testing deductibles, partial handover, and the handover from construction to operational cover.
-- **DSU / ALOP:** Sum insured basis, indemnity period, time excess, critical items, marine DSU and the link to the CAR policy, checked against the schedule and the financial model.
-- **Contract insurance clauses:** FIDIC and EPC insurance obligations compared with the policy actually placed: who insures what, named parties, waivers and the gaps between them.
-- **Power and turbines:** Gas, steam, wind, solar and hydro plants: property damage, machinery breakdown and business interruption, serial loss clauses, prototype and new technology exclusions, and the OEM warranty interface.
-- **Oil, gas and petrochemical:** Onshore sites, refineries and terminals: property damage and business interruption programmes, contingent BI, process and contamination wording, and specialist covers such as control of well.
-- **Claims support:** Reading the notification and policy conditions with you, preparing the claim position, and supporting you in discussions with loss adjusters and insurers.
-- **Construction and operational liability:** Third-party and employers' liability for construction and operating sites: limits, cross liability, principal's indemnity, sudden and accidental pollution, and how the cover sits with the contract's indemnities.
 
 ## How we work
 
@@ -115,7 +152,7 @@ Worldwide. Construction and energy programmes are usually placed through a local
 
 ### Who is it for?
 
-Project finance teams, sponsors and borrowers, project owners, EPC contractors, and operators of power and oil and gas assets.
+Project owners and sponsors, EPC contractors, project finance teams and lenders' borrowers, and operators of power, energy and infrastructure assets, from construction through to operations.
 
 ### What is free?
 
@@ -123,7 +160,7 @@ A 30-minute call, or written comments within 48 hours on one clause with names a
 
 ### How are you paid?
 
-Never by commission. The scope and fee of a file review or of advisory through close are agreed with you upfront.
+Never by commission. The scope and fee of any paid work, such as a file review, advisory through financial close, a renewal review or claims support, are agreed with you upfront.
 
 ### How do I get in touch?
 

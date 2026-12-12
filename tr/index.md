@@ -1,10 +1,63 @@
-# The Insured Side | İnşaat ve enerji projeleri için finansal kapanış öncesi sigorta incelemesi
+# The Insured Side | İnşaat, altyapı ve enerji için bağımsız sigorta danışmanlığı
 
-Finansal kapanış öncesi bağımsız, alıcı tarafında sigorta incelemesi: taslak poliçe metinleri ve broker teklifleri, kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırılır. Dünya genelinde inşaat ve enerji projeleri. Broker değil. Komisyon yok.
+Dünya genelinde inşaat, altyapı ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: poliçe ve broker teklifi incelemeleri, kredi veren ve sözleşme şartları, yenileme ve hasar desteği. Broker değil. Komisyon yok.
 
-Proje finansmanı ekipleri ve sponsorlar için
+İnşaat, altyapı ve enerji için bağımsız sigorta danışmanlığı
 
-> Finansal Kapanış Öncesi Sigorta İncelemesi
+> Sigortanıza güvenmeden önce neyi karşılayacağını bilin.
+
+Proje sahiplerinin, yüklenicilerin ve finansman ekiplerinin teminatı bağlamadan, teste başlamadan, işletmeye geçmeden ya da hasar bildirmeden önce neyi düzeltmeleri gerektiğine karar vermelerine yardım ediyorum. Poliçeyi sözleşme, kredi veren şartları ve proje takvimiyle birlikte okur, önce neyi değiştirmeniz ve brokerınıza neyi götürmeniz gerektiğini söylerim.
+
+- **Kredi veren, gerçekten alabildiğimiz teminatı kabul edecek mi?** Sigortacılardan istenecek değişiklikleri, kapanıştan önce kredi verenin karar vermesi gereken açıklardan ayırırım.
+- **Teminat açığı olmadan teste başlayabilir miyiz?** Test takvimini, kısmi teslimleri ve inşaat teminatının nerede bitip işletme teminatının nerede başladığını kontrol ederim. Tarihler örtüşmüyorsa test başlamadan neyin değişmesi gerektiğini işaretlerim.
+- **Limitler ve istisnalar bu varlığın gerçekte nasıl çalıştığına uygun mu?** Mal hasarı, kar kaybı, makine kırılması, sorumluluk ve özel risk teminatlarını varlığın çalışma şekline ve bir kesintinin pratikte ne anlama geleceğine göre test ederim.
+- **Hasarımız oldu. İlk ne yapmalıyız?** Bildirimi önceliklendirmenize, delilleri korumanıza ve brokerınızın ve eksperin ihtiyaç duyacağı soruları ve belgeleri hazırlamanıza yardım ederim.
+
+Bir belge karşılaştırması neyin farklı olduğunu gösterir. Ben ise projenizde hangi farkın önemli olduğunu, yazılı olarak ne istemeniz gerektiğini ve kararı kimin vermesi gerektiğini söylerim.
+
+Sigorta sorununuzu konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Ücretsiz ilk adım: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
+
+## Hizmetler
+
+### Proje Finansmanı ve Kredi Veren Şartları
+
+Kredi verenlerin sigorta şartlarının piyasanın sunabileceğiyle test edilmesi ve tek dosyalık inceleme ya da finansal kapanışa kadar destek olarak Finansal Kapanış Öncesi Sigorta İncelemesi.
+
+- Kredi veren sigorta ekleri ve kredi veren klozları
+- Taslak poliçe metinleri ve broker tekliflerinin kredi veren ve sözleşme şartlarıyla karşılaştırılması
+- Loss payee, non-vitiation, iptal bildirimi ve sigortacı güvencesi
+
+### İnşaat ve Devreye Alma Sigortası
+
+Mobilizasyondan test ve teslime kadar inşaat dönemi teminatları.
+
+- CAR/EAR: sigorta bedelleri, muafiyetler, LEG kusur klozları, bakım dönemi ve doğal afet limitleri
+- DSU/ALOP: tazmin süresi, zaman muafiyeti ve kritik ekipman
+- Test ve devreye alma, sıcak test ve işletme teminatına geçiş
+- EPC, FIDIC ve O&M sözleşmelerindeki sigorta yükümlülükleri
+
+### İşletme Sigortası, Sorumluluk ve Özel Riskler
+
+İşletmedeki varlıklar ve çevresindeki sorumluluklar için teminatlar.
+
+- Mal hasarı ve kar kaybı (PDBI) ile makine kırılması
+- Santral, enerji, petrol, gaz ve petrokimya programları
+- Üçüncü şahıs ve işveren sorumluluğu
+- Seri hasar, bağlı kar kaybı ve kuyu kontrolü gibi özel riskler
+- Poliçe ve yenileme incelemeleri
+
+### Hasar Desteği
+
+Bir şeyler ters gittiğinde, yalnızca sizin tarafınızda.
+
+- Hasar bildirimi ve süreleri
+- Uygulanacak poliçe şartlarının incelenmesi
+- Hasar dosyasının hazırlanması
+- Eksper ve sigortacı görüşmelerinde destek
+
+## Finansal Kapanış Öncesi Sigorta İncelemesi
 
 Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırıyoruz. Finansal kapanıştan önce önceliklendirilmiş teminat açıkları listesi, önerilen değişiklikler ve brokerınızla netleştirmeniz gereken soruları alırsınız.
 
@@ -24,11 +77,7 @@ Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi veren şartları ve 
 - **Tek seferlik dosya incelemesi:** Tek bir belge seti, bir kez incelenir: taslak metinler, teklifler, kredi veren şartları ve sözleşme maddeleri. Yazılı açık raporunu alırsınız. Kapsam ve ücret önceden belirlenir.
 - **Kapanışa kadar danışmanlık:** Kapanışa kadar yanınızdayız: her yeni taslak ve teklif turu incelenir, broker ve kredi veren görüşmelerine katılırız, nihai program kredi veren şartlarına göre kontrol edilir. Kapsam ve ücret önceden belirlenir.
 
-Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
-
-Bağımsız ve alıcı tarafında. Broker değil, sigortacı değil, komisyon yok.
-
-## Örnek çalışma: enerji projesi
+### Örnek çalışma: enerji projesi
 
 | Kredi veren şartı | Taslak poliçe | Tespit | Önerilen aksiyon |
 |---|---|---|---|
@@ -40,7 +89,7 @@ Bağımsız ve alıcı tarafında. Broker değil, sigortacı değil, komisyon yo
 
 *Yalnızca örnek amaçlı kurgusal çalışmadır. Gerçek bir proje, müşteri veya işveren yoktur.*
 
-The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağımsız bir sigorta danışmanlığıdır. İşverenler, EPC yüklenicileri, sponsorlar ve kredi verenler için sigorta şartlarını, teklifleri ve poliçe metinlerini inceler, açıkları sade bir dille gösterir, brokerınız ve sigortacılarınızla görüşmelerde size destek oluruz. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
+The Insured Side, dünya genelindeki inşaat, altyapı ve enerji projeleri için bağımsız bir sigorta danışmanlığıdır. Proje sahiplerine, yüklenicilere ve finansman ekiplerine inşaat ve devreye almadan işletmeye kadar danışmanlık yaparız: poliçe ve broker teklifi incelemeleri, kredi veren ve sözleşme şartları, yenilemeler ve hasarlar. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
 
 ## Masanın tek bir tarafı.
 
@@ -66,18 +115,6 @@ Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 d
 - **PD / MB / BI (Santral işletme teminatı):** Gaz, buhar, rüzgar, güneş ve hidro santralleri için mal hasarı, makine kırılması ve kar kaybı.
 - **ENERJİ (Petrol, gaz ve petrokimya):** Rafineriler, gaz tesisleri, petrokimya üniteleri ve terminaller için kara tesisi mal hasarı ve kar kaybı.
 - **KREDİ VEREN (Kredi verenlerin sigorta şartları):** Kredi sözleşmesi sigorta ekleri, kredi veren klozları ve piyasanın gerçekte sunabildikleri.
-
-## Hizmetler
-
-- **Kredi verenlerin sigorta şartları:** Kredi veren şartlarının piyasanın sunabileceğiyle test edilmesi: limitler, muafiyet üst sınırları, DSU esası, loss payee, non-vitiation, rücudan feragat, iptal bildirimi ve sigortacı güvencesi.
-- **CAR / EAR program incelemesi:** Bina, altyapı ve enerji projelerinde sigorta bedelleri, alt limitler, muafiyetler, LEG 2 ve LEG 3 kusur klozları, bakım dönemi, taşıma, şantiye dışı depolama, mevcut mülk ve doğal afet limitleri.
-- **Test ve devreye alma açıkları:** Sıcak test süresi, mevcut ve ikinci el ekipman teminatı, test muafiyetleri, kısmi teslim ve inşaat teminatından işletme teminatına geçiş.
-- **DSU / ALOP:** Sigorta bedeli esası, tazmin süresi, zaman muafiyeti, kritik ekipman, nakliyat DSU ve CAR poliçesiyle bağlantı; takvime ve finansal modele göre kontrol edilir.
-- **Sözleşme sigorta maddeleri:** FIDIC ve EPC sigorta yükümlülüklerinin fiilen yaptırılan poliçeyle karşılaştırılması: kim neyi sigortalar, sigortalı taraflar, feragatler ve aradaki açıklar.
-- **Santraller ve türbinler:** Gaz, buhar, rüzgar, güneş ve hidro santralleri: mal hasarı, makine kırılması ve kar kaybı, seri hasar klozları, prototip ve yeni teknoloji istisnaları ve üretici garantisiyle ilişki.
-- **Petrol, gaz ve petrokimya:** Kara tesisleri, rafineriler ve terminaller: mal hasarı ve kar kaybı programları, bağlı kar kaybı, proses ve kirlenme ifadeleri ve kuyu kontrolü gibi özel teminatlar.
-- **Hasar desteği:** Bildirim ve poliçe şartlarını sizinle birlikte okumak, hasar pozisyonunu hazırlamak ve eksperler ile sigortacılarla görüşmelerde yanınızda olmak.
-- **İnşaat ve işletme sorumluluk teminatları:** İnşaat ve işletme sahaları için üçüncü şahıs ve işveren sorumluluğu: limitler, çapraz sorumluluk, işveren tazmin hükmü, ani ve beklenmedik kirlenme ve teminatın sözleşmedeki tazmin hükümleriyle ilişkisi.
 
 ## Nasıl çalışıyoruz
 
@@ -115,7 +152,7 @@ Dünya genelinde. İnşaat ve enerji programları genellikle yerel bir sigortac�
 
 ### Kimler için?
 
-Proje finansmanı ekipleri, sponsorlar ve borçlular, proje sahipleri, EPC yüklenicileri ve santral ile petrol ve gaz varlıkları işletenler.
+Proje sahipleri ve sponsorlar, EPC yüklenicileri, proje finansmanı ekipleri ve borçlular ile santral, enerji ve altyapı varlıkları işletenler; inşaattan işletmeye kadar.
 
 ### Ücretsiz olan ne?
 
@@ -123,7 +160,7 @@ Proje finansmanı ekipleri, sponsorlar ve borçlular, proje sahipleri, EPC yükl
 
 ### Ücretiniz nasıl belirleniyor?
 
-Asla komisyonla değil. Dosya incelemesinin veya kapanışa kadar danışmanlığın kapsamı ve ücreti önceden sizinle belirlenir.
+Asla komisyonla değil. Dosya incelemesi, finansal kapanışa kadar danışmanlık, yenileme incelemesi veya hasar desteği gibi her ücretli çalışmanın kapsamı ve ücreti önceden sizinle belirlenir.
 
 ### Nasıl iletişime geçerim?
 

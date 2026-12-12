@@ -1,8 +1,8 @@
 # The Insured Side
 
-> Independent, buyer-side insurance review before financial close: draft policy wordings and broker quotes checked against lenders' requirements and contract obligations, for construction and energy projects worldwide. Not a broker. No commission.
+> Independent, buyer-side insurance advisory for construction, infrastructure and energy projects worldwide: policy and broker quote reviews, lender and contract requirements, renewals and claims support. Not a broker. No commission.
 
-The Insured Side is run by Kubra Oztas, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. The main paid service is the Pre-Financial Close Insurance Review: draft policy wordings and broker quotes compared against lender requirements and contract obligations, delivered as a prioritised list of coverage gaps, recommended amendments and questions for the broker, either as a one-off file review or as advisory through financial close. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed (no full policies or financing files in the first message).
+The Insured Side is run by Kubra Oztas, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. It advises project owners, contractors and finance teams on construction, infrastructure and energy insurance in four areas: project finance and lender requirements, construction and commissioning insurance, operational insurance, liability and specialty risks, and claims support. Within project finance it offers the Pre-Financial Close Insurance Review: draft policy wordings and broker quotes compared against lender requirements and contract obligations, delivered as a prioritised list of coverage gaps, recommended amendments and questions for the broker, either as a one-off file review or as advisory through financial close. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed (no full policies or financing files in the first message).
 
 Focus: construction and energy insurance worldwide: Construction and Erection All Risks (CAR/EAR), delay in start-up (DSU/ALOP), lenders' insurance requirements, testing and commissioning, contract insurance clauses (FIDIC/EPC), power plants and turbines (property damage, machinery breakdown, business interruption), onshore oil, gas and petrochemical, and claims support. Also D&O, cyber and commercial crime for founders and funds. Languages: English, Turkish.
 
@@ -13,7 +13,7 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 
 ## Pages
 
-- [Home: Pre-Financial Close Insurance Review, example findings, services, FAQ](https://theinsuredside.com/index.md)
+- [Home: independent insurance advisory, four services, Pre-Financial Close Insurance Review with example findings, FAQ](https://theinsuredside.com/index.md)
 - [Free first look: a short call or one redacted clause](https://theinsuredside.com/policy-review/index.md)
 - [D&O, cyber and crime for founders and funds](https://theinsuredside.com/founders/index.md)
 - [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
@@ -33,7 +33,7 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 
 ## Türkçe
 
-- [Home: Pre-Financial Close Insurance Review, example findings, services, FAQ (TR)](https://theinsuredside.com/tr/index.md)
+- [Home: independent insurance advisory, four services, Pre-Financial Close Insurance Review with example findings, FAQ (TR)](https://theinsuredside.com/tr/index.md)
 - [Free first look: a short call or one redacted clause (TR)](https://theinsuredside.com/tr/policy-review/index.md)
 - [D&O, cyber and crime for founders and funds (TR)](https://theinsuredside.com/tr/founders/index.md)
 - [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
