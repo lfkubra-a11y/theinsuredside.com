@@ -2,7 +2,9 @@
 
 Independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. Free policy review within 48 hours. No commission.
 
-> Compare insurance quotes apples-to-apples. Catch the gaps before you sign.
+> Insurance consulting for companies buying construction, D&O and cyber cover.
+
+I'm Kubra Oztas. I started at global US and UK insurance brokers, then led insurance and risk for global construction and energy holdings. Today I work only for the buyer: I review your programme, quotes and wordings, and sit beside you with your broker and insurers until the cover is bound.
 
 The Insured Side is an independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. We review your quotes and policy wordings, show you the gaps in plain words, and support you in discussions with your broker and insurers. We are not a broker or an insurer, and we earn nothing on commission.
 
@@ -52,11 +54,11 @@ Send the PDFs. Get a short written review within 48 hours.
 A free 45-minute session for your portfolio founders on D&O, Cyber and Commercial Crime.
 Plus a free independent review of a portfolio company's policy or quotes.
 
-## Your consultant: Kübra Öztaş
+## Your consultant: Kubra Oztas
 
-Kübra started her career at global US and UK insurance brokers, then moved into insurance and risk management roles and consulting for global construction and energy holdings. More than 10 years on both sides of large programmes.
+Kubra started her career at global US and UK insurance brokers, then moved into insurance and risk management roles and consulting for global construction and energy holdings. More than 10 years on both sides of large programmes.
 
-Every review is done by Kübra personally.
+Every review is done by Kubra personally.
 
 ## Questions
 
@@ -66,7 +68,7 @@ No. The Insured Side is an independent consultancy that works only for the insur
 
 ### What does the free policy review include?
 
-You email up to 10 PDFs (a current policy, renewal terms or competing quotes). Kübra reads them personally and sends a short written review within 48 hours, with an apples-to-apples comparison and the coverage gaps found. It is free and there is no obligation.
+You email up to 10 PDFs (a current policy, renewal terms or competing quotes). Kubra reads them personally and sends a short written review within 48 hours, with an apples-to-apples comparison and the coverage gaps found. It is free and there is no obligation.
 
 ### Which types of insurance do you review?
 

@@ -2,7 +2,7 @@
 
 A buyer-side checklist for Construction All Risks (CAR) insurance on UAE projects: sum insured, deductibles, defects cover, maintenance period and contract requirements.
 
-By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
 
 Construction All Risks (CAR) insurance covers physical loss or damage to the contract works and, usually in a second section, third-party liability during the build. On UAE projects the policy is often arranged by the main contractor or the employer to meet the construction contract. Two CAR quotes can look alike on the schedule and still pay very differently after a loss. These are the points to read before you sign.
 

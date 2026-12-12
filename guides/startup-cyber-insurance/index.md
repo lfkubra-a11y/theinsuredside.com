@@ -2,7 +2,7 @@
 
 How cyber insurance works for a startup, what customers and investors ask for, and the clauses to compare: waiting periods, retentions, social engineering and security conditions.
 
-By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
 
 Cyber insurance pays for the response to a data breach or system attack, for the business lost while systems are down, and for claims from people whose data was affected. Customers increasingly ask for it in contracts. Quotes differ most in the details below, and those details decide whether a claim is paid.
 

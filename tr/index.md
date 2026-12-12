@@ -2,7 +2,9 @@
 
 İnşaat, D&O, siber ve ticari suistimal teminatı alan şirketler için bağımsız sigorta danışmanlığı. 48 saatte ücretsiz poliçe incelemesi. Komisyon yok.
 
-> Sigorta tekliflerini birebir karşılaştırın. İmzalamadan önce açıkları görün.
+> İnşaat, D&O ve siber sigorta alan şirketler için sigorta danışmanlığı.
+
+Ben Kübra Öztaş. Kariyerime küresel ABD ve İngiltere merkezli sigorta brokerlarında başladım, ardından küresel inşaat ve enerji holdinglerinde sigorta ve risk yönetimini yürüttüm. Bugün yalnızca alıcı için çalışıyorum: sigorta programınızı, tekliflerinizi ve poliçe metinlerinizi inceliyor, teminat kesinleşene kadar brokerınız ve sigortacılarınızla görüşmelerde yanınızda oluyorum.
 
 The Insured Side; inşaat, D&O, siber ve ticari suistimal teminatı satın alan şirketler için bağımsız bir sigorta danışmanlığıdır. Tekliflerinizi ve poliçe metinlerinizi inceler, teminat boşluklarını sade bir dille açıklar, brokerınız ve sigortacılarınızla görüşmelerinizde size destek oluruz. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
 
