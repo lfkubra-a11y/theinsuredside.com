@@ -1,10 +1,10 @@
 # The Insured Side
 
-> Independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. Free policy review within 48 hours. No commission.
+> Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
 
 The Insured Side is run by Kubra Oztas, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. The first policy review is free: send up to 10 PDFs (current policy, renewal terms or competing quotes) to kubra@theinsuredside.com and receive a short written review within 48 hours.
 
-Lines covered: Construction All Risks (CAR), Employers' Liability (EL), Directors & Officers (D&O), Cyber, Commercial Crime. Languages: English, Turkish.
+Focus: construction and energy insurance worldwide: Construction and Erection All Risks (CAR/EAR), delay in start-up (DSU/ALOP), lenders' insurance requirements, testing and commissioning, contract insurance clauses (FIDIC/EPC), power plants and turbines (property damage, machinery breakdown, business interruption), onshore oil, gas and petrochemical, and claims support. Also D&O, cyber and commercial crime for founders and funds. Languages: English, Turkish.
 
 Contact: kubra@theinsuredside.com
 Consultant: Kubra Oztas, https://www.linkedin.com/in/kubra-oztas-0346847b
@@ -17,7 +17,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
 - [For funds: free portfolio-founder session and review](https://theinsuredside.com/for-funds/index.md)
 - [Guides for insurance buyers (index)](https://theinsuredside.com/guides/index.md)
-- [Guide: CAR insurance for construction projects in the UAE: what to check](https://theinsuredside.com/guides/uae-construction-car-insurance/index.md)
+- [Guide: Construction and Erection All Risks (CAR / EAR) insurance: what to check before you sign](https://theinsuredside.com/guides/construction-all-risks-car-insurance/index.md)
+- [Guide: Lender insurance requirements in project finance: a review checklist](https://theinsuredside.com/guides/lender-insurance-requirements-project-finance/index.md)
+- [Guide: Testing and commissioning: where construction insurance leaves gaps](https://theinsuredside.com/guides/testing-and-commissioning-insurance-gaps/index.md)
+- [Guide: Delay in start-up (DSU / ALOP) insurance: indemnity period, time excess and critical items](https://theinsuredside.com/guides/delay-in-start-up-dsu-alop-insurance/index.md)
+- [Guide: Power plant and turbine insurance: machinery breakdown, serial losses and prototype exclusions](https://theinsuredside.com/guides/power-plant-turbine-insurance/index.md)
+- [Guide: Onshore oil, gas and petrochemical insurance: a buyer's checklist](https://theinsuredside.com/guides/oil-gas-petrochemical-insurance-checklist/index.md)
 - [Guide: D&O insurance for startups: what investors expect and what to check](https://theinsuredside.com/guides/startup-d-and-o-insurance/index.md)
 - [Guide: Cyber insurance for startups: the clauses that decide a claim](https://theinsuredside.com/guides/startup-cyber-insurance/index.md)
 - [Guide: Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md)
@@ -31,7 +36,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
 - [For funds: free portfolio-founder session and review (TR)](https://theinsuredside.com/tr/for-funds/index.md)
 - [Guides for insurance buyers (index) (TR)](https://theinsuredside.com/tr/guides/index.md)
-- [Guide: CAR insurance for construction projects in the UAE: what to check (TR)](https://theinsuredside.com/tr/guides/uae-construction-car-insurance/index.md)
+- [Guide: Construction and Erection All Risks (CAR / EAR) insurance: what to check before you sign (TR)](https://theinsuredside.com/tr/guides/construction-all-risks-car-insurance/index.md)
+- [Guide: Lender insurance requirements in project finance: a review checklist (TR)](https://theinsuredside.com/tr/guides/lender-insurance-requirements-project-finance/index.md)
+- [Guide: Testing and commissioning: where construction insurance leaves gaps (TR)](https://theinsuredside.com/tr/guides/testing-and-commissioning-insurance-gaps/index.md)
+- [Guide: Delay in start-up (DSU / ALOP) insurance: indemnity period, time excess and critical items (TR)](https://theinsuredside.com/tr/guides/delay-in-start-up-dsu-alop-insurance/index.md)
+- [Guide: Power plant and turbine insurance: machinery breakdown, serial losses and prototype exclusions (TR)](https://theinsuredside.com/tr/guides/power-plant-turbine-insurance/index.md)
+- [Guide: Onshore oil, gas and petrochemical insurance: a buyer's checklist (TR)](https://theinsuredside.com/tr/guides/oil-gas-petrochemical-insurance-checklist/index.md)
 - [Guide: D&O insurance for startups: what investors expect and what to check (TR)](https://theinsuredside.com/tr/guides/startup-d-and-o-insurance/index.md)
 - [Guide: Cyber insurance for startups: the clauses that decide a claim (TR)](https://theinsuredside.com/tr/guides/startup-cyber-insurance/index.md)
 - [Guide: Commercial crime and social-engineering fraud cover: what to check (TR)](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md)

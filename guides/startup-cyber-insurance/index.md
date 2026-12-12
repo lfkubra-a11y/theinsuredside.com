@@ -37,7 +37,7 @@ Some policies cover extortion costs where the law allows it, with conditions. Sa
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 

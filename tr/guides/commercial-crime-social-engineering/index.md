@@ -35,7 +35,7 @@ Poliçe metnine bağlıdır. Pek çok siber poliçe küçük bir alt limit verir
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

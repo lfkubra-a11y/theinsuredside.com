@@ -1,6 +1,6 @@
 # For funds | The Insured Side
 
-Independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. Free policy review within 48 hours. No commission.
+Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
 
 Insurance clarity for your portfolio founders.
 

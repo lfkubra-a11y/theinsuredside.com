@@ -1,13 +1,13 @@
 # Ücretsiz poliçe incelemesi | The Insured Side
 
-İnşaat, D&O, siber ve ticari suistimal teminatı alan şirketler için bağımsız sigorta danışmanlığı. 48 saatte ücretsiz poliçe incelemesi. Komisyon yok.
+Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
 
 PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
 
 Ücretsiz, yükümlülük yok, hesap gerekmez.
 
-1. En fazla 10 PDF ekleyin: mevcut poliçeniz, yenileme şartları veya rakip teklifler.
-2. E-postada branşı (CAR, EL, D&O, Siber veya Ticari Suistimal), şirketinizi, ülkenizi ve bakmamızı istediğiniz konuları yazın.
+1. En fazla 10 PDF ekleyin: poliçeniz, teklifler, kredi verenlerin sigorta eki veya sözleşmenin sigorta maddeleri.
+2. E-postada teminatı (örneğin CAR/EAR, DSU, santral, petrol ve gaz, D&O veya siber), projeyi veya şirketi, ülkeyi ve bakmamızı istediğiniz konuları yazın.
 3. kubra@theinsuredside.com adresine gönderin. 48 saat içinde kısa bir yazılı değerlendirme alırsınız.
 
 İletişim: kubra@theinsuredside.com

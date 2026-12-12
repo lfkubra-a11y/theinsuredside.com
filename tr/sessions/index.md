@@ -1,6 +1,6 @@
 # Oturumlar | The Insured Side
 
-İnşaat, D&O, siber ve ticari suistimal teminatı alan şirketler için bağımsız sigorta danışmanlığı. 48 saatte ücretsiz poliçe incelemesi. Komisyon yok.
+Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
 
 Sigorta alıcıları için kısa çalışma oturumları.
 
