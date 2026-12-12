@@ -34,12 +34,12 @@ Riskiniz için piyasayı sınamaya yetecek kadar. Karşılaştırma ancak her te
 
 ### Yenilemem için bağımsız bir inceleme alabilir miyim?
 
-Evet. The Insured Side ücretsiz ilk inceleme sunar: en fazla 10 PDF gönderin, 48 saat içinde kısa bir yazılı değerlendirme alın.
+Evet. The Insured Side ile ilk adım ücretsizdir: 30 dakikalık bir görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

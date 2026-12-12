@@ -1,14 +1,16 @@
-# Free policy review | The Insured Side
+# Free first look | The Insured Side
 
-Free buyer-side policy review: email up to 10 PDFs (policy, quotes, lenders' insurance schedule or contract clauses) and get a short written review within 48 hours.
+Free first look: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed. No full policies or financing files in the first message.
 
-Send the PDFs. Get a short written review within 48 hours.
+Start with a short call or one clause.
 
-Free, no obligation, no account.
+Free, no obligation, no account. Please do not send a full policy or financing file in your first message.
 
-1. Attach up to 10 PDFs: your policy, the quotes, the lenders' insurance schedule or the contract's insurance clauses.
-2. In the email, say which cover it is (for example CAR/EAR, DSU, power, oil and gas, D&O or cyber), the project or company, the country, and anything you want us to look at.
-3. Send it to kubra@theinsuredside.com. You receive a short written review within 48 hours.
+1. Book a 30-minute call to talk through the project, the lenders and where the insurance stands.
+2. Or email one clause you are unsure about, for example the testing clause, the DSU indemnity period or the lender endorsement, with project names, parties and figures removed. You receive written comments on that clause within 48 hours.
+3. If the full documents are needed, we agree the scope, the fee and a secure way to share them before anything is sent.
+
+Book a 30-minute call: https://calendly.com/lfkubra/30min
 
 Contact: kubra@theinsuredside.com
 

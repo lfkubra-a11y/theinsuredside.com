@@ -1,12 +1,44 @@
-# The Insured Side | Construction and energy insurance consulting, worldwide
+# The Insured Side | Pre-Financial Close Insurance Review for construction and energy projects
 
-Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+Independent, buyer-side insurance review before financial close: draft policy wordings and broker quotes checked against lenders' requirements and contract obligations, for construction and energy projects worldwide. Not a broker. No commission.
 
-> Construction and energy insurance consulting for owners, contractors and lenders, worldwide.
+For project finance teams and sponsors
 
-I review construction and energy insurance programmes line by line: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, delay in start-up, operational power and oil and gas programmes, and the insurance clauses of your contracts. I work only for the buyer, and I sit beside you with your broker and insurers until the cover is bound.
+> Pre-Financial Close Insurance Review
 
-Book a 30-minute call: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+We compare your draft policy wordings and broker quotes against lender requirements and contract obligations. You receive a prioritised list of coverage gaps, recommended amendments, and questions to resolve with your broker before financial close.
+
+### What we review
+
+- Draft policy wordings: CAR/EAR, DSU, operational and liability
+- Broker quotes and the terms behind them
+- Lenders' insurance requirements and the lender endorsement
+- Insurance obligations in the EPC, FIDIC or O&M contract
+
+### What you receive
+
+- A prioritised list of coverage gaps
+- Recommended amendments, worded for your broker
+- Questions to resolve with your broker before financial close
+
+- **One-off file review:** One set of documents, reviewed once: draft wordings, quotes, lenders' requirements and contract clauses. You receive the written gap report. Fixed scope and fee, agreed upfront.
+- **Advisory through financial close:** We stay with you until close: each new draft and quote round reviewed, broker and lender calls joined, and the final programme checked against the lenders' requirements. Scope and fee agreed upfront.
+
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Independent and buyer-side. Not a broker, not an insurer, no commission.
+
+## Illustrative example: energy project
+
+| Lender requirement | Draft policy | Finding | Recommended action |
+|---|---|---|---|
+| Testing cover for the full 12-week hot testing period | Hot testing covered for 4 weeks | High: 8-week gap in testing cover | Ask the broker in writing for a revised clause covering 12 weeks, and confirm whether any additional deductible applies. |
+| DSU indemnity period of at least 18 months | 12 months | High: 6 months short; the main transformer lead time is 14 months | Request terms for 18 months with the premium difference. If insurers decline, raise it with the lenders' insurance adviser before close. |
+| Non-vitiation clause protecting the lenders | Lender endorsement names the loss payee only | High: a breach by the borrower could void the lenders' cover | Add a non-vitiation clause in the lenders' agreed form and send the revised endorsement to the lenders' insurance adviser. |
+| LEG 3 defects cover | LEG 2 | Medium: the cost of fixing a defective part stays uninsured | Ask for LEG 3 terms and price. If not available, agree a waiver with the lenders now, not at close. |
+| 30 days' notice of cancellation to the security agent | 15 days | Medium: shorter than the facility agreement allows | Amend to 30 days, with the shorter period only for non-payment of premium if insurers insist. |
+
+*Fictional example for illustration only. No real project, client or employer.*
 
 The Insured Side is an independent insurance consultancy for construction and energy projects worldwide. We review insurance requirements, quotes and policy wordings for owners, EPC contractors, sponsors and lenders, show the gaps in plain words, and support you in discussions with your broker and insurers. We are not a broker or an insurer, and we earn nothing on commission.
 
@@ -17,13 +49,15 @@ The Insured Side is an independent insurance consultancy for construction and en
 - **We earn:** Never commission. Any paid work is agreed with you upfront.
 - **We deliver:** Wording-level findings, compared against your contract and your lenders' requirements, before you sign.
 
-## Free policy review
+## Free first step
 
-Send the documents. Get a short written review within 48 hours.
+Start small: a short call or one clause.
 
-01. **Send:** Up to 10 PDFs by email: policy, quotes, lenders' insurance schedule or the contract's insurance clauses. No account.
-02. **Review:** Your documents are read personally by an independent insurance consultant and set against each other, line by line.
-03. **Written review:** A short written review within 48 hours. Free, no obligation.
+Please do not send a full policy or financing file in your first message. Start with a 30-minute call, or send one clause with names and figures removed. If the full documents are needed, we agree the scope and a secure way to share them first.
+
+01. **Talk:** A 30-minute call about the project, the lenders and where the insurance stands. No documents needed.
+02. **Or send one clause:** One clause you are unsure about, with names, parties and figures removed. Written comments on that clause within 48 hours.
+03. **Agree the scope:** If full documents are needed, we agree the scope, the fee and a secure way to share them before anything is sent.
 
 ## Lines
 
@@ -43,30 +77,17 @@ Send the documents. Get a short written review within 48 hours.
 - **Power and turbines:** Gas, steam, wind, solar and hydro plants: property damage, machinery breakdown and business interruption, serial loss clauses, prototype and new technology exclusions, and the OEM warranty interface.
 - **Oil, gas and petrochemical:** Onshore sites, refineries and terminals: property damage and business interruption programmes, contingent BI, process and contamination wording, and specialist covers such as control of well.
 - **Claims support:** Reading the notification and policy conditions with you, preparing the claim position, and supporting you in discussions with loss adjusters and insurers.
-
-## Also for founders and funds: D&O, cyber and crime.
-
-A separate service for founders, finance teams and investment funds buying management liability and cyber cover.
-
-- **D&O (Directors and Officers):** Personal liability cover for board and management.
-- **CYBER (Cyber):** Retentions, waiting periods and social-engineering sub-limits.
-- **CRIME (Commercial Crime):** Employee dishonesty, fraud and funds-transfer losses.
+- **Construction and operational liability:** Third-party and employers' liability for construction and operating sites: limits, cross liability, principal's indemnity, sudden and accidental pollution, and how the cover sits with the contract's indemnities.
 
 ## How we work
 
-1. **Free first review:** send your policy, quotes or lenders' schedule, get a short written review within 48 hours.
-1. **Agree the scope:** if you want more help, we agree what we do and the terms upfront.
+1. **Free first step:** a 30-minute call, or one clause with names removed and written comments within 48 hours.
+1. **Agree the scope:** a one-off file review or advisory through financial close, with the fee and a secure way to share documents agreed upfront.
 1. **On your side through signing:** requirements, wording questions and negotiation support until the cover is bound, and beside you if a claim follows.
 
-## Sessions
+## Also: D&O, cyber and crime
 
-- **D&O and Cyber for founders: what investors and customers require:** Requested cover, quote comparisons and coverage gaps.
-- **Commercial Crime cover in 45 minutes:** Commercial Crime cover, exclusions and policy checks.
-
-## For funds
-
-A free 45-minute session for your portfolio founders on D&O, Cyber and Commercial Crime.
-Plus a free independent review of a portfolio company's policy or quotes.
+Founders, finance teams and investment funds buying management liability and cyber cover have a separate page. https://theinsuredside.com/founders/
 
 ## Your consultant: Kubra Oztas
 
@@ -80,29 +101,33 @@ Every review is done by Kubra personally.
 
 No. The Insured Side is an independent consultancy that works only for the insurance buyer. We do not place cover, sell policies or take commission from insurers or brokers.
 
+### What is the Pre-Financial Close Insurance Review?
+
+We compare your draft policy wordings and broker quotes against the lenders' insurance requirements and your contract obligations, and deliver a prioritised list of coverage gaps, recommended amendments and questions for your broker before financial close. It can be a one-off file review or advisory through to close.
+
+### Can you review the lenders' insurance requirements before financial close?
+
+Yes. That is the best time: we test each requirement against what the market will offer, so you can negotiate the schedule before it becomes a condition of the loan.
+
 ### Where do you work?
 
 Worldwide. Construction and energy programmes are usually placed through a local insurer and reinsured internationally, and we review both the local policy and the reinsurance terms. We work in English and Turkish.
 
 ### Who is it for?
 
-Project owners and sponsors, EPC contractors, borrowers on financed projects, operators of power and oil and gas assets, and, separately, founders and funds buying D&O and cyber cover.
+Project finance teams, sponsors and borrowers, project owners, EPC contractors, and operators of power and oil and gas assets.
 
-### Can you review the lenders' insurance requirements before financial close?
+### What is free?
 
-Yes. That is the best time: we test each requirement against what the market will offer, so you can negotiate the schedule before it becomes a condition of the loan.
-
-### What does the free policy review include?
-
-You email up to 10 PDFs (a policy, quotes, a lenders' insurance schedule or contract clauses). Kubra reads them personally and sends a short written review within 48 hours, with the gaps found. It is free and there is no obligation.
+A 30-minute call, or written comments within 48 hours on one clause with names and figures removed. Please do not send a full policy or financing file in your first message.
 
 ### How are you paid?
 
-Never by commission. If you want help beyond the free review, the scope and fee are agreed with you upfront.
+Never by commission. The scope and fee of a file review or of advisory through close are agreed with you upfront.
 
 ### How do I get in touch?
 
-Email kubra@theinsuredside.com.
+Book a call from this page, or email kubra@theinsuredside.com.
 
 
 Contact: kubra@theinsuredside.com
@@ -112,17 +137,50 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 ---
 
-# Free policy review | The Insured Side
+# Free first look | The Insured Side
 
-Free buyer-side policy review: email up to 10 PDFs (policy, quotes, lenders' insurance schedule or contract clauses) and get a short written review within 48 hours.
+Free first look: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed. No full policies or financing files in the first message.
 
-Send the PDFs. Get a short written review within 48 hours.
+Start with a short call or one clause.
 
-Free, no obligation, no account.
+Free, no obligation, no account. Please do not send a full policy or financing file in your first message.
 
-1. Attach up to 10 PDFs: your policy, the quotes, the lenders' insurance schedule or the contract's insurance clauses.
-2. In the email, say which cover it is (for example CAR/EAR, DSU, power, oil and gas, D&O or cyber), the project or company, the country, and anything you want us to look at.
-3. Send it to kubra@theinsuredside.com. You receive a short written review within 48 hours.
+1. Book a 30-minute call to talk through the project, the lenders and where the insurance stands.
+2. Or email one clause you are unsure about, for example the testing clause, the DSU indemnity period or the lender endorsement, with project names, parties and figures removed. You receive written comments on that clause within 48 hours.
+3. If the full documents are needed, we agree the scope, the fee and a secure way to share them before anything is sent.
+
+Book a 30-minute call: https://calendly.com/lfkubra/30min
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# D&O, cyber and crime insurance for founders and funds | The Insured Side
+
+D&O, cyber and commercial crime insurance for founders, finance teams and investment funds: independent, buyer-side help, separate from our construction and energy work.
+
+D&O, cyber and crime insurance for founders and funds.
+
+A separate service from our construction and energy work: independent, buyer-side help for founders, finance teams and investment funds buying management liability and cyber cover. No commission.
+
+- **D&O (Directors and Officers):** Personal liability cover for board and management.
+- **CYBER (Cyber):** Retentions, waiting periods and social-engineering sub-limits.
+- **CRIME (Commercial Crime):** Employee dishonesty, fraud and funds-transfer losses.
+
+## Sessions
+
+- **D&O and Cyber for founders: what investors and customers require:** Requested cover, quote comparisons and coverage gaps.
+- **Commercial Crime cover in 45 minutes:** Commercial Crime cover, exclusions and policy checks.
+
+## For funds
+
+A free 45-minute session for your portfolio founders on D&O, Cyber and Commercial Crime.
+Plus a free independent review of a portfolio company's policy or quotes.
+
+Talk it through: https://calendly.com/lfkubra/30min
 
 Contact: kubra@theinsuredside.com
 
@@ -229,7 +287,7 @@ CAR is written for civil works such as buildings, roads and foundations. EAR is 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -278,7 +336,7 @@ No. The lenders' adviser checks the programme for the lenders. A buyer-side revi
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -326,7 +384,7 @@ It depends on the contract and on the owner's operational policy. The point is t
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -374,7 +432,7 @@ In practice no. DSU is written alongside the CAR or EAR policy and depends on it
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -422,7 +480,7 @@ A clause that limits payment when the same defect causes repeated losses across 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -470,7 +528,7 @@ Cover for lost revenue when damage at someone else's property, such as a supplie
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -517,7 +575,7 @@ Only in a limited way. Side C covers the company for certain claims. Operational
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -565,7 +623,7 @@ Some policies cover extortion costs where the law allows it, with conditions. Sa
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -611,7 +669,7 @@ Usually yes for employees and often for directors acting as employees, but some 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -656,12 +714,12 @@ Enough to test the market for your risk. The comparison only helps if every quot
 
 ### Can I get an independent review of my renewal?
 
-Yes. The Insured Side gives a free first review: send up to 10 PDFs and receive a short written review within 48 hours.
+Yes. The first step with The Insured Side is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -706,15 +764,47 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 ---
 
-# The Insured Side | Dünya genelinde inşaat ve enerji sigortası danışmanlığı
+# The Insured Side | İnşaat ve enerji projeleri için finansal kapanış öncesi sigorta incelemesi
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+Finansal kapanış öncesi bağımsız, alıcı tarafında sigorta incelemesi: taslak poliçe metinleri ve broker teklifleri, kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırılır. Dünya genelinde inşaat ve enerji projeleri. Broker değil. Komisyon yok.
 
-> İşverenler, yükleniciler ve kredi verenler için dünya genelinde inşaat ve enerji sigortası danışmanlığı.
+Proje finansmanı ekipleri ve sponsorlar için
 
-İnşaat ve enerji sigorta programlarını satır satır inceliyorum: kredi verenlerin sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, işletmeye geçişte gecikme, santral ile petrol ve gaz işletme programları ve sözleşmelerinizin sigorta maddeleri. Yalnızca alıcı için çalışıyorum ve teminat kesinleşene kadar brokerınız ve sigortacılarınızla görüşmelerde yanınızda oluyorum.
+> Finansal Kapanış Öncesi Sigorta İncelemesi
 
-30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırıyoruz. Finansal kapanıştan önce önceliklendirilmiş teminat açıkları listesi, önerilen değişiklikler ve brokerınızla netleştirmeniz gereken soruları alırsınız.
+
+### Neyi inceliyoruz
+
+- Taslak poliçe metinleri: CAR/EAR, DSU, işletme ve sorumluluk
+- Broker teklifleri ve arkasındaki şartlar
+- Kredi verenlerin sigorta şartları ve kredi veren zeyilnamesi
+- EPC, FIDIC veya O&M sözleşmesindeki sigorta yükümlülükleri
+
+### Ne teslim ediyoruz
+
+- Önceliklendirilmiş teminat açıkları listesi
+- Brokerınıza iletilecek şekilde yazılmış önerilen değişiklikler
+- Finansal kapanıştan önce brokerınızla netleştirmeniz gereken sorular
+
+- **Tek seferlik dosya incelemesi:** Tek bir belge seti, bir kez incelenir: taslak metinler, teklifler, kredi veren şartları ve sözleşme maddeleri. Yazılı açık raporunu alırsınız. Kapsam ve ücret önceden belirlenir.
+- **Kapanışa kadar danışmanlık:** Kapanışa kadar yanınızdayız: her yeni taslak ve teklif turu incelenir, broker ve kredi veren görüşmelerine katılırız, nihai program kredi veren şartlarına göre kontrol edilir. Kapsam ve ücret önceden belirlenir.
+
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Bağımsız ve alıcı tarafında. Broker değil, sigortacı değil, komisyon yok.
+
+## Örnek çalışma: enerji projesi
+
+| Kredi veren şartı | Taslak poliçe | Tespit | Önerilen aksiyon |
+|---|---|---|---|
+| 12 haftalık sıcak test süresinin tamamı için teminat | Sıcak test 4 hafta teminat altında | Yüksek: testte 8 haftalık teminat açığı | Brokerdan 12 haftayı kapsayan revize klozu yazılı isteyin ve ek muafiyet olup olmadığını teyit edin. |
+| En az 18 aylık DSU tazmin süresi | 12 ay | Yüksek: 6 ay eksik; ana trafonun tedarik süresi 14 ay | 18 ay için şartları ve prim farkını isteyin. Sigortacılar kabul etmezse kapanıştan önce kredi verenlerin sigorta danışmanıyla görüşün. |
+| Kredi verenleri koruyan non-vitiation klozu | Kredi veren zeyilnamesi yalnızca loss payee içeriyor | Yüksek: borçlunun bir ihlali kredi verenlerin teminatını düşürebilir | Kredi verenlerin kabul ettiği formda non-vitiation klozu ekletin ve revize zeyilnameyi kredi verenlerin sigorta danışmanına gönderin. |
+| LEG 3 kusur teminatı | LEG 2 | Orta: kusurlu parçanın düzeltme maliyeti sigortasız kalıyor | LEG 3 şartlarını ve fiyatını isteyin. Alınamıyorsa muafiyeti kredi verenlerle kapanışta değil, şimdi netleştirin. |
+| Teminat vekiline 30 gün iptal bildirimi | 15 gün | Orta: kredi sözleşmesinin izin verdiğinden kısa | 30 güne çektirin; sigortacılar ısrar ederse daha kısa süre yalnızca prim ödenmemesi halinde uygulansın. |
+
+*Yalnızca örnek amaçlı kurgusal çalışmadır. Gerçek bir proje, müşteri veya işveren yoktur.*
 
 The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağımsız bir sigorta danışmanlığıdır. İşverenler, EPC yüklenicileri, sponsorlar ve kredi verenler için sigorta şartlarını, teklifleri ve poliçe metinlerini inceler, açıkları sade bir dille gösterir, brokerınız ve sigortacılarınızla görüşmelerde size destek oluruz. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
 
@@ -725,13 +815,15 @@ The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağıms�
 - **Kazancımız:** Asla komisyon değil. Ücretli her çalışma için sizinle önceden anlaşırız.
 - **Sunduğumuz:** İmzadan önce, sözleşmeniz ve kredi verenlerin şartlarıyla karşılaştırılmış, poliçe metni düzeyinde bulgular.
 
-## Ücretsiz poliçe incelemesi
+## Ücretsiz ilk adım
 
-Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
+Küçük başlayalım: kısa bir görüşme ya da tek bir kloz.
 
-01. **Gönderin:** E-postayla en fazla 10 PDF: poliçe, teklifler, kredi verenlerin sigorta eki veya sözleşmenin sigorta maddeleri. Hesap gerekmez.
-02. **İnceleme:** Belgeleriniz bağımsız bir sigorta danışmanı tarafından bizzat okunur ve satır satır birbiriyle karşılaştırılır.
-03. **Yazılı değerlendirme:** 48 saat içinde kısa bir yazılı değerlendirme. Ücretsiz, yükümlülük yok.
+Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 dakikalık bir görüşmeyle ya da isimleri ve rakamları çıkarılmış tek bir klozla başlayın. Tam belgeler gerekirse kapsamı ve güvenli paylaşım yöntemini önce birlikte belirleriz.
+
+01. **Konuşalım:** Proje, kredi verenler ve sigortanın durumu üzerine 30 dakikalık görüşme. Belge gerekmez.
+02. **Ya da tek bir kloz gönderin:** Emin olmadığınız tek bir kloz; isimler, taraflar ve rakamlar çıkarılmış olarak. O kloz için 48 saat içinde yazılı yorum.
+03. **Kapsamda anlaşalım:** Tam belgeler gerekirse, hiçbir şey gönderilmeden önce kapsamı, ücreti ve güvenli paylaşım yöntemini belirleriz.
 
 ## Branşlar
 
@@ -751,30 +843,17 @@ Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
 - **Santraller ve türbinler:** Gaz, buhar, rüzgar, güneş ve hidro santralleri: mal hasarı, makine kırılması ve kar kaybı, seri hasar klozları, prototip ve yeni teknoloji istisnaları ve üretici garantisiyle ilişki.
 - **Petrol, gaz ve petrokimya:** Kara tesisleri, rafineriler ve terminaller: mal hasarı ve kar kaybı programları, bağlı kar kaybı, proses ve kirlenme ifadeleri ve kuyu kontrolü gibi özel teminatlar.
 - **Hasar desteği:** Bildirim ve poliçe şartlarını sizinle birlikte okumak, hasar pozisyonunu hazırlamak ve eksperler ile sigortacılarla görüşmelerde yanınızda olmak.
-
-## Kurucular ve fonlar için de: D&O, siber ve suistimal.
-
-Yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için ayrı bir hizmet.
-
-- **D&O (Yönetici Sorumluluk):** Yönetim kurulu ve yöneticiler için kişisel sorumluluk teminatı.
-- **CYBER (Siber):** Muafiyetler, bekleme süreleri ve sosyal mühendislik alt limitleri.
-- **CRIME (Ticari Suistimal):** Çalışan sadakatsizliği, dolandırıcılık ve fon transferi kayıpları.
+- **İnşaat ve işletme sorumluluk teminatları:** İnşaat ve işletme sahaları için üçüncü şahıs ve işveren sorumluluğu: limitler, çapraz sorumluluk, işveren tazmin hükmü, ani ve beklenmedik kirlenme ve teminatın sözleşmedeki tazmin hükümleriyle ilişkisi.
 
 ## Nasıl çalışıyoruz
 
-1. **Ücretsiz ilk inceleme:** poliçenizi, tekliflerinizi veya kredi veren ekini gönderin, 48 saat içinde kısa bir yazılı değerlendirme alın.
-1. **Kapsamda anlaşalım:** daha fazla destek isterseniz yapılacak işi ve şartları önceden birlikte belirleriz.
+1. **Ücretsiz ilk adım:** 30 dakikalık görüşme ya da isimleri çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+1. **Kapsamda anlaşalım:** tek seferlik dosya incelemesi veya kapanışa kadar danışmanlık; ücret ve güvenli belge paylaşım yöntemi önceden belirlenir.
 1. **İmzaya kadar sizin tarafınızda:** teminat kesinleşene kadar şartlar, poliçe metnine ilişkin sorular ve müzakere desteği; hasar olursa yine yanınızda.
 
-## Oturumlar
+## Ayrıca: D&O, siber ve suistimal
 
-- **Kurucular için D&O ve Siber: yatırımcılar ve müşteriler ne bekliyor?:** Talep edilen teminatlar, teklif karşılaştırmaları ve teminat boşlukları.
-- **45 dakikada Ticari Suç teminatı:** Ticari Suç teminatları, istisnalar ve poliçe kontrolü.
-
-## Fonlar için
-
-Portföy kurucularınız için D&O, Siber ve Ticari Suistimal üzerine ücretsiz 45 dakikalık oturum.
-Ayrıca bir portföy şirketinin poliçesi ya da teklifleri için ücretsiz bağımsız inceleme.
+Yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için ayrı bir sayfamız var. https://theinsuredside.com/tr/founders/
 
 ## Danışmanınız: Kübra Öztaş
 
@@ -788,29 +867,33 @@ Her incelemeyi Kübra bizzat yapar.
 
 Hayır. The Insured Side yalnızca sigorta alıcısı için çalışan bağımsız bir danışmanlıktır. Teminat plase etmeyiz, poliçe satmayız, sigortacılardan veya brokerlardan komisyon almayız.
 
+### Finansal kapanış öncesi sigorta incelemesi nedir?
+
+Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi verenlerin sigorta şartları ve sözleşme yükümlülüklerinizle karşılaştırır, finansal kapanıştan önce önceliklendirilmiş teminat açıkları listesi, önerilen değişiklikler ve brokerınıza sorulacak soruları teslim ederiz. Tek seferlik dosya incelemesi ya da kapanışa kadar danışmanlık olabilir.
+
+### Kredi verenlerin sigorta şartlarını finansal kapanıştan önce inceleyebilir misiniz?
+
+Evet. En doğru zaman budur: her şartı piyasanın sunabileceğiyle test ederiz, böylece ek, kredinin koşulu haline gelmeden müzakere edebilirsiniz.
+
 ### Nerede çalışıyorsunuz?
 
 Dünya genelinde. İnşaat ve enerji programları genellikle yerel bir sigortacı üzerinden yapılıp uluslararası piyasada reasüre edilir; hem yerel poliçeyi hem reasürans şartlarını inceleriz. İngilizce ve Türkçe çalışırız.
 
 ### Kimler için?
 
-Proje sahipleri ve sponsorlar, EPC yüklenicileri, finansmanlı projelerde borçlular, santral ile petrol ve gaz varlıkları işletenler ve ayrıca D&O ve siber teminatı alan kurucular ve fonlar.
+Proje finansmanı ekipleri, sponsorlar ve borçlular, proje sahipleri, EPC yüklenicileri ve santral ile petrol ve gaz varlıkları işletenler.
 
-### Kredi verenlerin sigorta şartlarını finansal kapanıştan önce inceleyebilir misiniz?
+### Ücretsiz olan ne?
 
-Evet. En doğru zaman budur: her şartı piyasanın sunabileceğiyle test ederiz, böylece ek, kredinin koşulu haline gelmeden müzakere edebilirsiniz.
-
-### Ücretsiz poliçe incelemesi neleri kapsar?
-
-E-postayla en fazla 10 PDF gönderirsiniz (poliçe, teklifler, kredi veren sigorta eki veya sözleşme maddeleri). Kübra belgeleri bizzat okur ve 48 saat içinde bulunan açıklarla kısa bir yazılı değerlendirme gönderir. Ücretsizdir, yükümlülük yoktur.
+30 dakikalık bir görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
 
 ### Ücretiniz nasıl belirleniyor?
 
-Asla komisyonla değil. Ücretsiz incelemenin ötesinde destek isterseniz kapsam ve ücret önceden sizinle belirlenir.
+Asla komisyonla değil. Dosya incelemesinin veya kapanışa kadar danışmanlığın kapsamı ve ücreti önceden sizinle belirlenir.
 
 ### Nasıl iletişime geçerim?
 
-kubra@theinsuredside.com adresine e-posta gönderin.
+Bu sayfadan görüşme ayarlayın ya da kubra@theinsuredside.com adresine e-posta gönderin.
 
 
 İletişim: kubra@theinsuredside.com
@@ -820,17 +903,50 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 ---
 
-# Ücretsiz poliçe incelemesi | The Insured Side
+# Ücretsiz ön inceleme | The Insured Side
 
-Ücretsiz alıcı tarafı poliçe incelemesi: en fazla 10 PDF (poliçe, teklifler, kredi veren sigorta eki veya sözleşme maddeleri) gönderin, 48 saat içinde kısa yazılı değerlendirme alın.
+Ücretsiz ön inceleme: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. İlk mesajda tam poliçe veya finansman dosyası istenmez.
 
-PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
+Kısa bir görüşme ya da tek bir klozla başlayın.
 
-Ücretsiz, yükümlülük yok, hesap gerekmez.
+Ücretsiz, yükümlülük yok, hesap gerekmez. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
 
-1. En fazla 10 PDF ekleyin: poliçeniz, teklifler, kredi verenlerin sigorta eki veya sözleşmenin sigorta maddeleri.
-2. E-postada teminatı (örneğin CAR/EAR, DSU, santral, petrol ve gaz, D&O veya siber), projeyi veya şirketi, ülkeyi ve bakmamızı istediğiniz konuları yazın.
-3. kubra@theinsuredside.com adresine gönderin. 48 saat içinde kısa bir yazılı değerlendirme alırsınız.
+1. Proje, kredi verenler ve sigortanın durumu üzerine konuşmak için 30 dakikalık görüşme ayarlayın.
+2. Ya da emin olmadığınız tek bir klozu, örneğin test klozunu, DSU tazmin süresini veya kredi veren zeyilnamesini, proje adları, taraflar ve rakamlar çıkarılmış olarak e-postayla gönderin. O kloz için 48 saat içinde yazılı yorum alırsınız.
+3. Tam belgeler gerekirse, hiçbir şey gönderilmeden önce kapsamı, ücreti ve güvenli paylaşım yöntemini birlikte belirleriz.
+
+30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Kurucular ve fonlar için D&O, siber ve suistimal sigortası | The Insured Side
+
+Kurucular, finans ekipleri ve yatırım fonları için D&O, siber ve ticari suistimal sigortası: inşaat ve enerji çalışmamızdan ayrı, bağımsız ve alıcı tarafında destek.
+
+Kurucular ve fonlar için D&O, siber ve suistimal sigortası.
+
+İnşaat ve enerji çalışmamızdan ayrı bir hizmet: yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için bağımsız, alıcı tarafında destek. Komisyon yok.
+
+- **D&O (Yönetici Sorumluluk):** Yönetim kurulu ve yöneticiler için kişisel sorumluluk teminatı.
+- **CYBER (Siber):** Muafiyetler, bekleme süreleri ve sosyal mühendislik alt limitleri.
+- **CRIME (Ticari Suistimal):** Çalışan sadakatsizliği, dolandırıcılık ve fon transferi kayıpları.
+
+## Oturumlar
+
+- **Kurucular için D&O ve Siber: yatırımcılar ve müşteriler ne bekliyor?:** Talep edilen teminatlar, teklif karşılaştırmaları ve teminat boşlukları.
+- **45 dakikada Ticari Suç teminatı:** Ticari Suç teminatları, istisnalar ve poliçe kontrolü.
+
+## Fonlar için
+
+Portföy kurucularınız için D&O, Siber ve Ticari Suistimal üzerine ücretsiz 45 dakikalık oturum.
+Ayrıca bir portföy şirketinin poliçesi ya da teklifleri için ücretsiz bağımsız inceleme.
+
+Görüşelim: https://calendly.com/lfkubra/30min
 
 İletişim: kubra@theinsuredside.com
 
@@ -937,7 +1053,7 @@ CAR; bina, yol ve temel gibi inşaat işleri için yazılır. EAR; enerji ve pro
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -986,7 +1102,7 @@ Hayır. Kredi verenlerin danışmanı programı kredi verenler için kontrol ede
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1034,7 +1150,7 @@ Bu sözleşmeye ve işverenin işletme poliçesine bağlıdır. Önemli olan, bi
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1082,7 +1198,7 @@ Pratikte hayır. DSU, CAR veya EAR poliçesiyle birlikte yazılır ve ona bağl�
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1130,7 +1246,7 @@ Aynı kusur birçok ünitede tekrarlayan hasarlara yol açtığında, örneğin 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1178,7 +1294,7 @@ Bir tedarikçi, müşteri veya boru hattı gibi başkasına ait bir mülkteki ha
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1225,7 +1341,7 @@ Yalnızca sınırlı ölçüde. Side C belirli taleplerde şirketi korur. Siber 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1273,7 +1389,7 @@ Bazı poliçeler hukukun izin verdiği ölçüde, şartlara bağlı olarak şant
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1319,7 +1435,7 @@ Poliçe metnine bağlıdır. Pek çok siber poliçe küçük bir alt limit verir
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
@@ -1364,12 +1480,12 @@ Riskiniz için piyasayı sınamaya yetecek kadar. Karşılaştırma ancak her te
 
 ### Yenilemem için bağımsız bir inceleme alabilir miyim?
 
-Evet. The Insured Side ücretsiz ilk inceleme sunar: en fazla 10 PDF gönderin, 48 saat içinde kısa bir yazılı değerlendirme alın.
+Evet. The Insured Side ile ilk adım ücretsizdir: 30 dakikalık bir görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

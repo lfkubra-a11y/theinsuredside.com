@@ -1,8 +1,8 @@
 # The Insured Side
 
-> Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+> Independent, buyer-side insurance review before financial close: draft policy wordings and broker quotes checked against lenders' requirements and contract obligations, for construction and energy projects worldwide. Not a broker. No commission.
 
-The Insured Side is run by Kubra Oztas, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. The first policy review is free: send up to 10 PDFs (current policy, renewal terms or competing quotes) to kubra@theinsuredside.com and receive a short written review within 48 hours.
+The Insured Side is run by Kubra Oztas, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. The main paid service is the Pre-Financial Close Insurance Review: draft policy wordings and broker quotes compared against lender requirements and contract obligations, delivered as a prioritised list of coverage gaps, recommended amendments and questions for the broker, either as a one-off file review or as advisory through financial close. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed (no full policies or financing files in the first message).
 
 Focus: construction and energy insurance worldwide: Construction and Erection All Risks (CAR/EAR), delay in start-up (DSU/ALOP), lenders' insurance requirements, testing and commissioning, contract insurance clauses (FIDIC/EPC), power plants and turbines (property damage, machinery breakdown, business interruption), onshore oil, gas and petrochemical, and claims support. Also D&O, cyber and commercial crime for founders and funds. Languages: English, Turkish.
 
@@ -13,8 +13,9 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 
 ## Pages
 
-- [Home: who we are, services, lines, FAQ](https://theinsuredside.com/index.md)
-- [Free policy review: how to send documents](https://theinsuredside.com/policy-review/index.md)
+- [Home: Pre-Financial Close Insurance Review, example findings, services, FAQ](https://theinsuredside.com/index.md)
+- [Free first look: a short call or one redacted clause](https://theinsuredside.com/policy-review/index.md)
+- [D&O, cyber and crime for founders and funds](https://theinsuredside.com/founders/index.md)
 - [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
 - [For funds: free portfolio-founder session and review](https://theinsuredside.com/for-funds/index.md)
 - [Guides for insurance buyers (index)](https://theinsuredside.com/guides/index.md)
@@ -32,8 +33,9 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 
 ## Türkçe
 
-- [Home: who we are, services, lines, FAQ (TR)](https://theinsuredside.com/tr/index.md)
-- [Free policy review: how to send documents (TR)](https://theinsuredside.com/tr/policy-review/index.md)
+- [Home: Pre-Financial Close Insurance Review, example findings, services, FAQ (TR)](https://theinsuredside.com/tr/index.md)
+- [Free first look: a short call or one redacted clause (TR)](https://theinsuredside.com/tr/policy-review/index.md)
+- [D&O, cyber and crime for founders and funds (TR)](https://theinsuredside.com/tr/founders/index.md)
 - [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
 - [For funds: free portfolio-founder session and review (TR)](https://theinsuredside.com/tr/for-funds/index.md)
 - [Guides for insurance buyers (index) (TR)](https://theinsuredside.com/tr/guides/index.md)

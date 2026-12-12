@@ -1,12 +1,44 @@
-# The Insured Side | Dünya genelinde inşaat ve enerji sigortası danışmanlığı
+# The Insured Side | İnşaat ve enerji projeleri için finansal kapanış öncesi sigorta incelemesi
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+Finansal kapanış öncesi bağımsız, alıcı tarafında sigorta incelemesi: taslak poliçe metinleri ve broker teklifleri, kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırılır. Dünya genelinde inşaat ve enerji projeleri. Broker değil. Komisyon yok.
 
-> İşverenler, yükleniciler ve kredi verenler için dünya genelinde inşaat ve enerji sigortası danışmanlığı.
+Proje finansmanı ekipleri ve sponsorlar için
 
-İnşaat ve enerji sigorta programlarını satır satır inceliyorum: kredi verenlerin sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, işletmeye geçişte gecikme, santral ile petrol ve gaz işletme programları ve sözleşmelerinizin sigorta maddeleri. Yalnızca alıcı için çalışıyorum ve teminat kesinleşene kadar brokerınız ve sigortacılarınızla görüşmelerde yanınızda oluyorum.
+> Finansal Kapanış Öncesi Sigorta İncelemesi
 
-30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi veren şartları ve sözleşme yükümlülükleriyle karşılaştırıyoruz. Finansal kapanıştan önce önceliklendirilmiş teminat açıkları listesi, önerilen değişiklikler ve brokerınızla netleştirmeniz gereken soruları alırsınız.
+
+### Neyi inceliyoruz
+
+- Taslak poliçe metinleri: CAR/EAR, DSU, işletme ve sorumluluk
+- Broker teklifleri ve arkasındaki şartlar
+- Kredi verenlerin sigorta şartları ve kredi veren zeyilnamesi
+- EPC, FIDIC veya O&M sözleşmesindeki sigorta yükümlülükleri
+
+### Ne teslim ediyoruz
+
+- Önceliklendirilmiş teminat açıkları listesi
+- Brokerınıza iletilecek şekilde yazılmış önerilen değişiklikler
+- Finansal kapanıştan önce brokerınızla netleştirmeniz gereken sorular
+
+- **Tek seferlik dosya incelemesi:** Tek bir belge seti, bir kez incelenir: taslak metinler, teklifler, kredi veren şartları ve sözleşme maddeleri. Yazılı açık raporunu alırsınız. Kapsam ve ücret önceden belirlenir.
+- **Kapanışa kadar danışmanlık:** Kapanışa kadar yanınızdayız: her yeni taslak ve teklif turu incelenir, broker ve kredi veren görüşmelerine katılırız, nihai program kredi veren şartlarına göre kontrol edilir. Kapsam ve ücret önceden belirlenir.
+
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Bağımsız ve alıcı tarafında. Broker değil, sigortacı değil, komisyon yok.
+
+## Örnek çalışma: enerji projesi
+
+| Kredi veren şartı | Taslak poliçe | Tespit | Önerilen aksiyon |
+|---|---|---|---|
+| 12 haftalık sıcak test süresinin tamamı için teminat | Sıcak test 4 hafta teminat altında | Yüksek: testte 8 haftalık teminat açığı | Brokerdan 12 haftayı kapsayan revize klozu yazılı isteyin ve ek muafiyet olup olmadığını teyit edin. |
+| En az 18 aylık DSU tazmin süresi | 12 ay | Yüksek: 6 ay eksik; ana trafonun tedarik süresi 14 ay | 18 ay için şartları ve prim farkını isteyin. Sigortacılar kabul etmezse kapanıştan önce kredi verenlerin sigorta danışmanıyla görüşün. |
+| Kredi verenleri koruyan non-vitiation klozu | Kredi veren zeyilnamesi yalnızca loss payee içeriyor | Yüksek: borçlunun bir ihlali kredi verenlerin teminatını düşürebilir | Kredi verenlerin kabul ettiği formda non-vitiation klozu ekletin ve revize zeyilnameyi kredi verenlerin sigorta danışmanına gönderin. |
+| LEG 3 kusur teminatı | LEG 2 | Orta: kusurlu parçanın düzeltme maliyeti sigortasız kalıyor | LEG 3 şartlarını ve fiyatını isteyin. Alınamıyorsa muafiyeti kredi verenlerle kapanışta değil, şimdi netleştirin. |
+| Teminat vekiline 30 gün iptal bildirimi | 15 gün | Orta: kredi sözleşmesinin izin verdiğinden kısa | 30 güne çektirin; sigortacılar ısrar ederse daha kısa süre yalnızca prim ödenmemesi halinde uygulansın. |
+
+*Yalnızca örnek amaçlı kurgusal çalışmadır. Gerçek bir proje, müşteri veya işveren yoktur.*
 
 The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağımsız bir sigorta danışmanlığıdır. İşverenler, EPC yüklenicileri, sponsorlar ve kredi verenler için sigorta şartlarını, teklifleri ve poliçe metinlerini inceler, açıkları sade bir dille gösterir, brokerınız ve sigortacılarınızla görüşmelerde size destek oluruz. Broker ya da sigortacı değiliz ve komisyon geliri elde etmeyiz.
 
@@ -17,13 +49,15 @@ The Insured Side, dünya genelindeki inşaat ve enerji projeleri için bağıms�
 - **Kazancımız:** Asla komisyon değil. Ücretli her çalışma için sizinle önceden anlaşırız.
 - **Sunduğumuz:** İmzadan önce, sözleşmeniz ve kredi verenlerin şartlarıyla karşılaştırılmış, poliçe metni düzeyinde bulgular.
 
-## Ücretsiz poliçe incelemesi
+## Ücretsiz ilk adım
 
-Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
+Küçük başlayalım: kısa bir görüşme ya da tek bir kloz.
 
-01. **Gönderin:** E-postayla en fazla 10 PDF: poliçe, teklifler, kredi verenlerin sigorta eki veya sözleşmenin sigorta maddeleri. Hesap gerekmez.
-02. **İnceleme:** Belgeleriniz bağımsız bir sigorta danışmanı tarafından bizzat okunur ve satır satır birbiriyle karşılaştırılır.
-03. **Yazılı değerlendirme:** 48 saat içinde kısa bir yazılı değerlendirme. Ücretsiz, yükümlülük yok.
+Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 dakikalık bir görüşmeyle ya da isimleri ve rakamları çıkarılmış tek bir klozla başlayın. Tam belgeler gerekirse kapsamı ve güvenli paylaşım yöntemini önce birlikte belirleriz.
+
+01. **Konuşalım:** Proje, kredi verenler ve sigortanın durumu üzerine 30 dakikalık görüşme. Belge gerekmez.
+02. **Ya da tek bir kloz gönderin:** Emin olmadığınız tek bir kloz; isimler, taraflar ve rakamlar çıkarılmış olarak. O kloz için 48 saat içinde yazılı yorum.
+03. **Kapsamda anlaşalım:** Tam belgeler gerekirse, hiçbir şey gönderilmeden önce kapsamı, ücreti ve güvenli paylaşım yöntemini belirleriz.
 
 ## Branşlar
 
@@ -43,30 +77,17 @@ Belgeleri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
 - **Santraller ve türbinler:** Gaz, buhar, rüzgar, güneş ve hidro santralleri: mal hasarı, makine kırılması ve kar kaybı, seri hasar klozları, prototip ve yeni teknoloji istisnaları ve üretici garantisiyle ilişki.
 - **Petrol, gaz ve petrokimya:** Kara tesisleri, rafineriler ve terminaller: mal hasarı ve kar kaybı programları, bağlı kar kaybı, proses ve kirlenme ifadeleri ve kuyu kontrolü gibi özel teminatlar.
 - **Hasar desteği:** Bildirim ve poliçe şartlarını sizinle birlikte okumak, hasar pozisyonunu hazırlamak ve eksperler ile sigortacılarla görüşmelerde yanınızda olmak.
-
-## Kurucular ve fonlar için de: D&O, siber ve suistimal.
-
-Yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için ayrı bir hizmet.
-
-- **D&O (Yönetici Sorumluluk):** Yönetim kurulu ve yöneticiler için kişisel sorumluluk teminatı.
-- **CYBER (Siber):** Muafiyetler, bekleme süreleri ve sosyal mühendislik alt limitleri.
-- **CRIME (Ticari Suistimal):** Çalışan sadakatsizliği, dolandırıcılık ve fon transferi kayıpları.
+- **İnşaat ve işletme sorumluluk teminatları:** İnşaat ve işletme sahaları için üçüncü şahıs ve işveren sorumluluğu: limitler, çapraz sorumluluk, işveren tazmin hükmü, ani ve beklenmedik kirlenme ve teminatın sözleşmedeki tazmin hükümleriyle ilişkisi.
 
 ## Nasıl çalışıyoruz
 
-1. **Ücretsiz ilk inceleme:** poliçenizi, tekliflerinizi veya kredi veren ekini gönderin, 48 saat içinde kısa bir yazılı değerlendirme alın.
-1. **Kapsamda anlaşalım:** daha fazla destek isterseniz yapılacak işi ve şartları önceden birlikte belirleriz.
+1. **Ücretsiz ilk adım:** 30 dakikalık görüşme ya da isimleri çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+1. **Kapsamda anlaşalım:** tek seferlik dosya incelemesi veya kapanışa kadar danışmanlık; ücret ve güvenli belge paylaşım yöntemi önceden belirlenir.
 1. **İmzaya kadar sizin tarafınızda:** teminat kesinleşene kadar şartlar, poliçe metnine ilişkin sorular ve müzakere desteği; hasar olursa yine yanınızda.
 
-## Oturumlar
+## Ayrıca: D&O, siber ve suistimal
 
-- **Kurucular için D&O ve Siber: yatırımcılar ve müşteriler ne bekliyor?:** Talep edilen teminatlar, teklif karşılaştırmaları ve teminat boşlukları.
-- **45 dakikada Ticari Suç teminatı:** Ticari Suç teminatları, istisnalar ve poliçe kontrolü.
-
-## Fonlar için
-
-Portföy kurucularınız için D&O, Siber ve Ticari Suistimal üzerine ücretsiz 45 dakikalık oturum.
-Ayrıca bir portföy şirketinin poliçesi ya da teklifleri için ücretsiz bağımsız inceleme.
+Yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için ayrı bir sayfamız var. https://theinsuredside.com/tr/founders/
 
 ## Danışmanınız: Kübra Öztaş
 
@@ -80,29 +101,33 @@ Her incelemeyi Kübra bizzat yapar.
 
 Hayır. The Insured Side yalnızca sigorta alıcısı için çalışan bağımsız bir danışmanlıktır. Teminat plase etmeyiz, poliçe satmayız, sigortacılardan veya brokerlardan komisyon almayız.
 
+### Finansal kapanış öncesi sigorta incelemesi nedir?
+
+Taslak poliçe metinlerinizi ve broker tekliflerinizi kredi verenlerin sigorta şartları ve sözleşme yükümlülüklerinizle karşılaştırır, finansal kapanıştan önce önceliklendirilmiş teminat açıkları listesi, önerilen değişiklikler ve brokerınıza sorulacak soruları teslim ederiz. Tek seferlik dosya incelemesi ya da kapanışa kadar danışmanlık olabilir.
+
+### Kredi verenlerin sigorta şartlarını finansal kapanıştan önce inceleyebilir misiniz?
+
+Evet. En doğru zaman budur: her şartı piyasanın sunabileceğiyle test ederiz, böylece ek, kredinin koşulu haline gelmeden müzakere edebilirsiniz.
+
 ### Nerede çalışıyorsunuz?
 
 Dünya genelinde. İnşaat ve enerji programları genellikle yerel bir sigortacı üzerinden yapılıp uluslararası piyasada reasüre edilir; hem yerel poliçeyi hem reasürans şartlarını inceleriz. İngilizce ve Türkçe çalışırız.
 
 ### Kimler için?
 
-Proje sahipleri ve sponsorlar, EPC yüklenicileri, finansmanlı projelerde borçlular, santral ile petrol ve gaz varlıkları işletenler ve ayrıca D&O ve siber teminatı alan kurucular ve fonlar.
+Proje finansmanı ekipleri, sponsorlar ve borçlular, proje sahipleri, EPC yüklenicileri ve santral ile petrol ve gaz varlıkları işletenler.
 
-### Kredi verenlerin sigorta şartlarını finansal kapanıştan önce inceleyebilir misiniz?
+### Ücretsiz olan ne?
 
-Evet. En doğru zaman budur: her şartı piyasanın sunabileceğiyle test ederiz, böylece ek, kredinin koşulu haline gelmeden müzakere edebilirsiniz.
-
-### Ücretsiz poliçe incelemesi neleri kapsar?
-
-E-postayla en fazla 10 PDF gönderirsiniz (poliçe, teklifler, kredi veren sigorta eki veya sözleşme maddeleri). Kübra belgeleri bizzat okur ve 48 saat içinde bulunan açıklarla kısa bir yazılı değerlendirme gönderir. Ücretsizdir, yükümlülük yoktur.
+30 dakikalık bir görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
 
 ### Ücretiniz nasıl belirleniyor?
 
-Asla komisyonla değil. Ücretsiz incelemenin ötesinde destek isterseniz kapsam ve ücret önceden sizinle belirlenir.
+Asla komisyonla değil. Dosya incelemesinin veya kapanışa kadar danışmanlığın kapsamı ve ücreti önceden sizinle belirlenir.
 
 ### Nasıl iletişime geçerim?
 
-kubra@theinsuredside.com adresine e-posta gönderin.
+Bu sayfadan görüşme ayarlayın ya da kubra@theinsuredside.com adresine e-posta gönderin.
 
 
 İletişim: kubra@theinsuredside.com

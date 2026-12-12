@@ -1,14 +1,16 @@
-# Ücretsiz poliçe incelemesi | The Insured Side
+# Ücretsiz ön inceleme | The Insured Side
 
-Ücretsiz alıcı tarafı poliçe incelemesi: en fazla 10 PDF (poliçe, teklifler, kredi veren sigorta eki veya sözleşme maddeleri) gönderin, 48 saat içinde kısa yazılı değerlendirme alın.
+Ücretsiz ön inceleme: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. İlk mesajda tam poliçe veya finansman dosyası istenmez.
 
-PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
+Kısa bir görüşme ya da tek bir klozla başlayın.
 
-Ücretsiz, yükümlülük yok, hesap gerekmez.
+Ücretsiz, yükümlülük yok, hesap gerekmez. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
 
-1. En fazla 10 PDF ekleyin: poliçeniz, teklifler, kredi verenlerin sigorta eki veya sözleşmenin sigorta maddeleri.
-2. E-postada teminatı (örneğin CAR/EAR, DSU, santral, petrol ve gaz, D&O veya siber), projeyi veya şirketi, ülkeyi ve bakmamızı istediğiniz konuları yazın.
-3. kubra@theinsuredside.com adresine gönderin. 48 saat içinde kısa bir yazılı değerlendirme alırsınız.
+1. Proje, kredi verenler ve sigortanın durumu üzerine konuşmak için 30 dakikalık görüşme ayarlayın.
+2. Ya da emin olmadığınız tek bir klozu, örneğin test klozunu, DSU tazmin süresini veya kredi veren zeyilnamesini, proje adları, taraflar ve rakamlar çıkarılmış olarak e-postayla gönderin. O kloz için 48 saat içinde yazılı yorum alırsınız.
+3. Tam belgeler gerekirse, hiçbir şey gönderilmeden önce kapsamı, ücreti ve güvenli paylaşım yöntemini birlikte belirleriz.
+
+30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min
 
 İletişim: kubra@theinsuredside.com
 

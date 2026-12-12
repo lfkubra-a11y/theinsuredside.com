@@ -34,12 +34,12 @@ Enough to test the market for your risk. The comparison only helps if every quot
 
 ### Can I get an independent review of my renewal?
 
-Yes. The Insured Side gives a free first review: send up to 10 PDFs and receive a short written review within 48 hours.
+Yes. The first step with The Insured Side is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Send the documents. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
