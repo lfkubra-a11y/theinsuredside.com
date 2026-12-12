@@ -38,7 +38,12 @@ No. The lenders' adviser checks the programme for the lenders. A buyer-side revi
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+## Need this checked on your project?
+
+This is the work of the Pre-Financial Close Insurance Review: we test the lenders' insurance schedule, the draft wordings and the broker quotes against each other and against what the market will offer, and you receive a prioritised list of gaps, amendments and questions for your broker before financial close. It can be a one-off file review or support through to close. The first step is free: a 30-minute call, or one clause with names and figures removed.
+
+Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
 
 Contact: kubra@theinsuredside.com
 

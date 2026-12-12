@@ -38,7 +38,12 @@ Hayır. Kredi verenlerin danışmanı programı kredi verenler için kontrol ede
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+## Bunun projenizde kontrol edilmesi mi gerekiyor?
+
+Bu, Finansal Kapanış Öncesi Sigorta İncelemesi'nin konusu: kredi verenlerin sigorta ekini, taslak poliçe metinlerini ve broker tekliflerini birbirleriyle ve piyasanın sunabileceğiyle karşılaştırırız; finansal kapanıştan önce önceliklendirilmiş açıklar, değişiklik önerileri ve brokerınıza sorulacak sorular listesini alırsınız. Tek dosyalık inceleme ya da kapanışa kadar destek olabilir. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
+
+Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
 
 İletişim: kubra@theinsuredside.com
 
