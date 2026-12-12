@@ -1,6 +1,6 @@
 # Oturumlar | The Insured Side
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+Sigorta alıcıları için D&O, siber ve ticari suistimal üzerine kısa çalışma oturumları: yatırımcılar ve müşteriler ne ister, poliçe metni nasıl okunur.
 
 Sigorta alıcıları için kısa çalışma oturumları.
 

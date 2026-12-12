@@ -1,6 +1,6 @@
 # Ücretsiz poliçe incelemesi | The Insured Side
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+Ücretsiz alıcı tarafı poliçe incelemesi: en fazla 10 PDF (poliçe, teklifler, kredi veren sigorta eki veya sözleşme maddeleri) gönderin, 48 saat içinde kısa yazılı değerlendirme alın.
 
 PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın.
 

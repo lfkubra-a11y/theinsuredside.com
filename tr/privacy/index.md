@@ -1,6 +1,6 @@
 # Gizlilik bildirimi | The Insured Side
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+The Insured Side gizlilik bildirimi: bu siteden e-postayla gönderdiklerinizde ne topluyoruz, neden kullanıyoruz ve bize nasıl ulaşırsınız.
 
 ## Biz kimiz
 

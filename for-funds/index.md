@@ -1,6 +1,6 @@
 # For funds | The Insured Side
 
-Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+A free 45-minute session for your portfolio founders on D&O, cyber and commercial crime, plus a free independent review of a portfolio company's policy or quotes.
 
 Insurance clarity for your portfolio founders.
 

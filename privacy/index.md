@@ -1,6 +1,6 @@
 # Privacy notice | The Insured Side
 
-Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+Privacy notice for The Insured Side: what we collect when you email us from this website, why we use it and how to contact us.
 
 ## Who we are
 

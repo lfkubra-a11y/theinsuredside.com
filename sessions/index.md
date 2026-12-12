@@ -1,6 +1,6 @@
 # Sessions | The Insured Side
 
-Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+Short working sessions for insurance buyers on D&O, cyber and commercial crime: what investors and customers require, and how to read the wording.
 
 Short working sessions for insurance buyers.
 

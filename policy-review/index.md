@@ -1,6 +1,6 @@
 # Free policy review | The Insured Side
 
-Independent, buyer-side insurance consulting for construction and energy projects worldwide: lenders' insurance requirements, CAR/EAR wordings, testing and commissioning, DSU/ALOP, power and turbines, oil, gas and petrochemical. No commission.
+Free buyer-side policy review: email up to 10 PDFs (policy, quotes, lenders' insurance schedule or contract clauses) and get a short written review within 48 hours.
 
 Send the PDFs. Get a short written review within 48 hours.
 

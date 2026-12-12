@@ -1,6 +1,6 @@
 # Fonlar için | The Insured Side
 
-Dünya genelinde inşaat ve enerji projeleri için bağımsız, alıcı tarafında sigorta danışmanlığı: kredi veren sigorta şartları, CAR/EAR poliçe metinleri, test ve devreye alma, DSU/ALOP, santraller ve türbinler, petrol, gaz ve petrokimya. Komisyon yok.
+Portföy kurucularınız için D&O, siber ve ticari suistimal üzerine ücretsiz 45 dakikalık oturum ve bir portföy şirketinin poliçesi için ücretsiz bağımsız inceleme.
 
 Portföy kurucularınız için sigorta netliği.
 
