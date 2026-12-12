@@ -151,6 +151,263 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 ---
 
+# Guides for insurance buyers. | The Insured Side
+
+Plain-language checklists for construction, D&O, cyber and crime cover, written from the buyer's side.
+
+- [CAR insurance for construction projects in the UAE: what to check](https://theinsuredside.com/guides/uae-construction-car-insurance/index.md): A buyer-side checklist for Construction All Risks (CAR) insurance on UAE projects: sum insured, deductibles, defects cover, maintenance period and contract requirements.
+- [D&O insurance for startups: what investors expect and what to check](https://theinsuredside.com/guides/startup-d-and-o-insurance/index.md): What Directors and Officers (D&O) insurance does for a startup, why investors ask for it after a funding round, and the policy points to check before you buy.
+- [Cyber insurance for startups: the clauses that decide a claim](https://theinsuredside.com/guides/startup-cyber-insurance/index.md): How cyber insurance works for a startup, what customers and investors ask for, and the clauses to compare: waiting periods, retentions, social engineering and security conditions.
+- [Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md): What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
+- [Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md): A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# CAR insurance for construction projects in the UAE: what to check | The Insured Side
+
+A buyer-side checklist for Construction All Risks (CAR) insurance on UAE projects: sum insured, deductibles, defects cover, maintenance period and contract requirements.
+
+By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+
+Construction All Risks (CAR) insurance covers physical loss or damage to the contract works and, usually in a second section, third-party liability during the build. On UAE projects the policy is often arranged by the main contractor or the employer to meet the construction contract. Two CAR quotes can look alike on the schedule and still pay very differently after a loss. These are the points to read before you sign.
+
+## What to check
+
+1. **Sum insured:** It should match the full contract value, including materials, free-issue materials supplied by the employer, fees and any price escalation. Under-insurance can reduce every claim, not only the large ones.
+2. **Deductibles:** Look for a separate, higher deductible for natural perils such as flood, storm and earthquake, and for testing and commissioning. Heavy rain and flash flooding are real risks in the UAE, so this number matters.
+3. **Defects (LEG clauses):** The defects clause decides whether damage caused by faulty design, materials or workmanship is covered. LEG 1, LEG 2 and LEG 3 give very different results. Check which one applies and to which section.
+4. **Testing and commissioning:** Check how long hot testing is covered, which plant is included and whether a higher deductible applies.
+5. **Maintenance period:** Check whether cover during the defects liability period is 'visits' only or 'extended maintenance', and that its length matches the contract.
+6. **Third-party liability:** Check the limit per occurrence, cross liability between insured parties, and whether damage to the employer's existing property is included.
+7. **Contract requirements:** Read the insurance clause of the construction contract (often FIDIC-based in the UAE) and tick each required cover, limit, named insured and waiver against the policy.
+8. **Local placement:** Cover for UAE risks is generally placed with insurers licensed in the UAE. Ask who the local insurer is and how claims will be handled on site.
+
+## Gaps that often appear
+
+- Off-site storage and inland transit of materials not covered, or covered with a low sub-limit.
+- Contractor's plant and equipment assumed to be in the policy when it is not.
+- Subcontractors not named as insured, or no waiver of subrogation in their favour.
+- A policy period that ends before practical completion, with no agreed extension terms.
+- Expediting costs and extra charges for overtime or air freight left out.
+
+## Questions
+
+### Who should buy CAR insurance on a UAE project?
+
+The construction contract decides. It is often the main contractor, sometimes the employer through a project policy. Either way, all parties who need protection should be named as insured.
+
+### Is contractor's plant covered by CAR?
+
+Not always. Plant and equipment is often insured separately or added as its own section. Check the schedule.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# D&O insurance for startups: what investors expect and what to check | The Insured Side
+
+What Directors and Officers (D&O) insurance does for a startup, why investors ask for it after a funding round, and the policy points to check before you buy.
+
+By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+
+Directors and Officers (D&O) insurance protects the people who run a company against claims for alleged wrongful acts in their management role, and protects the company when it pays those costs for them. Investors often ask for it when they take a board seat. A D&O quote is short, but the wording decides who is covered, for what, and for how long.
+
+## What to check
+
+1. **Side A, B and C:** Side A pays directors when the company cannot indemnify them. Side B reimburses the company when it does. Side C covers the company itself for certain claims. Check which parts are in the quote and whether they share one limit.
+2. **Who is insured:** Check that past, present and future directors and officers are covered, including directors nominated by investors and employees named in a claim.
+3. **Definition of claim:** A broad definition includes written demands, regulatory investigations and formal enquiries, not only lawsuits.
+4. **Limit and retention:** One shared limit can be used up by a single claim. Check the retention, especially for securities or employment-related claims.
+5. **Insured vs insured exclusion:** Claims between insured persons or by the company are often excluded. Check the carve-backs, for example for derivative actions and claims by a liquidator.
+6. **Prior acts and continuity:** Check the retroactive or continuity date so that past decisions are not left without cover.
+7. **Run-off on exit:** If the company is sold, merged or wound down, a run-off period (often six years) keeps cover for past acts. Check the terms and the cost before a deal.
+
+## Gaps that often appear
+
+- Investor-nominated directors left out, or only covered through the fund's own policy.
+- Fines, penalties and regulatory costs assumed to be covered when the wording excludes them or local law does not allow it.
+- No order of payments clause, so the company's claim can use up the limit meant for individuals.
+- A change of control clause that ends cover for new acts on a sale, with no agreed run-off.
+
+## Questions
+
+### When does a startup need D&O insurance?
+
+Often at the first priced funding round, when an investor joins the board, or before hiring senior directors. Some term sheets make it a condition.
+
+### Does D&O cover the company's own losses?
+
+Only in a limited way. Side C covers the company for certain claims. Operational losses such as a cyber incident or fraud need their own cover.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Cyber insurance for startups: the clauses that decide a claim | The Insured Side
+
+How cyber insurance works for a startup, what customers and investors ask for, and the clauses to compare: waiting periods, retentions, social engineering and security conditions.
+
+By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+
+Cyber insurance pays for the response to a data breach or system attack, for the business lost while systems are down, and for claims from people whose data was affected. Customers increasingly ask for it in contracts. Quotes differ most in the details below, and those details decide whether a claim is paid.
+
+## What to check
+
+1. **First-party cover:** Incident response, forensic and legal costs, data restoration, ransomware response and business interruption. Check each has its own limit or sub-limit.
+2. **Business interruption waiting period:** Loss is usually paid only after systems have been down for a set number of hours. Compare the waiting period across quotes.
+3. **Dependent business interruption:** Check whether an outage at a cloud provider or another supplier is covered, and at what sub-limit.
+4. **Third-party cover:** Privacy and network security liability, and regulatory defence and penalties where the law allows them to be insured.
+5. **Social engineering:** Payments sent to a fraudster after a fake email are often covered only with a small sub-limit, or only under a crime policy. Check where this sits.
+6. **Security conditions:** Some policies require multi-factor authentication, backups or patching. If a condition is not met, a claim can be reduced or refused. Make sure the answers in the proposal form are accurate.
+7. **Exclusions:** Read the war and state-backed attack wording, the infrastructure exclusion and any exclusion for unpatched systems.
+8. **Contract requirements:** Compare the limit and cover your customer contracts ask for, including technology errors and omissions if you provide software or services.
+
+## Gaps that often appear
+
+- Business interruption limited to the insured's own systems, with no cover for a cloud provider outage.
+- Social engineering fraud left to the crime policy, which the company does not have.
+- Proposal form answers about security controls that were not true when signed.
+- Customer contracts requiring a higher limit than the policy provides.
+
+## Questions
+
+### Is cyber insurance the same as technology E&O?
+
+No. Cyber covers breaches and attacks. Technology errors and omissions covers claims that your product or service failed. They are often sold together, but check both are included.
+
+### Does cyber insurance pay ransoms?
+
+Some policies cover extortion costs where the law allows it, with conditions. Sanctions rules and local law can prevent payment.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Commercial crime and social-engineering fraud cover: what to check | The Insured Side
+
+What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
+
+By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+
+Commercial crime insurance covers money and property lost through dishonesty: theft by employees, fraud by outsiders, forged documents and fraudulent transfers. Social-engineering fraud, where someone is tricked into paying a fake supplier or a fake executive, is now one of the most common losses. Many policies treat it differently from other crime.
+
+## What to check
+
+1. **Insuring clauses:** Employee dishonesty, third-party fraud, computer and funds transfer fraud, forgery, and money and securities. Check each one is in the policy.
+2. **Social engineering:** Often covered only by a separate clause with a low sub-limit. Check the limit against the size of payments your team makes.
+3. **Verification conditions:** Some policies pay social-engineering losses only if a change of bank details was checked by a call-back to a known number. Make sure the process in the policy is the process your team follows.
+4. **Discovery or loss sustained:** A discovery basis covers losses found during the policy period even if they started earlier. A loss sustained basis covers losses that happen in the period. Check which applies and any retroactive date.
+5. **Notice and proof of loss:** Crime policies set strict deadlines to notify and to prove the loss. Know them before you need them.
+6. **Overlap with cyber:** Decide which policy answers a fraudulent transfer after an email account is hacked, so that neither excludes it.
+
+## Gaps that often appear
+
+- A social-engineering sub-limit far below a single typical supplier payment.
+- A call-back condition the finance team does not actually follow.
+- Losses through a subsidiary or a third-party payroll provider not covered.
+- Investigation costs to establish the loss left out.
+
+## Questions
+
+### Is invoice fraud covered by cyber insurance or crime insurance?
+
+It depends on the wording. Many cyber policies give a small sub-limit. Crime policies usually give more, often under a social-engineering clause. Check both.
+
+### Does crime insurance cover fraud by a director?
+
+Usually yes for employees and often for directors acting as employees, but some policies exclude owners or large shareholders. Check the definitions.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Before you renew: a buyer-side checklist for comparing insurance quotes | The Insured Side
+
+A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
+
+By Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+
+At renewal, quotes arrive in different formats and with different wording. The cheapest premium is not always the lowest cost once a claim comes in. This checklist puts every quote on the same rows so you can decide on facts.
+
+## What to check
+
+1. **Start early:** Begin 90 to 120 days before expiry. Late renewals leave no time to question terms.
+2. **Share accurate information:** Changes in revenue, activities, locations and claims since last year. Wrong or missing information can affect cover later.
+3. **Limits and sub-limits:** Put each limit and sub-limit side by side. A high headline limit can hide low sub-limits where your real risk is.
+4. **Deductibles and retentions:** Compare per claim and in total, including special deductibles for particular perils or claim types.
+5. **Exclusions and endorsements:** List what each quote adds or removes compared with the expiring policy.
+6. **Conditions and warranties:** Security, maintenance or reporting conditions can reduce or remove cover if they are not met.
+7. **Territory and jurisdiction:** Check where losses and claims are covered, especially for exports, remote staff and overseas projects.
+8. **Claims-made dates:** For liability lines written on a claims-made basis, keep the retroactive date and check notice deadlines.
+9. **Total cost:** Premium plus tax, fees and any instalment charges, against the deductible you would carry in a typical loss.
+10. **Contract requirements:** Tick the insurance clauses of your key contracts against the new policy before you bind.
+
+## Gaps that often appear
+
+- A new exclusion added at renewal without being highlighted.
+- A retroactive date reset to the new policy start date.
+- A sub-limit lowered while the headline limit stayed the same.
+- Changes in the business not disclosed to the insurer.
+
+## Questions
+
+### How many quotes should I compare?
+
+Enough to test the market for your risk. The comparison only helps if every quote is read on the same rows.
+
+### Can I get an independent review of my renewal?
+
+Yes. The Insured Side gives a free first review: send up to 10 PDFs and receive a short written review within 48 hours.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Send the PDFs. Get a short written review within 48 hours. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
 # Privacy notice | The Insured Side
 
 Independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. Free policy review within 48 hours. No commission.
@@ -332,6 +589,263 @@ Portföy kurucularınız için sigorta netliği.
 - **Bir portföy şirketinin poliçe ya da teklifleri için ücretsiz bağımsız inceleme:** Kısa bir yazılı değerlendirmede birebir karşılaştırma ve teminat açıkları.
 
 Talep etmek için adınızı, fonunuzu ve portföy şirketi sayısını e-postayla gönderin.
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Sigorta alıcıları için rehberler. | The Insured Side
+
+İnşaat, D&O, siber ve ticari suistimal teminatları için alıcı tarafından, sade bir dille yazılmış kontrol listeleri.
+
+- [BAE'deki inşaat projeleri için CAR sigortası: nelere bakmalı](https://theinsuredside.com/tr/guides/uae-construction-car-insurance/index.md): BAE projelerinde İnşaat Tüm Riskler (CAR) sigortası için alıcı tarafı kontrol listesi: sigorta bedeli, muafiyetler, kusur teminatı, bakım dönemi ve sözleşme şartları.
+- [Girişimler için D&O sigortası: yatırımcılar ne bekler, nelere bakmalı](https://theinsuredside.com/tr/guides/startup-d-and-o-insurance/index.md): Yönetici Sorumluluk (D&O) sigortasının bir girişim için ne yaptığı, yatırımcıların fonlama turundan sonra neden istediği ve satın almadan önce kontrol edilecek poliçe noktaları.
+- [Girişimler için siber sigorta: hasar ödemesini belirleyen klozlar](https://theinsuredside.com/tr/guides/startup-cyber-insurance/index.md): Siber sigortanın bir girişim için nasıl çalıştığı, müşterilerin ve yatırımcıların ne istediği ve karşılaştırılacak klozlar: bekleme süreleri, muafiyetler, sosyal mühendislik ve güvenlik şartları.
+- [Ticari suistimal ve sosyal mühendislik dolandırıcılığı teminatı: nelere bakmalı](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md): Ticari suistimal sigortasının neleri karşıladığı, sosyal mühendislik ve sahte fatura dolandırıcılığının nasıl ele alındığı ve bir dolandırıcılık kaybının ödenip ödenmeyeceğini belirleyen şartlar.
+- [Yenilemeden önce: sigorta tekliflerini karşılaştırmak için alıcı tarafı kontrol listesi](https://theinsuredside.com/tr/guides/insurance-renewal-quote-comparison-checklist/index.md): Yenilemede ticari sigorta tekliflerini karşılaştırmak için pratik kontrol listesi: limitler, muafiyetler, alt limitler, istisnalar, şartlar, coğrafi kapsam ve gerçek toplam maliyet.
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# BAE'deki inşaat projeleri için CAR sigortası: nelere bakmalı | The Insured Side
+
+BAE projelerinde İnşaat Tüm Riskler (CAR) sigortası için alıcı tarafı kontrol listesi: sigorta bedeli, muafiyetler, kusur teminatı, bakım dönemi ve sözleşme şartları.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+
+İnşaat Tüm Riskler (CAR) sigortası, inşaat süresince sözleşme işlerinde oluşan fiziksel hasarı ve genellikle ikinci bir bölümde üçüncü şahıs sorumluluğunu karşılar. BAE projelerinde poliçe çoğu zaman inşaat sözleşmesinin şartlarını karşılamak için ana yüklenici veya işveren tarafından yaptırılır. İki CAR teklifi poliçe özetinde birbirine benzeyebilir ama hasar sonrasında çok farklı ödeyebilir. İmzalamadan önce okunması gereken noktalar şunlar.
+
+## Nelere bakmalı
+
+1. **Sigorta bedeli:** İşverenin sağladığı malzemeler, ücretler ve fiyat artışları dahil tam sözleşme bedeliyle uyumlu olmalı. Eksik sigorta yalnızca büyük hasarları değil, her hasarı azaltabilir.
+2. **Muafiyetler:** Sel, fırtına ve deprem gibi doğal afetler ile test ve devreye alma için ayrı ve daha yüksek bir muafiyet olup olmadığına bakın. BAE'de yoğun yağış ve ani sel gerçek bir risk olduğu için bu rakam önemlidir.
+3. **Kusur (LEG klozları):** Kusur klozu, hatalı tasarım, malzeme veya işçilikten doğan hasarın karşılanıp karşılanmadığını belirler. LEG 1, LEG 2 ve LEG 3 çok farklı sonuçlar verir. Hangisinin hangi bölüme uygulandığını kontrol edin.
+4. **Test ve devreye alma:** Sıcak testin ne kadar süre teminat altında olduğunu, hangi ekipmanın dahil olduğunu ve daha yüksek bir muafiyet olup olmadığını kontrol edin.
+5. **Bakım dönemi:** Kusur sorumluluk dönemindeki teminatın yalnızca 'ziyaret' mi yoksa 'genişletilmiş bakım' mı olduğunu ve süresinin sözleşmeyle uyumlu olduğunu kontrol edin.
+6. **Üçüncü şahıs sorumluluğu:** Olay başı limiti, sigortalılar arası çapraz sorumluluğu ve işverenin mevcut mülküne gelen zararın dahil olup olmadığını kontrol edin.
+7. **Sözleşme şartları:** İnşaat sözleşmesinin sigorta maddesini (BAE'de çoğunlukla FIDIC esaslı) okuyun ve istenen her teminatı, limiti, sigortalı adını ve rücudan feragati poliçede tek tek işaretleyin.
+8. **Yerel plasman:** BAE riskleri genellikle BAE'de lisanslı sigortacılara yaptırılır. Yerel sigortacının kim olduğunu ve hasarların sahada nasıl yönetileceğini sorun.
+
+## Sık görülen açıklar
+
+- Malzemelerin şantiye dışında depolanması ve yurt içi taşıması teminat dışı ya da düşük bir alt limitle sınırlı.
+- Yüklenicinin iş makineleri ve ekipmanı poliçede sanılıyor ama yok.
+- Alt yükleniciler sigortalı olarak yazılmamış ya da lehlerine rücudan feragat yok.
+- Poliçe süresi geçici kabulden önce bitiyor ve uzatma şartları belirlenmemiş.
+- Fazla mesai veya hava kargosu gibi hızlandırma masrafları teminat dışında bırakılmış.
+
+## Sorular
+
+### BAE'deki bir projede CAR sigortasını kim yaptırmalı?
+
+Bunu inşaat sözleşmesi belirler. Çoğu zaman ana yüklenici, bazen de proje poliçesiyle işveren yaptırır. Her durumda korunması gereken tüm taraflar sigortalı olarak yazılmalıdır.
+
+### Yüklenicinin iş makineleri CAR kapsamında mı?
+
+Her zaman değil. İş makineleri ve ekipman çoğunlukla ayrı sigortalanır ya da ayrı bir bölüm olarak eklenir. Poliçe özetini kontrol edin.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Girişimler için D&O sigortası: yatırımcılar ne bekler, nelere bakmalı | The Insured Side
+
+Yönetici Sorumluluk (D&O) sigortasının bir girişim için ne yaptığı, yatırımcıların fonlama turundan sonra neden istediği ve satın almadan önce kontrol edilecek poliçe noktaları.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+
+Yönetici Sorumluluk (D&O) sigortası, şirketi yöneten kişileri yönetim görevleri sırasındaki iddia edilen hatalı işlemlerden doğan taleplere karşı korur ve bu masrafları onlar için ödeyen şirketi de korur. Yatırımcılar yönetim kurulunda yer aldıklarında çoğu zaman bu sigortayı ister. Bir D&O teklifi kısadır, ama kimin, neye karşı ve ne kadar süre korunduğunu poliçe metni belirler.
+
+## Nelere bakmalı
+
+1. **Side A, B ve C:** Side A, şirket tazmin edemediğinde yöneticilere öder. Side B, şirket tazmin ettiğinde şirkete geri öder. Side C belirli taleplerde şirketin kendisini korur. Teklifte hangilerinin olduğunu ve tek bir limiti paylaşıp paylaşmadıklarını kontrol edin.
+2. **Kimler sigortalı:** Yatırımcıların atadığı yöneticiler ve talepte adı geçen çalışanlar dahil geçmiş, mevcut ve gelecekteki yöneticilerin kapsamda olduğunu kontrol edin.
+3. **Talep tanımı:** Geniş bir tanım yalnızca davaları değil, yazılı talepleri, düzenleyici soruşturmaları ve resmi incelemeleri de kapsar.
+4. **Limit ve muafiyet:** Tek bir ortak limit tek bir talepte tükenebilir. Özellikle menkul kıymet veya istihdamla ilgili taleplerde muafiyeti kontrol edin.
+5. **Sigortalının sigortalıya karşı talebi istisnası:** Sigortalı kişiler arasındaki veya şirketin açtığı talepler çoğunlukla istisnadır. Örneğin pay sahibi davaları ve tasfiye memurunun talepleri için tanınan istisnaları kontrol edin.
+6. **Geçmiş işlemler ve süreklilik:** Geçmiş kararların teminatsız kalmaması için geriye dönük ya da süreklilik tarihini kontrol edin.
+7. **Çıkışta uzatılmış bildirim süresi:** Şirket satılır, birleşir veya tasfiye edilirse, uzatılmış bildirim süresi (çoğunlukla altı yıl) geçmiş işlemler için teminatı sürdürür. Bir işlemden önce şartlarını ve maliyetini kontrol edin.
+
+## Sık görülen açıklar
+
+- Yatırımcıların atadığı yöneticiler kapsam dışı ya da yalnızca fonun kendi poliçesiyle korunuyor.
+- Para cezaları ve düzenleyici masrafların karşılandığı varsayılıyor, oysa poliçe metni bunları istisna ediyor ya da yerel hukuk izin vermiyor.
+- Ödeme önceliği klozu yok, bu yüzden şirketin talebi kişiler için ayrılan limiti tüketebiliyor.
+- Kontrol değişikliği klozu satışta yeni işlemler için teminatı bitiriyor ve uzatılmış bildirim süresi kararlaştırılmamış.
+
+## Sorular
+
+### Bir girişimin D&O sigortasına ne zaman ihtiyacı olur?
+
+Çoğu zaman ilk değerlemeli fonlama turunda, bir yatırımcı yönetim kuruluna girdiğinde ya da üst düzey yöneticiler işe alınmadan önce. Bazı yatırım şartnameleri bunu koşul yapar.
+
+### D&O şirketin kendi kayıplarını karşılar mı?
+
+Yalnızca sınırlı ölçüde. Side C belirli taleplerde şirketi korur. Siber olay veya dolandırıcılık gibi operasyonel kayıplar için ayrı teminat gerekir.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Girişimler için siber sigorta: hasar ödemesini belirleyen klozlar | The Insured Side
+
+Siber sigortanın bir girişim için nasıl çalıştığı, müşterilerin ve yatırımcıların ne istediği ve karşılaştırılacak klozlar: bekleme süreleri, muafiyetler, sosyal mühendislik ve güvenlik şartları.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+
+Siber sigorta; veri ihlali veya sistem saldırısına müdahale masraflarını, sistemler çalışmazken kaybedilen işi ve verisi etkilenen kişilerin taleplerini karşılar. Müşteriler bunu sözleşmelerde giderek daha çok istiyor. Teklifler en çok aşağıdaki ayrıntılarda farklılaşır ve hasarın ödenip ödenmeyeceğini bu ayrıntılar belirler.
+
+## Nelere bakmalı
+
+1. **Birinci taraf teminatları:** Olay müdahalesi, adli bilişim ve hukuk masrafları, veri kurtarma, fidye yazılımı müdahalesi ve iş durması. Her birinin kendi limiti ya da alt limiti olup olmadığını kontrol edin.
+2. **İş durmasında bekleme süresi:** Kayıp genellikle sistemler belirli bir saat kesintide kaldıktan sonra ödenir. Bekleme süresini teklifler arasında karşılaştırın.
+3. **Bağımlı iş durması:** Bir bulut sağlayıcısında veya başka bir tedarikçide yaşanan kesintinin kapsamda olup olmadığını ve alt limitini kontrol edin.
+4. **Üçüncü taraf teminatları:** Gizlilik ve ağ güvenliği sorumluluğu ile hukukun sigortalanmasına izin verdiği ölçüde düzenleyici savunma ve cezalar.
+5. **Sosyal mühendislik:** Sahte bir e-posta sonrası dolandırıcıya gönderilen ödemeler çoğu zaman yalnızca küçük bir alt limitle ya da yalnızca ticari suistimal poliçesinde karşılanır. Bunun nerede olduğunu kontrol edin.
+6. **Güvenlik şartları:** Bazı poliçeler çok faktörlü kimlik doğrulama, yedekleme veya güncelleme şartı koyar. Şart yerine getirilmezse hasar azaltılabilir ya da reddedilebilir. Teklif formundaki cevapların doğru olduğundan emin olun.
+7. **İstisnalar:** Savaş ve devlet destekli saldırı ifadesini, altyapı istisnasını ve güncellenmemiş sistemlerle ilgili istisnaları okuyun.
+8. **Sözleşme şartları:** Yazılım veya hizmet sağlıyorsanız teknoloji mesleki sorumluluk dahil, müşteri sözleşmelerinizin istediği limit ve teminatlarla karşılaştırın.
+
+## Sık görülen açıklar
+
+- İş durması yalnızca sigortalının kendi sistemleriyle sınırlı, bulut sağlayıcısı kesintisi kapsam dışı.
+- Sosyal mühendislik dolandırıcılığı şirketin sahip olmadığı ticari suistimal poliçesine bırakılmış.
+- Teklif formunda güvenlik kontrollerine ilişkin, imza anında doğru olmayan cevaplar.
+- Müşteri sözleşmeleri poliçenin sağladığından daha yüksek bir limit istiyor.
+
+## Sorular
+
+### Siber sigorta teknoloji mesleki sorumluluk sigortasıyla aynı mı?
+
+Hayır. Siber sigorta ihlalleri ve saldırıları karşılar. Teknoloji mesleki sorumluluk ise ürününüzün veya hizmetinizin başarısız olduğu iddialarını karşılar. Çoğu zaman birlikte satılır, ama ikisinin de dahil olduğunu kontrol edin.
+
+### Siber sigorta fidye öder mi?
+
+Bazı poliçeler hukukun izin verdiği ölçüde, şartlara bağlı olarak şantaj masraflarını karşılar. Yaptırım kuralları ve yerel hukuk ödemeyi engelleyebilir.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Ticari suistimal ve sosyal mühendislik dolandırıcılığı teminatı: nelere bakmalı | The Insured Side
+
+Ticari suistimal sigortasının neleri karşıladığı, sosyal mühendislik ve sahte fatura dolandırıcılığının nasıl ele alındığı ve bir dolandırıcılık kaybının ödenip ödenmeyeceğini belirleyen şartlar.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+
+Ticari suistimal sigortası sadakatsizlik yoluyla kaybedilen para ve malları karşılar: çalışanların hırsızlığı, dışarıdan gelen dolandırıcılık, sahte belgeler ve hileli transferler. Birinin kandırılarak sahte bir tedarikçiye ya da sahte bir yöneticiye ödeme yaptığı sosyal mühendislik dolandırıcılığı bugün en sık görülen kayıplardan biri. Pek çok poliçe bunu diğer suistimal türlerinden farklı ele alır.
+
+## Nelere bakmalı
+
+1. **Teminat klozları:** Çalışan sadakatsizliği, üçüncü kişi dolandırıcılığı, bilgisayar ve fon transferi dolandırıcılığı, sahtecilik, para ve kıymetli evrak. Her birinin poliçede olduğunu kontrol edin.
+2. **Sosyal mühendislik:** Çoğu zaman yalnızca düşük alt limitli ayrı bir klozla karşılanır. Limiti ekibinizin yaptığı ödemelerin büyüklüğüyle karşılaştırın.
+3. **Doğrulama şartları:** Bazı poliçeler sosyal mühendislik kayıplarını yalnızca banka bilgisi değişikliği bilinen bir numaradan geri aranarak doğrulandıysa öder. Poliçedeki sürecin ekibinizin uyguladığı süreçle aynı olduğundan emin olun.
+4. **Keşif esası veya kayıp esası:** Keşif esası, daha önce başlamış olsa bile poliçe süresinde fark edilen kayıpları karşılar. Kayıp esası, süre içinde gerçekleşen kayıpları karşılar. Hangisinin uygulandığını ve geriye dönük tarihi kontrol edin.
+5. **Bildirim ve kaybın ispatı:** Ticari suistimal poliçeleri bildirim ve kaybı ispat için katı süreler koyar. İhtiyaç duymadan önce bu süreleri bilin.
+6. **Siber ile örtüşme:** Bir e-posta hesabı ele geçirildikten sonra yapılan hileli bir transferde hangi poliçenin devreye gireceğine karar verin ki ikisi de istisna etmesin.
+
+## Sık görülen açıklar
+
+- Sosyal mühendislik alt limiti tek bir olağan tedarikçi ödemesinin çok altında.
+- Finans ekibinin aslında uygulamadığı bir geri arama şartı.
+- Bir bağlı şirket veya dış bordro sağlayıcısı üzerinden oluşan kayıplar kapsam dışı.
+- Kaybı tespit etmek için yapılan inceleme masrafları teminat dışında.
+
+## Sorular
+
+### Fatura dolandırıcılığı siber sigortadan mı ticari suistimal sigortasından mı karşılanır?
+
+Poliçe metnine bağlıdır. Pek çok siber poliçe küçük bir alt limit verir. Ticari suistimal poliçeleri genellikle daha fazlasını, çoğunlukla bir sosyal mühendislik klozu altında verir. İkisini de kontrol edin.
+
+### Ticari suistimal sigortası bir yöneticinin dolandırıcılığını karşılar mı?
+
+Çalışanlar için genellikle evet, çalışan sıfatıyla hareket eden yöneticiler için de çoğu zaman evet. Ancak bazı poliçeler şirket sahiplerini veya büyük pay sahiplerini istisna eder. Tanımları kontrol edin.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Yenilemeden önce: sigorta tekliflerini karşılaştırmak için alıcı tarafı kontrol listesi | The Insured Side
+
+Yenilemede ticari sigorta tekliflerini karşılaştırmak için pratik kontrol listesi: limitler, muafiyetler, alt limitler, istisnalar, şartlar, coğrafi kapsam ve gerçek toplam maliyet.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+
+Yenilemede teklifler farklı formatlarda ve farklı ifadelerle gelir. En düşük prim, bir hasar geldiğinde her zaman en düşük maliyet değildir. Bu liste her teklifi aynı satırlara koyar, böylece gerçeklere dayanarak karar verebilirsiniz.
+
+## Nelere bakmalı
+
+1. **Erken başlayın:** Bitişten 90 ila 120 gün önce başlayın. Geç yenileme, şartları sorgulamaya zaman bırakmaz.
+2. **Doğru bilgi verin:** Geçen yıldan bu yana ciro, faaliyet, lokasyon ve hasarlardaki değişiklikler. Yanlış veya eksik bilgi sonradan teminatı etkileyebilir.
+3. **Limitler ve alt limitler:** Her limiti ve alt limiti yan yana koyun. Yüksek bir ana limit, asıl riskinizin olduğu yerdeki düşük alt limitleri gizleyebilir.
+4. **Muafiyetler:** Hasar başına ve toplamda karşılaştırın, belirli riskler veya talep türleri için özel muafiyetler dahil.
+5. **İstisnalar ve zeyiller:** Her teklifin süresi biten poliçeye göre neyi eklediğini veya çıkardığını listeleyin.
+6. **Şartlar ve garantiler:** Güvenlik, bakım veya bildirim şartları yerine getirilmezse teminatı azaltabilir ya da ortadan kaldırabilir.
+7. **Coğrafi kapsam ve yetkili hukuk:** Özellikle ihracat, uzaktan çalışanlar ve yurt dışı projeler için kayıp ve taleplerin nerede karşılandığını kontrol edin.
+8. **Talep esaslı tarihler:** Talep esasına göre yazılan sorumluluk branşlarında geriye dönük tarihi koruyun ve bildirim sürelerini kontrol edin.
+9. **Toplam maliyet:** Prim artı vergi, ücretler ve taksit masrafları; olağan bir hasarda üstleneceğiniz muafiyetle birlikte.
+10. **Sözleşme şartları:** Teminatı kesinleştirmeden önce önemli sözleşmelerinizin sigorta maddelerini yeni poliçede işaretleyin.
+
+## Sık görülen açıklar
+
+- Yenilemede vurgulanmadan eklenmiş yeni bir istisna.
+- Geriye dönük tarihin yeni poliçe başlangıcına çekilmesi.
+- Ana limit aynı kalırken düşürülmüş bir alt limit.
+- İşteki değişikliklerin sigortacıya bildirilmemesi.
+
+## Sorular
+
+### Kaç teklif karşılaştırmalıyım?
+
+Riskiniz için piyasayı sınamaya yetecek kadar. Karşılaştırma ancak her teklif aynı satırlarda okunursa işe yarar.
+
+### Yenilemem için bağımsız bir inceleme alabilir miyim?
+
+Evet. The Insured Side ücretsiz ilk inceleme sunar: en fazla 10 PDF gönderin, 48 saat içinde kısa bir yazılı değerlendirme alın.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? PDF’leri gönderin. 48 saat içinde kısa bir yazılı değerlendirme alın. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

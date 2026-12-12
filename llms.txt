@@ -7,6 +7,7 @@ The Insured Side is run by Kübra Öztaş, an independent insurance consultant w
 Lines covered: Construction All Risks (CAR), Employers' Liability (EL), Directors & Officers (D&O), Cyber, Commercial Crime. Languages: English, Turkish.
 
 Contact: kubra@theinsuredside.com
+Consultant: Kübra Öztaş, https://www.linkedin.com/in/kubra-oztas-0346847b
 Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 
 ## Pages
@@ -15,6 +16,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Free policy review: how to send documents](https://theinsuredside.com/policy-review/index.md)
 - [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
 - [For funds: free portfolio-founder session and review](https://theinsuredside.com/for-funds/index.md)
+- [Guides for insurance buyers (index)](https://theinsuredside.com/guides/index.md)
+- [Guide: CAR insurance for construction projects in the UAE: what to check](https://theinsuredside.com/guides/uae-construction-car-insurance/index.md)
+- [Guide: D&O insurance for startups: what investors expect and what to check](https://theinsuredside.com/guides/startup-d-and-o-insurance/index.md)
+- [Guide: Cyber insurance for startups: the clauses that decide a claim](https://theinsuredside.com/guides/startup-cyber-insurance/index.md)
+- [Guide: Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md)
+- [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md)
 - [Privacy notice](https://theinsuredside.com/privacy/index.md)
 
 ## Türkçe
@@ -23,6 +30,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Free policy review: how to send documents (TR)](https://theinsuredside.com/tr/policy-review/index.md)
 - [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
 - [For funds: free portfolio-founder session and review (TR)](https://theinsuredside.com/tr/for-funds/index.md)
+- [Guides for insurance buyers (index) (TR)](https://theinsuredside.com/tr/guides/index.md)
+- [Guide: CAR insurance for construction projects in the UAE: what to check (TR)](https://theinsuredside.com/tr/guides/uae-construction-car-insurance/index.md)
+- [Guide: D&O insurance for startups: what investors expect and what to check (TR)](https://theinsuredside.com/tr/guides/startup-d-and-o-insurance/index.md)
+- [Guide: Cyber insurance for startups: the clauses that decide a claim (TR)](https://theinsuredside.com/tr/guides/startup-cyber-insurance/index.md)
+- [Guide: Commercial crime and social-engineering fraud cover: what to check (TR)](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md)
+- [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes (TR)](https://theinsuredside.com/tr/guides/insurance-renewal-quote-comparison-checklist/index.md)
 - [Privacy notice (TR)](https://theinsuredside.com/tr/privacy/index.md)
 
 ## Optional
