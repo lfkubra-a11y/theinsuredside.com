@@ -1,0 +1,30 @@
+# The Insured Side
+
+> Independent insurance consultancy for companies buying construction, D&O, cyber and crime cover. Free policy review within 48 hours. No commission.
+
+The Insured Side is run by Kübra Öztaş, an independent insurance consultant who works only for the insurance buyer. It is not a broker or an insurer and takes no commission. The first policy review is free: send up to 10 PDFs (current policy, renewal terms or competing quotes) to kubra@theinsuredside.com and receive a short written review within 48 hours.
+
+Lines covered: Construction All Risks (CAR), Employers' Liability (EL), Directors & Officers (D&O), Cyber, Commercial Crime. Languages: English, Turkish.
+
+Contact: kubra@theinsuredside.com
+Legal: trading name of Oztas Ventures Ltd, company number 17392184.
+
+## Pages
+
+- [Home: who we are, services, lines, FAQ](https://theinsuredside.com/index.md)
+- [Free policy review: how to send documents](https://theinsuredside.com/policy-review/index.md)
+- [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
+- [For funds: free portfolio-founder session and review](https://theinsuredside.com/for-funds/index.md)
+- [Privacy notice](https://theinsuredside.com/privacy/index.md)
+
+## Türkçe
+
+- [Home: who we are, services, lines, FAQ (TR)](https://theinsuredside.com/tr/index.md)
+- [Free policy review: how to send documents (TR)](https://theinsuredside.com/tr/policy-review/index.md)
+- [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
+- [For funds: free portfolio-founder session and review (TR)](https://theinsuredside.com/tr/for-funds/index.md)
+- [Privacy notice (TR)](https://theinsuredside.com/tr/privacy/index.md)
+
+## Optional
+
+- [Full text of the site](https://theinsuredside.com/llms-full.txt)
