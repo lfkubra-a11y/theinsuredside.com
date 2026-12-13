@@ -2,7 +2,7 @@
 
 İnşaat ve enerji projelerinde DSU ve ALOP teminatının nasıl işlediği ve nelere bakılacağı: sigorta bedeli esası, tazmin süresi, zaman muafiyeti, kritik ekipman, nakliyat DSU ve CAR poliçesiyle bağlantı.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
 
 İşletmeye geçişte gecikme (DSU), diğer adıyla erken kar kaybı (ALOP), CAR veya EAR poliçesi kapsamındaki fiziksel bir hasar ticari işletme tarihini geciktirdiğinde kaybedilen geliri veya sabit giderleri ve borç servisini öder. Finansmanlı projelerde kredi verenlerin en çok önem verdiği teminat çoğu zaman budur. Aynı zamanda küçük ifade tercihlerinin sonucu aylarca gelir kadar değiştirdiği teminattır.
 

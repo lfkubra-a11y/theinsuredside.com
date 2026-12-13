@@ -2,7 +2,7 @@
 
 Gaz, buhar, rüzgar, güneş ve hidro santralleri için işletme dönemi sigortasında alıcı tarafı kontrol listesi: mal hasarı, makine kırılması, kar kaybı, seri hasar, prototip teknoloji ve üretici garantileri.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
 
 Bir santral işletmeye geçtikten sonra sigorta programı genellikle mal hasarı, makine kırılması ve kar kaybını, bazen tek bir tüm riskler poliçesinde birleştirir. Türbinler, jeneratörler ve trafolar hasar geçmişine hakimdir ve sigortacılar bunlarla ilgili ifadeleri sıkılaştırmıştır. Poliçe özetinde eksiksiz görünen bir poliçe, santralin en pahalı arızalarını teminat dışında bırakabilir.
 

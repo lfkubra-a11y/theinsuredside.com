@@ -2,7 +2,7 @@
 
 Yönetici Sorumluluk (D&O) sigortasının bir girişim için ne yaptığı, yatırımcıların fonlama turundan sonra neden istediği ve satın almadan önce kontrol edilecek poliçe noktaları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-12.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
 
 Yönetici Sorumluluk (D&O) sigortası, şirketi yöneten kişileri yönetim görevleri sırasındaki iddia edilen hatalı işlemlerden doğan taleplere karşı korur ve bu masrafları onlar için ödeyen şirketi de korur. Yatırımcılar yönetim kurulunda yer aldıklarında çoğu zaman bu sigortayı ister. Bir D&O teklifi kısadır, ama kimin, neye karşı ve ne kadar süre korunduğunu poliçe metni belirler.
 

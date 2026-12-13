@@ -4,9 +4,36 @@ Dünya genelinde inşaat, altyapı ve enerji projeleri için bağımsız, alıc�
 
 İnşaat, altyapı ve enerji için bağımsız sigorta danışmanlığı
 
-> Sigortanıza güvenmeden önce neyi karşılayacağını bilin.
+> Kübra Öztaş'tan bağımsız sigorta danışmanlığı
 
-Proje sahiplerinin, yüklenicilerin ve finansman ekiplerinin teminatı bağlamadan, teste başlamadan, işletmeye geçmeden ya da hasar bildirmeden önce neyi düzeltmeleri gerektiğine karar vermelerine yardım ediyorum. Poliçeyi sözleşme, kredi veren şartları ve proje takvimiyle birlikte okur, önce neyi değiştirmeniz ve brokerınıza neyi götürmeniz gerektiğini söylerim.
+İnşaat, altyapı ve enerji projelerinde poliçeyi sözleşme, kredi verenin şartları ve iş programıyla karşılaştırıyorum. Finansman kapanışı, devreye alma veya yenileme öncesinde hangi açığın öncelikli olduğunu, neyin değiştirilmesi gerektiğini ve değişiklik yapılamazsa hangi riskin açık kaldığını açıklıyorum.
+
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. Ücretsiz ilk adım: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
+
+## Yardımcı olduğum bir karar · Kurgusal örnek
+
+**Poliçe dört haftalık test dönemi öngörüyor, proje programı on iki hafta.** Hangi hükmü değiştirmeliyiz? Değişmezse hangi risk açıkta kalır?
+
+- **Neyi değiştirmeli:** Test ve devreye alma klozu. Test süresinin 12 haftanın tamamını kapsamasını yazılı olarak isteyin ve ayrı bir test muafiyeti olup olmadığını teyit edin.
+- **Değişmezse:** Testin son 8 haftasında oluşacak hasar teminat dışında kalır. Test başlamadan önce bu açığın birisi tarafından kabul edilmesi, sözleşmede ele alınması ya da kredi verenlerle netleştirilmesi gerekir.
+
+### Ücretli incelemede elinize geçenler
+
+- Önceliklendirilmiş açıklar: bu projede hangilerinin önemli olduğu, sırasıyla
+- Önerdiğim değişiklikler, doğrudan iletebileceğiniz şekilde yazılmış
+- Broker'a veya sigortacıya yazılı olarak yöneltilecek sorular
+
+*Yalnızca örnek amaçlı kurgusal çalışmadır. Gerçek bir proje, müşteri veya işveren yoktur.*
+
+## Görüşü kim veriyor: Kübra Öztaş
+
+Kurumsal ve küresel sigorta ve risk alanında 10 yılı aşkın deneyim. Büyük programlarda üç taraftan çalıştım: teminatı satın alan işveren, onu yerleştiren broker ve arkasındaki reasürans. Bu yüzden sigortacıların hangi açıklarda esneyebileceğini, hangilerini sizin yönetmeniz gerekeceğini söyleyebilirim.
+
+Finansman kapanışı ve devreye almanın yanı sıra yenileme ve hasar süreçlerinde de destek veriyorum.
+
+Poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. Her incelemeyi bizzat ben yapıyorum.
 
 - **Kredi veren, gerçekten alabildiğimiz teminatı kabul edecek mi?** Sigortacılardan istenecek değişiklikleri, kapanıştan önce kredi verenin karar vermesi gereken açıklardan ayırırım.
 - **Teminat açığı olmadan teste başlayabilir miyiz?** Test takvimini, kısmi teslimleri ve inşaat teminatının nerede bitip işletme teminatının nerede başladığını kontrol ederim. Tarihler örtüşmüyorsa test başlamadan neyin değişmesi gerektiğini işaretlerim.
@@ -14,10 +41,6 @@ Proje sahiplerinin, yüklenicilerin ve finansman ekiplerinin teminatı bağlamad
 - **Hasarımız oldu. İlk ne yapmalıyız?** Bildirimi önceliklendirmenize, delilleri korumanıza ve brokerınızın ve eksperin ihtiyaç duyacağı soruları ve belgeleri hazırlamanıza yardım ederim.
 
 Bir belge karşılaştırması neyin farklı olduğunu gösterir. Ben ise projenizde hangi farkın önemli olduğunu, yazılı olarak ne istemeniz gerektiğini ve kararı kimin vermesi gerektiğini söylerim.
-
-Sigorta sorununuzu konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
-
-Ücretsiz ilk adım: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
 
 ## Hizmetler
 
@@ -125,12 +148,6 @@ Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 d
 ## Ayrıca: D&O, siber ve suistimal
 
 Yönetici sorumluluk ve siber teminatı alan kurucular, finans ekipleri ve yatırım fonları için ayrı bir sayfamız var. https://theinsuredside.com/tr/founders/
-
-## Danışmanınız: Kübra Öztaş
-
-Kübra kariyerine küresel ABD ve İngiltere merkezli sigorta brokerlarında başladı, ardından küresel inşaat ve enerji holdinglerinde sigorta ve risk yönetimi rolleri ile danışmanlık yaptı. Birçok ülkede büyük inşaat, enerji ve proses programlarının her iki tarafında 10 yılı aşkın deneyim.
-
-Her incelemeyi Kübra bizzat yapar.
 
 ## Sorular
 

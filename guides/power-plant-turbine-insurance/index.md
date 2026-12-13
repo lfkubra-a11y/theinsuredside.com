@@ -2,7 +2,7 @@
 
 A buyer-side checklist for operational insurance on gas, steam, wind, solar and hydro plants: property damage, machinery breakdown, business interruption, serial losses, prototype technology and OEM warranties.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
 
 Once a power plant is operating, the insurance programme usually combines property damage, machinery breakdown and business interruption, sometimes in one all-risks policy. Turbines, generators and transformers dominate the loss record, and insurers have tightened wordings around them. A policy that looks complete on the schedule can leave the plant's most expensive failures uninsured.
 

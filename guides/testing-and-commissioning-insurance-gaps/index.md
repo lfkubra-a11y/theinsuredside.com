@@ -2,7 +2,7 @@
 
 Hot testing, cold commissioning, existing plant, second-hand equipment and the handover to operational cover: the points where CAR and EAR policies most often fall short.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
 
 Testing and commissioning is the most dangerous phase of most power, process and industrial projects. Equipment runs under load for the first time, systems are connected to existing plant, and control passes from the contractor to the owner. It is also where CAR and EAR wordings are most restrictive. Many large losses happen in the last weeks before handover, under conditions the policy treats differently from the rest of the build.
 

@@ -2,7 +2,7 @@
 
 A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-12.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
 
 At renewal, quotes arrive in different formats and with different wording. The cheapest premium is not always the lowest cost once a claim comes in. This checklist puts every quote on the same rows so you can decide on facts.
 

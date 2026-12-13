@@ -4,9 +4,36 @@ Independent, buyer-side insurance advisory for construction, infrastructure and 
 
 Independent insurance advisory for construction, infrastructure & energy
 
-> Know what your insurance will cover before you rely on it.
+> Independent insurance advice from Kubra Oztas
 
-I help project owners, contractors and finance teams decide what to fix before they bind cover, start testing, move into operations or notify a loss. I read the policy alongside the contract, lender requirements and project schedule, then tell you what to change first and what to take back to your broker.
+I help construction, infrastructure and energy teams decide which insurance gaps to address before financial close, commissioning or renewal. I review the policy against the contract, lender requirements and project schedule, then explain what to change and what risk remains if it can't be changed.
+
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Independent: I don't sell policies, place cover or take commission. Free first step: a 30-minute call, or one clause with names and figures removed.
+
+## A decision I help with · Fictional example
+
+**The policy allows four weeks of testing. The project schedule has twelve.** Which clause should we change? If it can't be changed, what risk stays open?
+
+- **What to change:** The testing and commissioning clause. Ask for the testing period to cover all 12 weeks in writing, and confirm whether a separate testing deductible applies.
+- **If it can't be changed:** Damage in the last 8 weeks of testing would not be covered. Before testing starts, someone has to accept that gap, cover it in the contract, or agree it with the lenders.
+
+### What a paid review gives you
+
+- Prioritised gaps: which ones matter on this project, in order
+- The changes I recommend, worded so you can pass them on
+- Questions to put to your broker or insurer in writing
+
+*Fictional example for illustration only. No real project, client or employer.*
+
+## Who gives the opinion: Kubra Oztas
+
+More than 10 years in corporate and global insurance and risk. I have worked on large programmes from three sides: the employer buying the cover, the broker placing it, and the reinsurance behind it. So I can tell you which gaps insurers are likely to move on and which ones you will have to manage yourself.
+
+Besides financial close and commissioning, I support clients with renewals and claims.
+
+I don't sell policies, place cover or take commission. Every review is done by me personally.
 
 - **Will the lender accept the cover we can actually buy?** I separate changes to pursue with insurers from gaps that need a lender decision before close.
 - **Can we start testing without a gap in cover?** I check the testing schedule, phased handover and where construction cover ends and operational cover begins. If the dates don't line up, I flag what needs to change before testing starts.
@@ -14,10 +41,6 @@ I help project owners, contractors and finance teams decide what to fix before t
 - **We've had a loss. What do we need to do first?** I help you prioritise notification, preserve the evidence and prepare the questions and documents your broker and loss adjuster will need.
 
 A document comparison can tell you what differs. I tell you which difference matters on your project, what to ask for in writing, and who needs to make the decision.
-
-Discuss your insurance issue: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
-
-Free first step: a 30-minute call, or one clause with names and figures removed.
 
 ## Services
 
@@ -125,12 +148,6 @@ Please do not send a full policy or financing file in your first message. Start 
 ## Also: D&O, cyber and crime
 
 Founders, finance teams and investment funds buying management liability and cyber cover have a separate page. https://theinsuredside.com/founders/
-
-## Your consultant: Kubra Oztas
-
-Kubra started her career at global US and UK insurance brokers, then moved into insurance and risk management roles and consulting for global construction and energy holdings. More than 10 years on both sides of large construction, power and process programmes, across many countries.
-
-Every review is done by Kubra personally.
 
 ## Questions
 
