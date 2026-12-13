@@ -17,7 +17,7 @@ Independent: I don't sell policies, place cover or take commission. Free first s
 **The policy allows four weeks of testing. The project schedule has twelve.** Which clause should we change? If it can't be changed, what risk stays open?
 
 - **What to change:** The testing and commissioning clause. Ask for the testing period to cover all 12 weeks in writing, and confirm whether a separate testing deductible applies.
-- **If it can't be changed:** Damage in the last 8 weeks of testing would not be covered. Before testing starts, someone has to accept that gap, cover it in the contract, or agree it with the lenders.
+- **If it can't be changed:** In this example, damage during the final eight weeks of testing may fall outside cover. The outcome depends on the full policy wording and any endorsements. Before testing starts, someone has to accept that gap, cover it in the contract, or agree it with the lenders.
 
 ### What a paid review gives you
 
@@ -842,7 +842,7 @@ Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum
 **Poliçe dört haftalık test dönemi öngörüyor, proje programı on iki hafta.** Hangi hükmü değiştirmeliyiz? Değişmezse hangi risk açıkta kalır?
 
 - **Neyi değiştirmeli:** Test ve devreye alma klozu. Test süresinin 12 haftanın tamamını kapsamasını yazılı olarak isteyin ve ayrı bir test muafiyeti olup olmadığını teyit edin.
-- **Değişmezse:** Testin son 8 haftasında oluşacak hasar teminat dışında kalır. Test başlamadan önce bu açığın birisi tarafından kabul edilmesi, sözleşmede ele alınması ya da kredi verenlerle netleştirilmesi gerekir.
+- **Değişmezse:** Bu örnekte, testin son sekiz haftasında test sırasında oluşan hasar teminat dışında kalabilir. Sonuç, poliçenin tam metnine ve varsa zeyillerine bağlıdır. Test başlamadan önce bu açığın birisi tarafından kabul edilmesi, sözleşmede ele alınması ya da kredi verenlerle netleştirilmesi gerekir.
 
 ### Ücretli incelemede elinize geçenler
 

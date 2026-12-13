@@ -17,7 +17,7 @@ Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum
 **Poliçe dört haftalık test dönemi öngörüyor, proje programı on iki hafta.** Hangi hükmü değiştirmeliyiz? Değişmezse hangi risk açıkta kalır?
 
 - **Neyi değiştirmeli:** Test ve devreye alma klozu. Test süresinin 12 haftanın tamamını kapsamasını yazılı olarak isteyin ve ayrı bir test muafiyeti olup olmadığını teyit edin.
-- **Değişmezse:** Testin son 8 haftasında oluşacak hasar teminat dışında kalır. Test başlamadan önce bu açığın birisi tarafından kabul edilmesi, sözleşmede ele alınması ya da kredi verenlerle netleştirilmesi gerekir.
+- **Değişmezse:** Bu örnekte, testin son sekiz haftasında test sırasında oluşan hasar teminat dışında kalabilir. Sonuç, poliçenin tam metnine ve varsa zeyillerine bağlıdır. Test başlamadan önce bu açığın birisi tarafından kabul edilmesi, sözleşmede ele alınması ya da kredi verenlerle netleştirilmesi gerekir.
 
 ### Ücretli incelemede elinize geçenler
 
