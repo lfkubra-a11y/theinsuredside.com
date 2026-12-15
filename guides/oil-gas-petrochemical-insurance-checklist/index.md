@@ -2,7 +2,7 @@
 
 What to check in property damage and business interruption programmes for refineries, gas plants, petrochemical units and terminals: values, deductibles, contingent BI, explosion and process risks, and specialist covers.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
 
 Refineries, gas processing plants, petrochemical units and terminals are insured in a specialist energy market, often with large deductibles, high values and complex business interruption exposures. The policy wording, the valuation and the risk engineering findings together decide how a loss is paid. Reviewing them side by side before renewal is where most of the value lies.
 

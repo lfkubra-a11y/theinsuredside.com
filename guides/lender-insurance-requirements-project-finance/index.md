@@ -2,7 +2,7 @@
 
 How to review the insurance schedule of a facility agreement or term sheet against what the market will actually offer: lender clauses, loss payee, non-vitiation, DSU, deductibles and reporting.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
 
 On a financed construction or energy project, the lenders set out the insurances they require in a schedule to the facility agreement, usually drafted with their insurance adviser. Those requirements become conditions of the loan. If the market cannot provide them, or provides them only at a cost the model did not assume, the borrower has a problem at financial close or at the first renewal. The time to test them is while the term sheet is still open.
 

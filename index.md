@@ -35,6 +35,8 @@ Besides financial close and commissioning, I support clients with renewals and c
 
 I don't sell policies, place cover or take commission. Every review is done by me personally.
 
+More about Kubra: https://theinsuredside.com/about/
+
 - **Will the lender accept the cover we can actually buy?** I separate changes to pursue with insurers from gaps that need a lender decision before close.
 - **Can we start testing without a gap in cover?** I check the testing schedule, phased handover and where construction cover ends and operational cover begins. If the dates don't line up, I flag what needs to change before testing starts.
 - **Are the limits and exclusions right for how this asset actually operates?** I test property damage, business interruption, machinery breakdown, liability and specialty cover against the way the asset runs and what a disruption would mean in practice.

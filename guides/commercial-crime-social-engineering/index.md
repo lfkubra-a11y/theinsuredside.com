@@ -2,7 +2,7 @@
 
 What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
 
 Commercial crime insurance covers money and property lost through dishonesty: theft by employees, fraud by outsiders, forged documents and fraudulent transfers. Social-engineering fraud, where someone is tricked into paying a fake supplier or a fake executive, is now one of the most common losses. Many policies treat it differently from other crime.
 

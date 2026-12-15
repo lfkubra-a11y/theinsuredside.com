@@ -2,7 +2,7 @@
 
 Ticari suistimal sigortasının neleri karşıladığı, sosyal mühendislik ve sahte fatura dolandırıcılığının nasıl ele alındığı ve bir dolandırıcılık kaybının ödenip ödenmeyeceğini belirleyen şartlar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
 
 Ticari suistimal sigortası sadakatsizlik yoluyla kaybedilen para ve malları karşılar: çalışanların hırsızlığı, dışarıdan gelen dolandırıcılık, sahte belgeler ve hileli transferler. Birinin kandırılarak sahte bir tedarikçiye ya da sahte bir yöneticiye ödeme yaptığı sosyal mühendislik dolandırıcılığı bugün en sık görülen kayıplardan biri. Pek çok poliçe bunu diğer suistimal türlerinden farklı ele alır.
 

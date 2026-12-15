@@ -12,6 +12,7 @@ Buyer-side checklists on CAR/EAR, lenders' requirements, testing and commissioni
 - [Cyber insurance for startups: the clauses that decide a claim](https://theinsuredside.com/guides/startup-cyber-insurance/index.md): How cyber insurance works for a startup, what customers and investors ask for, and the clauses to compare: waiting periods, retentions, social engineering and security conditions.
 - [Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md): What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
 - [Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md): A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
+- [Independent insurance consultant or broker: what is the difference and when do you need each?](https://theinsuredside.com/guides/independent-insurance-consultant-vs-broker/index.md): How an independent, fee-only insurance consultant differs from an insurance broker: who each works for, how each is paid, what each does, and when a construction, energy or finance team uses both.
 
 Contact: kubra@theinsuredside.com
 

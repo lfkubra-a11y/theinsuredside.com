@@ -35,6 +35,8 @@ Finansman kapanışı ve devreye almanın yanı sıra yenileme ve hasar süreçl
 
 Poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. Her incelemeyi bizzat ben yapıyorum.
 
+Kübra hakkında daha fazlası: https://theinsuredside.com/tr/about/
+
 - **Kredi veren, gerçekten alabildiğimiz teminatı kabul edecek mi?** Sigortacılardan istenecek değişiklikleri, kapanıştan önce kredi verenin karar vermesi gereken açıklardan ayırırım.
 - **Teminat açığı olmadan teste başlayabilir miyiz?** Test takvimini, kısmi teslimleri ve inşaat teminatının nerede bitip işletme teminatının nerede başladığını kontrol ederim. Tarihler örtüşmüyorsa test başlamadan neyin değişmesi gerektiğini işaretlerim.
 - **Limitler ve istisnalar bu varlığın gerçekte nasıl çalıştığına uygun mu?** Mal hasarı, kar kaybı, makine kırılması, sorumluluk ve özel risk teminatlarını varlığın çalışma şekline ve bir kesintinin pratikte ne anlama geleceğine göre test ederim.

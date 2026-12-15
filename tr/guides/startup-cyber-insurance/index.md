@@ -2,7 +2,7 @@
 
 Siber sigortanın bir girişim için nasıl çalıştığı, müşterilerin ve yatırımcıların ne istediği ve karşılaştırılacak klozlar: bekleme süreleri, muafiyetler, sosyal mühendislik ve güvenlik şartları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
 
 Siber sigorta; veri ihlali veya sistem saldırısına müdahale masraflarını, sistemler çalışmazken kaybedilen işi ve verisi etkilenen kişilerin taleplerini karşılar. Müşteriler bunu sözleşmelerde giderek daha çok istiyor. Teklifler en çok aşağıdaki ayrıntılarda farklılaşır ve hasarın ödenip ödenmeyeceğini bu ayrıntılar belirler.
 

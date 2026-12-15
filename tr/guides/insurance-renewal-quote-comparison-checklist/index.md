@@ -2,7 +2,7 @@
 
 Yenilemede ticari sigorta tekliflerini karşılaştırmak için pratik kontrol listesi: limitler, muafiyetler, alt limitler, istisnalar, şartlar, coğrafi kapsam ve gerçek toplam maliyet.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
 
 Yenilemede teklifler farklı formatlarda ve farklı ifadelerle gelir. En düşük prim, bir hasar geldiğinde her zaman en düşük maliyet değildir. Bu liste her teklifi aynı satırlara koyar, böylece gerçeklere dayanarak karar verebilirsiniz.
 

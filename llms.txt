@@ -14,6 +14,7 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 ## Pages
 
 - [Home: independent insurance advice from Kubra Oztas, a fictional testing-period decision, what a paid review delivers, four services, Pre-Financial Close Insurance Review with example findings, FAQ](https://theinsuredside.com/index.md)
+- [About Kubra Oztas: background, what she reviews, areas, languages, how she works](https://theinsuredside.com/about/index.md)
 - [Free first look: a short call or one redacted clause](https://theinsuredside.com/policy-review/index.md)
 - [D&O, cyber and crime for founders and funds](https://theinsuredside.com/founders/index.md)
 - [Sessions: short working sessions for insurance buyers](https://theinsuredside.com/sessions/index.md)
@@ -29,11 +30,13 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Guide: Cyber insurance for startups: the clauses that decide a claim](https://theinsuredside.com/guides/startup-cyber-insurance/index.md)
 - [Guide: Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md)
 - [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md)
+- [Guide: Independent insurance consultant or broker: what is the difference and when do you need each?](https://theinsuredside.com/guides/independent-insurance-consultant-vs-broker/index.md)
 - [Privacy notice](https://theinsuredside.com/privacy/index.md)
 
 ## Türkçe
 
 - [Home: independent insurance advice from Kubra Oztas, a fictional testing-period decision, what a paid review delivers, four services, Pre-Financial Close Insurance Review with example findings, FAQ (TR)](https://theinsuredside.com/tr/index.md)
+- [About Kubra Oztas: background, what she reviews, areas, languages, how she works (TR)](https://theinsuredside.com/tr/about/index.md)
 - [Free first look: a short call or one redacted clause (TR)](https://theinsuredside.com/tr/policy-review/index.md)
 - [D&O, cyber and crime for founders and funds (TR)](https://theinsuredside.com/tr/founders/index.md)
 - [Sessions: short working sessions for insurance buyers (TR)](https://theinsuredside.com/tr/sessions/index.md)
@@ -49,6 +52,7 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Guide: Cyber insurance for startups: the clauses that decide a claim (TR)](https://theinsuredside.com/tr/guides/startup-cyber-insurance/index.md)
 - [Guide: Commercial crime and social-engineering fraud cover: what to check (TR)](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md)
 - [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes (TR)](https://theinsuredside.com/tr/guides/insurance-renewal-quote-comparison-checklist/index.md)
+- [Guide: Independent insurance consultant or broker: what is the difference and when do you need each? (TR)](https://theinsuredside.com/tr/guides/independent-insurance-consultant-vs-broker/index.md)
 - [Privacy notice (TR)](https://theinsuredside.com/tr/privacy/index.md)
 
 ## Optional

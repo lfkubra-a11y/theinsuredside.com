@@ -2,7 +2,7 @@
 
 Kredi sözleşmesindeki veya term sheet'teki sigorta ekinin piyasanın gerçekte sunabileceğiyle nasıl karşılaştırılacağı: kredi veren klozları, loss payee, non-vitiation, DSU, muafiyetler ve raporlama.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-13.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
 
 Finansmanlı bir inşaat veya enerji projesinde kredi verenler, istedikleri sigortaları genellikle kendi sigorta danışmanlarıyla hazırladıkları bir ek olarak kredi sözleşmesine koyar. Bu şartlar kredinin koşulu haline gelir. Piyasa bunları sağlayamazsa ya da finansal modelin varsaymadığı bir maliyetle sağlarsa, borçlu finansal kapanışta veya ilk yenilemede sorunla karşılaşır. Bunları test etmenin zamanı term sheet henüz açıkken.
 

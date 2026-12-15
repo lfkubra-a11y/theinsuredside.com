@@ -2,7 +2,7 @@
 
 What Directors and Officers (D&O) insurance does for a startup, why investors ask for it after a funding round, and the policy points to check before you buy.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-13.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
 
 Directors and Officers (D&O) insurance protects the people who run a company against claims for alleged wrongful acts in their management role, and protects the company when it pays those costs for them. Investors often ask for it when they take a board seat. A D&O quote is short, but the wording decides who is covered, for what, and for how long.
 
