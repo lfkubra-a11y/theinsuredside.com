@@ -2,6 +2,15 @@
 User-agent: *
 Allow: /
 
+# Search engines index the HTML pages only. The Markdown twins (index.md) and
+# llms-full.txt repeat the same text for AI tools; if search engines crawl them
+# they count as duplicates of the HTML pages and can be picked as the canonical.
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+Disallow: /*.md$
+Disallow: /llms-full.txt
+
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
