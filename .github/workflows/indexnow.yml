@@ -1,4 +1,6 @@
 # Tells Bing and other IndexNow search engines about the site's pages after each push.
+# A push sends only the pages whose HTML changed in that push. A manual run sends every
+# sitemap URL.
 name: IndexNow ping
 on:
   push:
@@ -11,10 +13,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Send sitemap URLs to IndexNow
+        with:
+          fetch-depth: 0
+      - name: Send changed page URLs to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
         run: |
+          export LC_ALL=C
           KEY=$(basename "$(ls ./*.txt | grep -E '/[0-9a-f]{32}\.txt$' | head -1)" .txt)
-          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<loc>//' -e 's#</loc>##' | jq -R . | jq -s .)
+          grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<loc>//' -e 's#</loc>##' | sort -u > /tmp/all.txt
+          if [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] \
+             && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
+             && git cat-file -e "$BEFORE" 2>/dev/null; then
+            git diff --name-only "$BEFORE" HEAD -- '*index.html' \
+              | sed -e 's#index\.html$##' -e 's#^#https://theinsuredside.com/#' | sort -u > /tmp/changed.txt
+            comm -12 /tmp/all.txt /tmp/changed.txt > /tmp/send.txt
+          else
+            cp /tmp/all.txt /tmp/send.txt
+          fi
+          echo "Pages to send: $(wc -l < /tmp/send.txt)"
+          cat /tmp/send.txt
+          if [ ! -s /tmp/send.txt ]; then echo "No page changed, nothing to send."; exit 0; fi
+          URLS=$(jq -R . /tmp/send.txt | jq -s .)
           BODY=$(jq -n --arg key "$KEY" --argjson urls "$URLS" \
             '{host:"theinsuredside.com", key:$key, keyLocation:("https://theinsuredside.com/" + $key + ".txt"), urlList:$urls}')
           CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
