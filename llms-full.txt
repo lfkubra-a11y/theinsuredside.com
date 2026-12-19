@@ -901,7 +901,11 @@ The Insured Side is an independent insurance consulting service and a trading na
 
 ## What we collect
 
-What you choose to send by email: your name, email, company or fund, country, line of cover, notes, number of portfolio companies, and any PDFs you attach. This website itself collects nothing: it has no forms, no cookies and no tracking.
+What you choose to send by email: your name, email, company or fund, country, line of cover, notes, number of portfolio companies, and any PDFs you attach. This website has no forms. If you accept cookies, Google Analytics records how the site is used: pages viewed, time on page, rough location, device and browser. It does not tell us who you are.
+
+## Cookies
+
+Google Analytics cookies (names starting with _ga) are set only after you click Accept on the cookie banner, and are kept for up to 2 years. If you click Reject, no analytics cookies are set and no analytics data is sent. Your choice is stored in your browser. You can change it at any time with Cookie settings at the bottom of every page.
 
 ## Why
 
@@ -913,7 +917,7 @@ Your emails and documents are read only by The Insured Side. They are not shared
 
 ## Service providers
 
-GitHub Pages hosts this website. Namecheap provides the domain and forwards email sent to the theinsuredside.com address. Google (Gmail) stores that email.
+GitHub Pages hosts this website. Namecheap provides the domain and forwards email sent to the theinsuredside.com address. Google (Gmail) stores that email. Google Analytics, if you accept it, measures site use on our behalf.
 
 ## Deletion
 
@@ -1830,7 +1834,11 @@ The Insured Side, bağımsız bir sigorta danışmanlığı hizmeti ve 17392184 
 
 ## Ne topluyoruz
 
-E-postayla göndermeyi seçtikleriniz: ad, e-posta, şirket veya fon, ülke, branş, notlar, portföy şirketi sayısı ve eklediğiniz PDF’ler. Bu web sitesi kendi başına hiçbir şey toplamaz: form, çerez veya izleme yoktur.
+E-postayla göndermeyi seçtikleriniz: ad, e-posta, şirket veya fon, ülke, branş, notlar, portföy şirketi sayısı ve eklediğiniz PDF’ler. Bu web sitesinde form yoktur. Çerezleri kabul ederseniz Google Analytics sitenin nasıl kullanıldığını kaydeder: görüntülenen sayfalar, sayfada geçen süre, yaklaşık konum, cihaz ve tarayıcı. Kim olduğunuzu bize söylemez.
+
+## Çerezler
+
+Google Analytics çerezleri (adları _ga ile başlar) yalnızca çerez kutusunda Kabul et dedikten sonra yerleştirilir ve en fazla 2 yıl saklanır. Reddet derseniz analiz çerezi yerleştirilmez ve analiz verisi gönderilmez. Seçiminiz tarayıcınızda saklanır. Her sayfanın altındaki Çerez ayarları bağlantısıyla dilediğiniz zaman değiştirebilirsiniz.
 
 ## Neden
 
@@ -1842,7 +1850,7 @@ E-postalarınızı ve belgelerinizi yalnızca The Insured Side okur. Onayınız 
 
 ## Hizmet sağlayıcılar
 
-Bu web sitesini GitHub Pages barındırır. Alan adını Namecheap sağlar ve theinsuredside.com adresine gelen e-postayı yönlendirir. Bu e-postalar Google (Gmail) üzerinde saklanır.
+Bu web sitesini GitHub Pages barındırır. Alan adını Namecheap sağlar ve theinsuredside.com adresine gelen e-postayı yönlendirir. Bu e-postalar Google (Gmail) üzerinde saklanır. Kabul ederseniz Google Analytics site kullanımını bizim adımıza ölçer.
 
 ## Silme
 

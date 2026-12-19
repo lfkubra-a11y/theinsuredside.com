@@ -8,7 +8,11 @@ The Insured Side, bağımsız bir sigorta danışmanlığı hizmeti ve 17392184 
 
 ## Ne topluyoruz
 
-E-postayla göndermeyi seçtikleriniz: ad, e-posta, şirket veya fon, ülke, branş, notlar, portföy şirketi sayısı ve eklediğiniz PDF’ler. Bu web sitesi kendi başına hiçbir şey toplamaz: form, çerez veya izleme yoktur.
+E-postayla göndermeyi seçtikleriniz: ad, e-posta, şirket veya fon, ülke, branş, notlar, portföy şirketi sayısı ve eklediğiniz PDF’ler. Bu web sitesinde form yoktur. Çerezleri kabul ederseniz Google Analytics sitenin nasıl kullanıldığını kaydeder: görüntülenen sayfalar, sayfada geçen süre, yaklaşık konum, cihaz ve tarayıcı. Kim olduğunuzu bize söylemez.
+
+## Çerezler
+
+Google Analytics çerezleri (adları _ga ile başlar) yalnızca çerez kutusunda Kabul et dedikten sonra yerleştirilir ve en fazla 2 yıl saklanır. Reddet derseniz analiz çerezi yerleştirilmez ve analiz verisi gönderilmez. Seçiminiz tarayıcınızda saklanır. Her sayfanın altındaki Çerez ayarları bağlantısıyla dilediğiniz zaman değiştirebilirsiniz.
 
 ## Neden
 
@@ -20,7 +24,7 @@ E-postalarınızı ve belgelerinizi yalnızca The Insured Side okur. Onayınız 
 
 ## Hizmet sağlayıcılar
 
-Bu web sitesini GitHub Pages barındırır. Alan adını Namecheap sağlar ve theinsuredside.com adresine gelen e-postayı yönlendirir. Bu e-postalar Google (Gmail) üzerinde saklanır.
+Bu web sitesini GitHub Pages barındırır. Alan adını Namecheap sağlar ve theinsuredside.com adresine gelen e-postayı yönlendirir. Bu e-postalar Google (Gmail) üzerinde saklanır. Kabul ederseniz Google Analytics site kullanımını bizim adımıza ölçer.
 
 ## Silme
 

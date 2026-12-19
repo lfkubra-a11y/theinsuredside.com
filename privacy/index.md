@@ -8,7 +8,11 @@ The Insured Side is an independent insurance consulting service and a trading na
 
 ## What we collect
 
-What you choose to send by email: your name, email, company or fund, country, line of cover, notes, number of portfolio companies, and any PDFs you attach. This website itself collects nothing: it has no forms, no cookies and no tracking.
+What you choose to send by email: your name, email, company or fund, country, line of cover, notes, number of portfolio companies, and any PDFs you attach. This website has no forms. If you accept cookies, Google Analytics records how the site is used: pages viewed, time on page, rough location, device and browser. It does not tell us who you are.
+
+## Cookies
+
+Google Analytics cookies (names starting with _ga) are set only after you click Accept on the cookie banner, and are kept for up to 2 years. If you click Reject, no analytics cookies are set and no analytics data is sent. Your choice is stored in your browser. You can change it at any time with Cookie settings at the bottom of every page.
 
 ## Why
 
@@ -20,7 +24,7 @@ Your emails and documents are read only by The Insured Side. They are not shared
 
 ## Service providers
 
-GitHub Pages hosts this website. Namecheap provides the domain and forwards email sent to the theinsuredside.com address. Google (Gmail) stores that email.
+GitHub Pages hosts this website. Namecheap provides the domain and forwards email sent to the theinsuredside.com address. Google (Gmail) stores that email. Google Analytics, if you accept it, measures site use on our behalf.
 
 ## Deletion
 
