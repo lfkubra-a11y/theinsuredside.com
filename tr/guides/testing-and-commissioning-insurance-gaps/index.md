@@ -2,7 +2,7 @@
 
 Sıcak test, soğuk devreye alma, mevcut tesis, ikinci el ekipman ve işletme teminatına geçiş: CAR ve EAR poliçelerinin en sık yetersiz kaldığı noktalar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
 
 Test ve devreye alma, çoğu enerji, proses ve sanayi projesinin en riskli evresidir. Ekipman ilk kez yük altında çalışır, sistemler mevcut tesise bağlanır ve kontrol yükleniciden işverene geçer. CAR ve EAR metinlerinin en kısıtlayıcı olduğu yer de burasıdır. Birçok büyük hasar, poliçenin yapımın geri kalanından farklı ele aldığı koşullarda, teslimden önceki son haftalarda olur.
 

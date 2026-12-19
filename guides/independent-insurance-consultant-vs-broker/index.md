@@ -2,7 +2,7 @@
 
 How an independent, fee-only insurance consultant differs from an insurance broker: who each works for, how each is paid, what each does, and when a construction, energy or finance team uses both.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
 
 A broker places your insurance with insurers and is usually paid by commission, a fee, or both. An independent insurance consultant does not place cover: they review your programme, quotes and wordings for you and are paid only by you. Most buyers who use a consultant keep their broker. The two roles answer different questions.
 

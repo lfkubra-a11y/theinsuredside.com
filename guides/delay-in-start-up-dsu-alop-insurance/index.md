@@ -2,7 +2,7 @@
 
 How DSU and ALOP cover works for construction and energy projects, and what to check: sum insured basis, indemnity period, time excess, critical items, marine DSU and the link to the CAR policy.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
 
 Delay in start-up (DSU), also called advance loss of profits (ALOP), pays the revenue or fixed costs and debt service lost when physical damage covered by the CAR or EAR policy delays the commercial operation date. On financed projects it is often the cover the lenders care about most. It is also the cover where small wording choices change the result by months of revenue.
 

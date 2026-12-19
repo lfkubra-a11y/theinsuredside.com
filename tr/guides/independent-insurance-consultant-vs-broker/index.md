@@ -2,7 +2,7 @@
 
 Bağımsız, yalnızca ücret alan sigorta danışmanının sigorta brokerından farkı: kimin için çalışırlar, nasıl ücret alırlar, ne yaparlar ve inşaat, enerji veya finans ekipleri ikisini birlikte ne zaman kullanır.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
 
 Broker sigortanızı sigortacılara yerleştirir ve genellikle komisyon, ücret ya da ikisiyle birden kazanır. Bağımsız sigorta danışmanı teminat yerleştirmez: programınızı, tekliflerinizi ve poliçe metinlerinizi sizin için inceler ve yalnızca sizden ücret alır. Danışman kullanan alıcıların çoğu brokerıyla çalışmaya devam eder. İki rol farklı sorulara cevap verir.
 

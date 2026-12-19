@@ -2,7 +2,7 @@
 
 Dünyanın her yerindeki projeler için CAR ve EAR programlarında alıcı tarafı kontrol listesi: sigorta bedeli, muafiyetler, LEG kusur klozları, testler, bakım dönemi, mevcut mülk ve sözleşme şartları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
 
 İnşaat Tüm Riskler (CAR) ve Montaj Tüm Riskler (EAR) poliçeleri, yapım süresince işlerde oluşan fiziksel hasarı ve genellikle ikinci bir bölümde üçüncü şahıs sorumluluğunu karşılar. İnşaat sözleşmesini ve finansmanlı projelerde kredi verenlerin şartlarını karşılamak için işveren tarafından proje poliçesi olarak ya da EPC yüklenicisi tarafından yaptırılır. İki teklif poliçe özetinde birbirine benzeyip hasar sonrasında çok farklı ödeyebilir. Proje nerede olursa olsun, imzalamadan önce okunması gereken noktalar şunlar.
 

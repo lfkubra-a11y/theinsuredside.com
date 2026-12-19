@@ -2,7 +2,7 @@
 
 Rafineriler, gaz tesisleri, petrokimya üniteleri ve terminaller için mal hasarı ve kar kaybı programlarında nelere bakılacağı: değerler, muafiyetler, bağlı kar kaybı, patlama ve proses riskleri ile özel teminatlar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-15.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
 
 Rafineriler, gaz işleme tesisleri, petrokimya üniteleri ve terminaller, çoğu zaman yüksek muafiyetler, yüksek değerler ve karmaşık kar kaybı maruziyetleriyle uzman bir enerji piyasasında sigortalanır. Poliçe metni, değerleme ve risk mühendisliği bulguları birlikte bir hasarın nasıl ödeneceğini belirler. Değerin büyük kısmı, bunları yenilemeden önce yan yana incelemekte yatar.
 

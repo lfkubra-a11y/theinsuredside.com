@@ -2,7 +2,7 @@
 
 A buyer-side checklist for CAR and EAR programmes on projects anywhere in the world: sum insured, deductibles, LEG defects clauses, testing, maintenance, existing property and contract requirements.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-15.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
 
 Construction All Risks (CAR) and Erection All Risks (EAR) policies cover physical loss or damage to the works during the build and, usually in a second section, third-party liability. They are arranged by the employer as an owner-controlled programme or by the EPC contractor, to meet the construction contract and, on financed projects, the lenders' requirements. Two quotes can look alike on the schedule and still pay very differently after a loss. These are the points to read before you sign, wherever the project is.
 
