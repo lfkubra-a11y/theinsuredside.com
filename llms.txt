@@ -31,6 +31,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Guide: Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md)
 - [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md)
 - [Guide: Independent insurance consultant or broker: what is the difference and when do you need each?](https://theinsuredside.com/guides/independent-insurance-consultant-vs-broker/index.md)
+- [Guide: Who can review a CAR policy independently before we sign?](https://theinsuredside.com/guides/independent-car-policy-review/index.md)
+- [Guide: What does an insurance review before financial close cover?](https://theinsuredside.com/guides/insurance-review-before-financial-close/index.md)
+- [Guide: Does the contractor's CAR policy protect the project owner?](https://theinsuredside.com/guides/does-contractors-car-policy-protect-the-owner/index.md)
+- [Guide: Who pays the deductible on a Construction All Risks claim?](https://theinsuredside.com/guides/who-pays-the-car-deductible/index.md)
+- [Guide: What insurance does a battery storage (BESS) project need?](https://theinsuredside.com/guides/battery-storage-bess-insurance/index.md)
+- [Guide: LEG 2 or LEG 3: what is the difference in a CAR policy?](https://theinsuredside.com/guides/leg2-vs-leg3-defects-clause/index.md)
 - [Privacy notice](https://theinsuredside.com/privacy/index.md)
 
 ## Türkçe
@@ -53,6 +59,12 @@ Legal: trading name of Oztas Ventures Ltd, company number 17392184.
 - [Guide: Commercial crime and social-engineering fraud cover: what to check (TR)](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md)
 - [Guide: Before you renew: a buyer-side checklist for comparing insurance quotes (TR)](https://theinsuredside.com/tr/guides/insurance-renewal-quote-comparison-checklist/index.md)
 - [Guide: Independent insurance consultant or broker: what is the difference and when do you need each? (TR)](https://theinsuredside.com/tr/guides/independent-insurance-consultant-vs-broker/index.md)
+- [Guide: Who can review a CAR policy independently before we sign? (TR)](https://theinsuredside.com/tr/guides/independent-car-policy-review/index.md)
+- [Guide: What does an insurance review before financial close cover? (TR)](https://theinsuredside.com/tr/guides/insurance-review-before-financial-close/index.md)
+- [Guide: Does the contractor's CAR policy protect the project owner? (TR)](https://theinsuredside.com/tr/guides/does-contractors-car-policy-protect-the-owner/index.md)
+- [Guide: Who pays the deductible on a Construction All Risks claim? (TR)](https://theinsuredside.com/tr/guides/who-pays-the-car-deductible/index.md)
+- [Guide: What insurance does a battery storage (BESS) project need? (TR)](https://theinsuredside.com/tr/guides/battery-storage-bess-insurance/index.md)
+- [Guide: LEG 2 or LEG 3: what is the difference in a CAR policy? (TR)](https://theinsuredside.com/tr/guides/leg2-vs-leg3-defects-clause/index.md)
 - [Privacy notice (TR)](https://theinsuredside.com/tr/privacy/index.md)
 
 ## Optional

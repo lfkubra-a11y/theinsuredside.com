@@ -347,6 +347,12 @@ Buyer-side checklists on CAR/EAR, lenders' requirements, testing and commissioni
 - [Commercial crime and social-engineering fraud cover: what to check](https://theinsuredside.com/guides/commercial-crime-social-engineering/index.md): What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
 - [Before you renew: a buyer-side checklist for comparing insurance quotes](https://theinsuredside.com/guides/insurance-renewal-quote-comparison-checklist/index.md): A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
 - [Independent insurance consultant or broker: what is the difference and when do you need each?](https://theinsuredside.com/guides/independent-insurance-consultant-vs-broker/index.md): How an independent, fee-only insurance consultant differs from an insurance broker: who each works for, how each is paid, what each does, and when a construction, energy or finance team uses both.
+- [Who can review a CAR policy independently before we sign?](https://theinsuredside.com/guides/independent-car-policy-review/index.md): An independent, fee-only insurance consultant can review a Construction All Risks policy for the owner or contractor before signing: what is checked, what you get, and what it costs.
+- [What does an insurance review before financial close cover?](https://theinsuredside.com/guides/insurance-review-before-financial-close/index.md): What a buyer-side insurance review before financial close checks on a project finance deal, what you receive, and how it differs from the lenders' insurance adviser report.
+- [Does the contractor's CAR policy protect the project owner?](https://theinsuredside.com/guides/does-contractors-car-policy-protect-the-owner/index.md): When the contractor arranges Construction All Risks cover, the owner is protected only if the wording says so. The clauses an employer or project owner should check.
+- [Who pays the deductible on a Construction All Risks claim?](https://theinsuredside.com/guides/who-pays-the-car-deductible/index.md): The construction contract, not the CAR policy, decides who pays the deductible between owner and contractor. What to check before a loss, and common traps.
+- [What insurance does a battery storage (BESS) project need?](https://theinsuredside.com/guides/battery-storage-bess-insurance/index.md): Construction, operational and business interruption cover for battery energy storage projects, and the points insurers focus on: fire, serial defects, warranties and lead times.
+- [LEG 2 or LEG 3: what is the difference in a CAR policy?](https://theinsuredside.com/guides/leg2-vs-leg3-defects-clause/index.md): How the LEG 2 and LEG 3 defects clauses differ in Construction and Erection All Risks policies, with a worked example, and what to check before you sign.
 
 Contact: kubra@theinsuredside.com
 
@@ -359,7 +365,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 A buyer-side checklist for CAR and EAR programmes on projects anywhere in the world: sum insured, deductibles, LEG defects clauses, testing, maintenance, existing property and contract requirements.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Construction All Risks (CAR) and Erection All Risks (EAR) policies cover physical loss or damage to the works during the build and, usually in a second section, third-party liability. They are arranged by the employer as an owner-controlled programme or by the EPC contractor, to meet the construction contract and, on financed projects, the lenders' requirements. Two quotes can look alike on the schedule and still pay very differently after a loss. These are the points to read before you sign, wherever the project is.
 
@@ -408,7 +414,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 How to review the insurance schedule of a facility agreement or term sheet against what the market will actually offer: lender clauses, loss payee, non-vitiation, DSU, deductibles and reporting.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 On a financed construction or energy project, the lenders set out the insurances they require in a schedule to the facility agreement, usually drafted with their insurance adviser. Those requirements become conditions of the loan. If the market cannot provide them, or provides them only at a cost the model did not assume, the borrower has a problem at financial close or at the first renewal. The time to test them is while the term sheet is still open.
 
@@ -462,7 +468,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 Hot testing, cold commissioning, existing plant, second-hand equipment and the handover to operational cover: the points where CAR and EAR policies most often fall short.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Testing and commissioning is the most dangerous phase of most power, process and industrial projects. Equipment runs under load for the first time, systems are connected to existing plant, and control passes from the contractor to the owner. It is also where CAR and EAR wordings are most restrictive. Many large losses happen in the last weeks before handover, under conditions the policy treats differently from the rest of the build.
 
@@ -510,7 +516,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 How DSU and ALOP cover works for construction and energy projects, and what to check: sum insured basis, indemnity period, time excess, critical items, marine DSU and the link to the CAR policy.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Delay in start-up (DSU), also called advance loss of profits (ALOP), pays the revenue or fixed costs and debt service lost when physical damage covered by the CAR or EAR policy delays the commercial operation date. On financed projects it is often the cover the lenders care about most. It is also the cover where small wording choices change the result by months of revenue.
 
@@ -558,7 +564,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 A buyer-side checklist for operational insurance on gas, steam, wind, solar and hydro plants: property damage, machinery breakdown, business interruption, serial losses, prototype technology and OEM warranties.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Once a power plant is operating, the insurance programme usually combines property damage, machinery breakdown and business interruption, sometimes in one all-risks policy. Turbines, generators and transformers dominate the loss record, and insurers have tightened wordings around them. A policy that looks complete on the schedule can leave the plant's most expensive failures uninsured.
 
@@ -606,7 +612,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 What to check in property damage and business interruption programmes for refineries, gas plants, petrochemical units and terminals: values, deductibles, contingent BI, explosion and process risks, and specialist covers.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Refineries, gas processing plants, petrochemical units and terminals are insured in a specialist energy market, often with large deductibles, high values and complex business interruption exposures. The policy wording, the valuation and the risk engineering findings together decide how a loss is paid. Reviewing them side by side before renewal is where most of the value lies.
 
@@ -654,7 +660,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 What Directors and Officers (D&O) insurance does for a startup, why investors ask for it after a funding round, and the policy points to check before you buy.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Directors and Officers (D&O) insurance protects the people who run a company against claims for alleged wrongful acts in their management role, and protects the company when it pays those costs for them. Investors often ask for it when they take a board seat. A D&O quote is short, but the wording decides who is covered, for what, and for how long.
 
@@ -701,7 +707,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 How cyber insurance works for a startup, what customers and investors ask for, and the clauses to compare: waiting periods, retentions, social engineering and security conditions.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Cyber insurance pays for the response to a data breach or system attack, for the business lost while systems are down, and for claims from people whose data was affected. Customers increasingly ask for it in contracts. Quotes differ most in the details below, and those details decide whether a claim is paid.
 
@@ -749,7 +755,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 What commercial crime insurance covers, how social-engineering and fake invoice fraud are treated, and the conditions that decide whether a fraud loss is paid.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 Commercial crime insurance covers money and property lost through dishonesty: theft by employees, fraud by outsiders, forged documents and fraudulent transfers. Social-engineering fraud, where someone is tricked into paying a fake supplier or a fake executive, is now one of the most common losses. Many policies treat it differently from other crime.
 
@@ -795,7 +801,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 A practical checklist for comparing commercial insurance quotes at renewal: limits, deductibles, sub-limits, exclusions, conditions, territory and the real total cost.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 At renewal, quotes arrive in different formats and with different wording. The cheapest premium is not always the lowest cost once a claim comes in. This checklist puts every quote on the same rows so you can decide on facts.
 
@@ -845,7 +851,7 @@ The Insured Side is a trading name of Oztas Ventures Ltd, company number 1739218
 
 How an independent, fee-only insurance consultant differs from an insurance broker: who each works for, how each is paid, what each does, and when a construction, energy or finance team uses both.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-19.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
 
 A broker places your insurance with insurers and is usually paid by commission, a fee, or both. An independent insurance consultant does not place cover: they review your programme, quotes and wordings for you and are paid only by you. Most buyers who use a consultant keep their broker. The two roles answer different questions.
 
@@ -883,6 +889,295 @@ The Insured Side is run by Kubra Oztas, an independent insurance consultant who 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
 Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Who can review a CAR policy independently before we sign? | The Insured Side
+
+An independent, fee-only insurance consultant can review a Construction All Risks policy for the owner or contractor before signing: what is checked, what you get, and what it costs.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+An independent insurance consultant who works only for the buyer and takes no commission. The consultant reads the draft Construction All Risks (CAR) or Erection All Risks (EAR) wording and the broker's quote against your EPC or FIDIC contract, the lenders' requirements and the project schedule, and gives you a short list of gaps and the changes to ask for. The Insured Side, run by Kubra Oztas, does this review for construction, infrastructure and energy projects worldwide.
+
+## What to check
+
+1. **Who the policy protects:** Whether the owner, contractor, subcontractors and lenders are all insured parties, with waiver of subrogation and cross liabilities.
+2. **Sum insured and deductibles:** Whether the sum insured matches the contract value and whether deductibles for natural catastrophe, testing and defects are affordable.
+3. **Defects (LEG) clause:** Which LEG clause applies and what it means for the cost of putting right a design or workmanship defect.
+4. **Testing and commissioning:** Whether the testing period in the policy covers the real commissioning schedule, including hot testing.
+5. **Maintenance period:** Whether visits or extended maintenance cover is included for the defects liability period.
+6. **Contract and lender wording:** Whether the policy meets the insurance clause of the contract and the lenders' insurance schedule word for word.
+
+## Gaps that often appear
+
+- A testing period in the policy that is shorter than the commissioning programme.
+- Owner's existing property on site excluded or sub-limited.
+- Lenders' clauses (loss payee, non-vitiation) promised in the facility agreement but missing from the wording.
+
+## Questions
+
+### Is a broker's review not enough?
+
+A broker places the cover and often checks it, but is rarely asked to read it against the EPC contract and the lenders' schedule line by line. An independent review is a second reading for the buyer only.
+
+### What does the first step cost?
+
+Nothing. The Insured Side offers a free 30-minute call, or written comments within 48 hours on one clause with names and figures removed. Paid work is agreed upfront.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+## Want this checked on your project?
+
+Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+
+Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# What does an insurance review before financial close cover? | The Insured Side
+
+What a buyer-side insurance review before financial close checks on a project finance deal, what you receive, and how it differs from the lenders' insurance adviser report.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+It checks that the insurance the project will actually buy meets what the facility agreement, the EPC contract and the lenders' insurance adviser expect, before those terms are locked in. You receive a prioritised list of gaps, recommended wording changes and questions for the broker, so the sponsor can fix them before close rather than seek waivers after it. The Insured Side offers this as the Pre-Financial Close Insurance Review.
+
+## What to check
+
+1. **Insurance schedule against the market:** Whether the lenders' required limits, deductibles and extensions can be bought at a sensible price, or need to be negotiated now.
+2. **Draft wordings and quotes:** Construction All Risks, delay in start-up, third-party liability and marine cargo, read against the schedule.
+3. **Lender clauses:** Loss payee, non-vitiation, notice of cancellation, waiver of subrogation and the reinsurance cut-through or assignment if required.
+4. **EPC and O&M contracts:** Who insures what, who bears deductibles, and how cover passes from construction to operation.
+5. **Delay in start-up:** Sum insured basis, indemnity period, time excess and the critical items list.
+6. **Conditions precedent:** Which insurance documents must be delivered at close and whether the broker can deliver them on time.
+
+## Gaps that often appear
+
+- Required limits or deductibles that the market will not offer, discovered after signing.
+- A delay in start-up indemnity period shorter than the lead time of critical equipment.
+- No plan for the switch from construction to operational insurance.
+
+## Questions
+
+### Is this the same as the lenders' insurance adviser report?
+
+No. The lenders' insurance adviser works for the lenders. This review works for the sponsor or borrower and helps you negotiate the schedule and the wordings before close.
+
+### When should it start?
+
+As soon as the draft insurance schedule and first broker quotes exist, ideally weeks before close, so there is still time to change terms.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+## Want this checked on your project?
+
+Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+
+Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Does the contractor's CAR policy protect the project owner? | The Insured Side
+
+When the contractor arranges Construction All Risks cover, the owner is protected only if the wording says so. The clauses an employer or project owner should check.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+Only if the wording says so. When the contractor arranges the Construction All Risks (CAR) policy, the owner (the employer) is protected only if it is named as an insured for its own interest, insurers waive subrogation against it, and the policy cannot lapse or be voided because of something the contractor does. Check those points in the wording itself, not only in the certificate.
+
+## What to check
+
+1. **Named insured:** The owner should be a named insured for its own rights and interests, not only mentioned as an additional party.
+2. **Waiver of subrogation:** Insurers should waive their right to recover a paid claim from the owner and its lenders.
+3. **Cross liabilities:** Each insured should be treated as if it held a separate policy, so one insured can claim against another.
+4. **Non-vitiation:** A breach by the contractor should not void cover for the owner or lenders.
+5. **Claims control and payment:** Who notifies, who negotiates, and to whom claims are paid.
+6. **Period and cancellation:** What happens to cover if the contract is terminated or the contractor goes insolvent, and how much notice the owner gets of cancellation.
+
+## Gaps that often appear
+
+- The owner appears only on a certificate, not in the policy wording.
+- Cover ends at the contractor's handover date while the owner still has commissioning risk.
+- The owner's existing plant next to the new works is not covered.
+
+## Questions
+
+### Should the owner arrange the CAR policy instead?
+
+On large or financed projects owners often prefer an owner-controlled programme, because they keep control of limits, claims and continuity if the contractor changes. It is a judgment for each project.
+
+### Can you check our contractor's policy?
+
+Yes. The Insured Side reviews contractor-arranged policies for owners. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# Who pays the deductible on a Construction All Risks claim? | The Insured Side
+
+The construction contract, not the CAR policy, decides who pays the deductible between owner and contractor. What to check before a loss, and common traps.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+The construction contract decides, not the policy. The CAR policy only says how much is deducted from each claim; the EPC or FIDIC contract's insurance and risk clauses decide whether the contractor or the owner carries that amount. Many contracts put it on the party whose risk caused the loss, but wording varies, so check the clause before a loss happens.
+
+## What to check
+
+1. **Contract insurance clause:** Look for an express rule on deductibles, often next to the clause on who arranges the insurance.
+2. **Risk allocation:** Losses from the contractor's work, the owner's design or excepted risks such as natural catastrophe may be treated differently.
+3. **Size of each deductible:** Natural catastrophe, testing and defects deductibles can be far larger than the standard one.
+4. **Cap or sharing:** Some contracts cap the contractor's share or split large deductibles.
+5. **Subcontracts:** Whether the main contractor passes deductibles down to subcontractors.
+6. **Lender expectations:** Lenders often set a maximum deductible in the insurance schedule.
+
+## Gaps that often appear
+
+- A contract that is silent on deductibles, leaving the question to a dispute after the loss.
+- A large natural catastrophe deductible that nobody priced into the contract.
+- Deductibles applied per event when the loss could be split into several events.
+
+## Questions
+
+### Can the deductible be insured?
+
+Sometimes, through deductible buy-down cover or a separate policy, at a cost. Whether it is worth it depends on the size of the deductible and the contract.
+
+### Can you check our contract and policy together?
+
+Yes. The Insured Side reads the insurance clauses of the contract and the policy side by side. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# What insurance does a battery storage (BESS) project need? | The Insured Side
+
+Construction, operational and business interruption cover for battery energy storage projects, and the points insurers focus on: fire, serial defects, warranties and lead times.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+During construction, a Construction or Erection All Risks policy with delay in start-up and third-party liability; in operation, property damage, machinery breakdown and business interruption, plus liability. What makes battery storage different is how insurers view lithium-ion fire risk and serial defects, so the terms you are offered depend heavily on the cell technology, the fire protection design and the manufacturer's warranties.
+
+## What to check
+
+1. **Fire protection:** Insurers look at the container design, spacing, detection and suppression, and compliance with recognised fire codes such as NFPA 855 where it applies.
+2. **Serial defects:** Whether a defect found in one module or container is covered when it affects many, and any serial loss clause.
+3. **Warranties and degradation:** Normal capacity fade is not insured; the manufacturer's warranty and performance guarantees carry that risk.
+4. **Lead times:** Replacement cells and containers can take months, so the business interruption indemnity period should reflect real lead times.
+5. **Testing and energisation:** When the first charge and grid connection happen, and whether the construction policy still covers them.
+6. **Revenue basis:** How business interruption is measured when income comes from trading, capacity or ancillary service contracts.
+
+## Gaps that often appear
+
+- A sub-limit or higher deductible for lithium-ion fire that nobody compared with the project's own values.
+- A business interruption indemnity period shorter than the replacement lead time for containers.
+- Losses that the warranty and the policy each say belong to the other.
+
+## Questions
+
+### Is BESS harder to insure than solar?
+
+Usually yes, because of the fire and serial defect concerns. Good fire protection data and clear warranties make a real difference to the terms.
+
+### Can you review a BESS insurance programme?
+
+Yes. The Insured Side reviews construction and operational programmes for energy projects. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+## Want this checked on your project?
+
+Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+
+Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
+Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+Contact: kubra@theinsuredside.com
+
+The Insured Side is a trading name of Oztas Ventures Ltd, company number 17392184.
+
+
+---
+
+# LEG 2 or LEG 3: what is the difference in a CAR policy? | The Insured Side
+
+How the LEG 2 and LEG 3 defects clauses differ in Construction and Erection All Risks policies, with a worked example, and what to check before you sign.
+
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+
+Both clauses cover damage that a design, material or workmanship defect causes. The difference is the cost of fixing the defect itself. Under LEG 2 the policy pays for the resulting damage but deducts what it would have cost to put the defect right just before the loss. Under LEG 3 the policy also pays to put the defective part right to its original specification, and excludes only the cost of improving it.
+
+## What to check
+
+1. **A worked example:** A defective weld fails during testing and water floods part of the plant. Under LEG 2 the flood damage is covered, but not the cost of redoing the weld. Under LEG 3 redoing the weld to the original specification is covered too; a stronger weld design is not. Wordings vary, so read your own clause.
+2. **LEG 1 for comparison:** LEG 1 is the narrowest of the three: loss or damage due to the defect is excluded, so the cover is far weaker for defect losses.
+3. **Which clause you actually have:** The schedule may say LEG 3, while an endorsement limits it or applies it only to some parts of the works.
+4. **Sub-limits and deductibles:** LEG 3 is often offered with a sub-limit or a higher deductible. Compare that figure with the value of the parts most likely to be defective.
+5. **Contract and lender requirements:** Many EPC contracts and lenders' insurance schedules name a minimum LEG level. Check the policy meets it word for word.
+6. **Price and availability:** LEG 3 costs more and is not offered for every project or technology. If you buy LEG 2, agree who carries the cost of fixing defects.
+
+## Gaps that often appear
+
+- LEG 3 in the schedule, but a sub-limit so low that it covers little of a real defect loss.
+- Different LEG clauses for civil works and for plant, without anyone noticing.
+- An owner assuming LEG 3 cover that the contractor bought only at LEG 2.
+
+## Questions
+
+### Is LEG 3 always better?
+
+It gives wider cover for defect losses, but at a higher price and often with a sub-limit. LEG 2 can be the right choice if everyone knows which costs stay with them.
+
+### Are LEG clauses the same as the DE clauses?
+
+They do a similar job. The DE1 to DE5 clauses are another family of defects wordings, used mostly in UK construction policies. The levels do not map one to one, so compare the words.
+
+
+*General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
+
+## Free check of your LEG clause
+
+Send the defects clause from your CAR or EAR policy, with names and figures removed. You get written comments within 48 hours on what it covers and what it leaves with you. Free, no obligation.
+
+Send one clause for a free check: https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 
@@ -1280,6 +1575,12 @@ CAR/EAR, kredi veren şartları, test ve devreye alma, DSU, santraller ve petrol
 - [Ticari suistimal ve sosyal mühendislik dolandırıcılığı teminatı: nelere bakmalı](https://theinsuredside.com/tr/guides/commercial-crime-social-engineering/index.md): Ticari suistimal sigortasının neleri karşıladığı, sosyal mühendislik ve sahte fatura dolandırıcılığının nasıl ele alındığı ve bir dolandırıcılık kaybının ödenip ödenmeyeceğini belirleyen şartlar.
 - [Yenilemeden önce: sigorta tekliflerini karşılaştırmak için alıcı tarafı kontrol listesi](https://theinsuredside.com/tr/guides/insurance-renewal-quote-comparison-checklist/index.md): Yenilemede ticari sigorta tekliflerini karşılaştırmak için pratik kontrol listesi: limitler, muafiyetler, alt limitler, istisnalar, şartlar, coğrafi kapsam ve gerçek toplam maliyet.
 - [Bağımsız sigorta danışmanı mı, broker mı: farkı ne ve hangisine ne zaman ihtiyaç duyarsınız?](https://theinsuredside.com/tr/guides/independent-insurance-consultant-vs-broker/index.md): Bağımsız, yalnızca ücret alan sigorta danışmanının sigorta brokerından farkı: kimin için çalışırlar, nasıl ücret alırlar, ne yaparlar ve inşaat, enerji veya finans ekipleri ikisini birlikte ne zaman kullanır.
+- [CAR poliçemizi imzalamadan önce bağımsız olarak kim inceleyebilir?](https://theinsuredside.com/tr/guides/independent-car-policy-review/index.md): Yalnızca ücret alan bağımsız bir sigorta danışmanı, CAR poliçesini imzadan önce işveren ya da yüklenici için inceleyebilir: neye bakılır, ne alırsınız, maliyeti nedir.
+- [Finansman kapanışı öncesi sigorta incelemesi neleri kapsar?](https://theinsuredside.com/tr/guides/insurance-review-before-financial-close/index.md): Proje finansmanında kapanıştan önce alıcı tarafı sigorta incelemesi neyi kontrol eder, size ne verir ve kredi verenin sigorta danışmanı raporundan farkı nedir.
+- [Yüklenicinin CAR poliçesi işvereni (proje sahibini) korur mu?](https://theinsuredside.com/tr/guides/does-contractors-car-policy-protect-the-owner/index.md): İnşaat All Risks teminatını yüklenici yaptırdığında işveren ancak poliçe metni öyle diyorsa korunur. İşverenin ya da proje sahibinin kontrol etmesi gereken klozlar.
+- [İnşaat All Risks hasarında muafiyeti kim öder?](https://theinsuredside.com/tr/guides/who-pays-the-car-deductible/index.md): İşveren ile yüklenici arasında muafiyeti kimin ödeyeceğine CAR poliçesi değil inşaat sözleşmesi karar verir. Hasardan önce nelere bakmalı, sık görülen tuzaklar.
+- [Batarya enerji depolama (BESS) projesi hangi sigortalara ihtiyaç duyar?](https://theinsuredside.com/tr/guides/battery-storage-bess-insurance/index.md): Batarya enerji depolama projeleri için inşaat, işletme ve iş durması teminatları ve sigortacıların odaklandığı noktalar: yangın, seri kusurlar, garantiler ve tedarik süreleri.
+- [LEG 2 mi, LEG 3 mü: CAR poliçesinde farkı ne?](https://theinsuredside.com/tr/guides/leg2-vs-leg3-defects-clause/index.md): İnşaat ve Montaj All Risks poliçelerinde LEG 2 ve LEG 3 kusur klozlarının farkı, örnekli anlatım ve imzadan önce nelere bakmalı.
 
 İletişim: kubra@theinsuredside.com
 
@@ -1292,7 +1593,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Dünyanın her yerindeki projeler için CAR ve EAR programlarında alıcı tarafı kontrol listesi: sigorta bedeli, muafiyetler, LEG kusur klozları, testler, bakım dönemi, mevcut mülk ve sözleşme şartları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 İnşaat Tüm Riskler (CAR) ve Montaj Tüm Riskler (EAR) poliçeleri, yapım süresince işlerde oluşan fiziksel hasarı ve genellikle ikinci bir bölümde üçüncü şahıs sorumluluğunu karşılar. İnşaat sözleşmesini ve finansmanlı projelerde kredi verenlerin şartlarını karşılamak için işveren tarafından proje poliçesi olarak ya da EPC yüklenicisi tarafından yaptırılır. İki teklif poliçe özetinde birbirine benzeyip hasar sonrasında çok farklı ödeyebilir. Proje nerede olursa olsun, imzalamadan önce okunması gereken noktalar şunlar.
 
@@ -1341,7 +1642,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Kredi sözleşmesindeki veya term sheet'teki sigorta ekinin piyasanın gerçekte sunabileceğiyle nasıl karşılaştırılacağı: kredi veren klozları, loss payee, non-vitiation, DSU, muafiyetler ve raporlama.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Finansmanlı bir inşaat veya enerji projesinde kredi verenler, istedikleri sigortaları genellikle kendi sigorta danışmanlarıyla hazırladıkları bir ek olarak kredi sözleşmesine koyar. Bu şartlar kredinin koşulu haline gelir. Piyasa bunları sağlayamazsa ya da finansal modelin varsaymadığı bir maliyetle sağlarsa, borçlu finansal kapanışta veya ilk yenilemede sorunla karşılaşır. Bunları test etmenin zamanı term sheet henüz açıkken.
 
@@ -1395,7 +1696,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Sıcak test, soğuk devreye alma, mevcut tesis, ikinci el ekipman ve işletme teminatına geçiş: CAR ve EAR poliçelerinin en sık yetersiz kaldığı noktalar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Test ve devreye alma, çoğu enerji, proses ve sanayi projesinin en riskli evresidir. Ekipman ilk kez yük altında çalışır, sistemler mevcut tesise bağlanır ve kontrol yükleniciden işverene geçer. CAR ve EAR metinlerinin en kısıtlayıcı olduğu yer de burasıdır. Birçok büyük hasar, poliçenin yapımın geri kalanından farklı ele aldığı koşullarda, teslimden önceki son haftalarda olur.
 
@@ -1443,7 +1744,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 İnşaat ve enerji projelerinde DSU ve ALOP teminatının nasıl işlediği ve nelere bakılacağı: sigorta bedeli esası, tazmin süresi, zaman muafiyeti, kritik ekipman, nakliyat DSU ve CAR poliçesiyle bağlantı.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 İşletmeye geçişte gecikme (DSU), diğer adıyla erken kar kaybı (ALOP), CAR veya EAR poliçesi kapsamındaki fiziksel bir hasar ticari işletme tarihini geciktirdiğinde kaybedilen geliri veya sabit giderleri ve borç servisini öder. Finansmanlı projelerde kredi verenlerin en çok önem verdiği teminat çoğu zaman budur. Aynı zamanda küçük ifade tercihlerinin sonucu aylarca gelir kadar değiştirdiği teminattır.
 
@@ -1491,7 +1792,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Gaz, buhar, rüzgar, güneş ve hidro santralleri için işletme dönemi sigortasında alıcı tarafı kontrol listesi: mal hasarı, makine kırılması, kar kaybı, seri hasar, prototip teknoloji ve üretici garantileri.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Bir santral işletmeye geçtikten sonra sigorta programı genellikle mal hasarı, makine kırılması ve kar kaybını, bazen tek bir tüm riskler poliçesinde birleştirir. Türbinler, jeneratörler ve trafolar hasar geçmişine hakimdir ve sigortacılar bunlarla ilgili ifadeleri sıkılaştırmıştır. Poliçe özetinde eksiksiz görünen bir poliçe, santralin en pahalı arızalarını teminat dışında bırakabilir.
 
@@ -1539,7 +1840,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Rafineriler, gaz tesisleri, petrokimya üniteleri ve terminaller için mal hasarı ve kar kaybı programlarında nelere bakılacağı: değerler, muafiyetler, bağlı kar kaybı, patlama ve proses riskleri ile özel teminatlar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Rafineriler, gaz işleme tesisleri, petrokimya üniteleri ve terminaller, çoğu zaman yüksek muafiyetler, yüksek değerler ve karmaşık kar kaybı maruziyetleriyle uzman bir enerji piyasasında sigortalanır. Poliçe metni, değerleme ve risk mühendisliği bulguları birlikte bir hasarın nasıl ödeneceğini belirler. Değerin büyük kısmı, bunları yenilemeden önce yan yana incelemekte yatar.
 
@@ -1587,7 +1888,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Yönetici Sorumluluk (D&O) sigortasının bir girişim için ne yaptığı, yatırımcıların fonlama turundan sonra neden istediği ve satın almadan önce kontrol edilecek poliçe noktaları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Yönetici Sorumluluk (D&O) sigortası, şirketi yöneten kişileri yönetim görevleri sırasındaki iddia edilen hatalı işlemlerden doğan taleplere karşı korur ve bu masrafları onlar için ödeyen şirketi de korur. Yatırımcılar yönetim kurulunda yer aldıklarında çoğu zaman bu sigortayı ister. Bir D&O teklifi kısadır, ama kimin, neye karşı ve ne kadar süre korunduğunu poliçe metni belirler.
 
@@ -1634,7 +1935,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Siber sigortanın bir girişim için nasıl çalıştığı, müşterilerin ve yatırımcıların ne istediği ve karşılaştırılacak klozlar: bekleme süreleri, muafiyetler, sosyal mühendislik ve güvenlik şartları.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Siber sigorta; veri ihlali veya sistem saldırısına müdahale masraflarını, sistemler çalışmazken kaybedilen işi ve verisi etkilenen kişilerin taleplerini karşılar. Müşteriler bunu sözleşmelerde giderek daha çok istiyor. Teklifler en çok aşağıdaki ayrıntılarda farklılaşır ve hasarın ödenip ödenmeyeceğini bu ayrıntılar belirler.
 
@@ -1682,7 +1983,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Ticari suistimal sigortasının neleri karşıladığı, sosyal mühendislik ve sahte fatura dolandırıcılığının nasıl ele alındığı ve bir dolandırıcılık kaybının ödenip ödenmeyeceğini belirleyen şartlar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Ticari suistimal sigortası sadakatsizlik yoluyla kaybedilen para ve malları karşılar: çalışanların hırsızlığı, dışarıdan gelen dolandırıcılık, sahte belgeler ve hileli transferler. Birinin kandırılarak sahte bir tedarikçiye ya da sahte bir yöneticiye ödeme yaptığı sosyal mühendislik dolandırıcılığı bugün en sık görülen kayıplardan biri. Pek çok poliçe bunu diğer suistimal türlerinden farklı ele alır.
 
@@ -1728,7 +2029,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Yenilemede ticari sigorta tekliflerini karşılaştırmak için pratik kontrol listesi: limitler, muafiyetler, alt limitler, istisnalar, şartlar, coğrafi kapsam ve gerçek toplam maliyet.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Yenilemede teklifler farklı formatlarda ve farklı ifadelerle gelir. En düşük prim, bir hasar geldiğinde her zaman en düşük maliyet değildir. Bu liste her teklifi aynı satırlara koyar, böylece gerçeklere dayanarak karar verebilirsiniz.
 
@@ -1778,7 +2079,7 @@ The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari ad�
 
 Bağımsız, yalnızca ücret alan sigorta danışmanının sigorta brokerından farkı: kimin için çalışırlar, nasıl ücret alırlar, ne yaparlar ve inşaat, enerji veya finans ekipleri ikisini birlikte ne zaman kullanır.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-19.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
 
 Broker sigortanızı sigortacılara yerleştirir ve genellikle komisyon, ücret ya da ikisiyle birden kazanır. Bağımsız sigorta danışmanı teminat yerleştirmez: programınızı, tekliflerinizi ve poliçe metinlerinizi sizin için inceler ve yalnızca sizden ücret alır. Danışman kullanan alıcıların çoğu brokerıyla çalışmaya devam eder. İki rol farklı sorulara cevap verir.
 
@@ -1816,6 +2117,295 @@ The Insured Side, inşaat, altyapı ve enerji sigortalarında yalnızca alıcı 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
 Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# CAR poliçemizi imzalamadan önce bağımsız olarak kim inceleyebilir? | The Insured Side
+
+Yalnızca ücret alan bağımsız bir sigorta danışmanı, CAR poliçesini imzadan önce işveren ya da yüklenici için inceleyebilir: neye bakılır, ne alırsınız, maliyeti nedir.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+Yalnızca sigortalı tarafı için çalışan ve komisyon almayan bağımsız bir sigorta danışmanı. Danışman, İnşaat All Risks (CAR) ya da Montaj All Risks (EAR) poliçe taslağını ve broker teklifini EPC veya FIDIC sözleşmeniz, kredi veren şartları ve proje programıyla karşılaştırır; size açıkların ve istenecek değişikliklerin kısa bir listesini verir. Kübra Öztaş'ın yürüttüğü The Insured Side, dünyanın her yerindeki inşaat, altyapı ve enerji projeleri için bu incelemeyi yapar.
+
+## Nelere bakmalı
+
+1. **Poliçe kimi koruyor:** İşveren, yüklenici, alt yükleniciler ve kredi verenlerin hepsinin sigortalı olup olmadığı; rücudan feragat ve çapraz sorumluluk.
+2. **Sigorta bedeli ve muafiyetler:** Sigorta bedelinin sözleşme bedeliyle uyumu; doğal afet, test ve kusur muafiyetlerinin taşınabilir olup olmadığı.
+3. **Kusur (LEG) klozu:** Hangi LEG klozunun geçerli olduğu ve tasarım ya da işçilik kusurunun giderilme maliyetine etkisi.
+4. **Test ve devreye alma:** Poliçedeki test süresinin, sıcak testler dahil, gerçek devreye alma programını karşılayıp karşılamadığı.
+5. **Bakım dönemi:** Kusur sorumluluğu dönemi için ziyaret ya da genişletilmiş bakım teminatı olup olmadığı.
+6. **Sözleşme ve kredi veren metni:** Poliçenin sözleşmenin sigorta maddesini ve kredi verenin sigorta ekini kelimesi kelimesine karşılayıp karşılamadığı.
+
+## Sık görülen açıklar
+
+- Poliçedeki test süresinin devreye alma programından kısa olması.
+- İşverenin şantiyedeki mevcut mallarının istisna edilmesi ya da alt limite bağlanması.
+- Kredi sözleşmesinde söz verilen kredi veren klozlarının (loss payee, non-vitiation) poliçe metninde olmaması.
+
+## Sorular
+
+### Brokerın incelemesi yeterli değil mi?
+
+Broker teminatı yerleştirir ve çoğu zaman kontrol eder, ama poliçeyi EPC sözleşmesi ve kredi veren ekiyle satır satır karşılaştırması nadiren istenir. Bağımsız inceleme yalnızca alıcı için ikinci bir okumadır.
+
+### İlk adımın maliyeti nedir?
+
+Ücretsizdir. The Insured Side 30 dakikalık ücretsiz görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum sunar. Ücretli işler baştan kararlaştırılır.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+## Bunun projenizde kontrol edilmesini ister misiniz?
+
+İsimleri ve rakamları çıkarılmış tek bir kloz gönderin ya da 30 dakikalık görüşme ayarlayın. 48 saat içinde yazılı yorum, ücretsiz, yükümlülük yok.
+
+Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Finansman kapanışı öncesi sigorta incelemesi neleri kapsar? | The Insured Side
+
+Proje finansmanında kapanıştan önce alıcı tarafı sigorta incelemesi neyi kontrol eder, size ne verir ve kredi verenin sigorta danışmanı raporundan farkı nedir.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+Projenin fiilen satın alacağı sigortanın, kredi sözleşmesi, EPC sözleşmesi ve kredi verenin sigorta danışmanının beklentilerini karşılayıp karşılamadığını, bu şartlar kesinleşmeden önce kontrol eder. Önceliklendirilmiş açık listesi, önerilen metin değişiklikleri ve brokera sorular alırsınız; böylece sponsor bunları kapanıştan sonra muafiyet isteyerek değil, kapanıştan önce düzeltebilir. The Insured Side bunu Finansman Kapanışı Öncesi Sigorta İncelemesi olarak sunar.
+
+## Nelere bakmalı
+
+1. **Sigorta eki ve piyasa:** Kredi verenin istediği limit, muafiyet ve genişletmelerin makul fiyata alınıp alınamayacağı ya da şimdiden pazarlık gerekip gerekmediği.
+2. **Poliçe taslakları ve teklifler:** İnşaat All Risks, gecikme (DSU), üçüncü şahıs sorumluluk ve emtia nakliyat teminatlarının ekle karşılaştırılması.
+3. **Kredi veren klozları:** Loss payee, non-vitiation, iptal bildirimi, rücudan feragat ve gerekirse reasürans cut-through ya da temlik.
+4. **EPC ve O&M sözleşmeleri:** Kimin neyi sigortaladığı, muafiyetleri kimin taşıdığı ve teminatın inşaattan işletmeye nasıl geçtiği.
+5. **Gecikme (DSU):** Sigorta bedeli esası, tazmin süresi, zaman muafiyeti ve kritik ekipman listesi.
+6. **Ön koşullar:** Kapanışta hangi sigorta belgelerinin teslim edilmesi gerektiği ve brokerın bunları zamanında verip veremeyeceği.
+
+## Sık görülen açıklar
+
+- Piyasanın vermediği limit veya muafiyetlerin imzadan sonra fark edilmesi.
+- Gecikme teminatı tazmin süresinin kritik ekipmanın tedarik süresinden kısa olması.
+- İnşaat sigortasından işletme sigortasına geçiş için plan olmaması.
+
+## Sorular
+
+### Kredi verenin sigorta danışmanı raporuyla aynı şey mi?
+
+Hayır. Kredi verenin sigorta danışmanı kredi verenler için çalışır. Bu inceleme sponsor ya da borçlu için çalışır ve kapanıştan önce ek ile poliçe metinlerini pazarlık etmenize yardım eder.
+
+### Ne zaman başlamalı?
+
+Taslak sigorta eki ve ilk broker teklifleri ortaya çıkar çıkmaz, ideal olarak kapanıştan haftalar önce; böylece şartları değiştirmeye hâlâ zaman olur.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+## Bunun projenizde kontrol edilmesini ister misiniz?
+
+İsimleri ve rakamları çıkarılmış tek bir kloz gönderin ya da 30 dakikalık görüşme ayarlayın. 48 saat içinde yazılı yorum, ücretsiz, yükümlülük yok.
+
+Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Yüklenicinin CAR poliçesi işvereni (proje sahibini) korur mu? | The Insured Side
+
+İnşaat All Risks teminatını yüklenici yaptırdığında işveren ancak poliçe metni öyle diyorsa korunur. İşverenin ya da proje sahibinin kontrol etmesi gereken klozlar.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+Ancak poliçe metni öyle diyorsa. İnşaat All Risks (CAR) poliçesini yüklenici yaptırdığında işveren yalnızca kendi menfaati için sigortalı olarak adı geçiyorsa, sigortacılar ona rücudan feragat ediyorsa ve poliçe yüklenicinin bir eylemi yüzünden düşemiyor ya da geçersiz olamıyorsa korunur. Bunları yalnızca sertifikada değil, poliçe metninin kendisinde kontrol edin.
+
+## Nelere bakmalı
+
+1. **Sigortalı olarak adı:** İşveren yalnızca ek taraf olarak anılmamalı, kendi hak ve menfaatleri için sigortalı olmalı.
+2. **Rücudan feragat:** Sigortacılar ödedikleri hasarı işverenden ve kredi verenlerden geri isteme hakkından feragat etmeli.
+3. **Çapraz sorumluluk:** Her sigortalı ayrı bir poliçesi varmış gibi değerlendirilmeli, böylece bir sigortalı diğerine karşı talepte bulunabilmeli.
+4. **Non-vitiation:** Yüklenicinin ihlali işveren ve kredi verenlerin teminatını geçersiz kılmamalı.
+5. **Hasar yönetimi ve ödeme:** Kim ihbar eder, kim pazarlık eder ve tazminat kime ödenir.
+6. **Süre ve iptal:** Sözleşme feshedilirse ya da yüklenici iflas ederse teminata ne olur ve işveren iptal için ne kadar önceden bilgilendirilir.
+
+## Sık görülen açıklar
+
+- İşverenin adının poliçe metninde değil yalnızca sertifikada geçmesi.
+- İşverenin devreye alma riski sürerken teminatın yüklenicinin teslim tarihinde bitmesi.
+- Yeni işlerin yanındaki mevcut tesisin teminat dışında kalması.
+
+## Sorular
+
+### CAR poliçesini işveren mi yaptırmalı?
+
+Büyük ya da finanse edilen projelerde işverenler çoğu zaman işveren kontrolündeki programı tercih eder; çünkü limitleri, hasarı ve yüklenici değişirse teminatın devamlılığını kontrol ederler. Her proje için ayrı bir değerlendirmedir.
+
+### Yüklenicimizin poliçesini kontrol edebilir misiniz?
+
+Evet. The Insured Side yüklenicinin yaptırdığı poliçeleri işveren için inceler. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# İnşaat All Risks hasarında muafiyeti kim öder? | The Insured Side
+
+İşveren ile yüklenici arasında muafiyeti kimin ödeyeceğine CAR poliçesi değil inşaat sözleşmesi karar verir. Hasardan önce nelere bakmalı, sık görülen tuzaklar.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+Buna poliçe değil inşaat sözleşmesi karar verir. CAR poliçesi yalnızca her hasardan ne kadar düşüleceğini söyler; bu tutarı yüklenicinin mi işverenin mi taşıyacağına EPC veya FIDIC sözleşmesinin sigorta ve risk maddeleri karar verir. Birçok sözleşme muafiyeti, riski hasara yol açan tarafa yükler, ama metinler farklıdır; bu yüzden maddeyi hasar olmadan kontrol edin.
+
+## Nelere bakmalı
+
+1. **Sözleşmenin sigorta maddesi:** Muafiyetler için açık bir kural arayın; çoğu zaman sigortayı kimin yaptıracağını belirleyen maddenin yanındadır.
+2. **Risk dağılımı:** Yüklenicinin işinden, işverenin tasarımından ya da doğal afet gibi istisnai risklerden doğan hasarlar farklı ele alınabilir.
+3. **Her muafiyetin tutarı:** Doğal afet, test ve kusur muafiyetleri standart muafiyetten çok daha yüksek olabilir.
+4. **Üst sınır veya paylaşım:** Bazı sözleşmeler yüklenicinin payına üst sınır koyar ya da büyük muafiyetleri paylaştırır.
+5. **Alt sözleşmeler:** Ana yüklenicinin muafiyetleri alt yüklenicilere yansıtıp yansıtmadığı.
+6. **Kredi veren beklentisi:** Kredi verenler sigorta ekinde çoğu zaman azami muafiyet belirler.
+
+## Sık görülen açıklar
+
+- Muafiyet konusunda sessiz kalan ve soruyu hasardan sonraki anlaşmazlığa bırakan bir sözleşme.
+- Kimsenin sözleşme fiyatına katmadığı yüksek bir doğal afet muafiyeti.
+- Hasar birden çok olaya bölünebilecekken muafiyetin olay başına uygulanması.
+
+## Sorular
+
+### Muafiyet sigortalanabilir mi?
+
+Bazen, muafiyet düşürme teminatı ya da ayrı bir poliçe ile, bir maliyet karşılığında. Değip değmeyeceği muafiyetin büyüklüğüne ve sözleşmeye bağlıdır.
+
+### Sözleşmemizi ve poliçemizi birlikte kontrol edebilir misiniz?
+
+Evet. The Insured Side sözleşmenin sigorta maddeleriyle poliçeyi yan yana okur. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# Batarya enerji depolama (BESS) projesi hangi sigortalara ihtiyaç duyar? | The Insured Side
+
+Batarya enerji depolama projeleri için inşaat, işletme ve iş durması teminatları ve sigortacıların odaklandığı noktalar: yangın, seri kusurlar, garantiler ve tedarik süreleri.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+İnşaat döneminde, gecikme (DSU) ve üçüncü şahıs sorumluluk teminatlarıyla birlikte İnşaat veya Montaj All Risks poliçesi; işletmede maddi hasar, makine kırılması ve iş durması ile sorumluluk teminatı. Batarya depolamayı farklı kılan, sigortacıların lityum iyon yangın riskine ve seri kusurlara bakışıdır; bu yüzden size sunulan şartlar büyük ölçüde hücre teknolojisine, yangından korunma tasarımına ve üreticinin garantilerine bağlıdır.
+
+## Nelere bakmalı
+
+1. **Yangından korunma:** Sigortacılar konteyner tasarımına, mesafelere, algılama ve söndürmeye ve uygulandığı yerde NFPA 855 gibi tanınmış yangın kurallarına uyuma bakar.
+2. **Seri kusurlar:** Bir modülde ya da konteynerde bulunan kusur çok sayıda birimi etkilediğinde teminat olup olmadığı ve varsa seri hasar klozu.
+3. **Garantiler ve kapasite kaybı:** Normal kapasite kaybı sigortalanmaz; bu risk üreticinin garantisi ve performans taahhütlerindedir.
+4. **Tedarik süreleri:** Yedek hücre ve konteynerlerin gelmesi aylar sürebilir; iş durması tazmin süresi gerçek tedarik sürelerini yansıtmalı.
+5. **Test ve enerjilendirme:** İlk şarj ve şebeke bağlantısının ne zaman olduğu ve inşaat poliçesinin bunları hâlâ kapsayıp kapsamadığı.
+6. **Gelir esası:** Gelir ticaretten, kapasite ya da yan hizmet sözleşmelerinden geldiğinde iş durmasının nasıl ölçüldüğü.
+
+## Sık görülen açıklar
+
+- Kimsenin projenin kendi değerleriyle karşılaştırmadığı lityum iyon yangını alt limiti ya da yüksek muafiyeti.
+- Konteynerlerin yenileme süresinden kısa bir iş durması tazmin süresi.
+- Garantinin ve poliçenin birbirine ait olduğunu söylediği hasarlar.
+
+## Sorular
+
+### BESS'i sigortalamak güneş santralinden daha mı zor?
+
+Genellikle evet; yangın ve seri kusur kaygıları nedeniyle. İyi yangından korunma verisi ve net garantiler şartlarda gerçek bir fark yaratır.
+
+### Bir BESS sigorta programını inceleyebilir misiniz?
+
+Evet. The Insured Side enerji projeleri için inşaat ve işletme programlarını inceler. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+## Bunun projenizde kontrol edilmesini ister misiniz?
+
+İsimleri ve rakamları çıkarılmış tek bir kloz gönderin ya da 30 dakikalık görüşme ayarlayın. 48 saat içinde yazılı yorum, ücretsiz, yükümlülük yok.
+
+Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
+Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
+
+İletişim: kubra@theinsuredside.com
+
+The Insured Side, 17392184 şirket numaralı Oztas Ventures Ltd’nin ticari adıdır.
+
+
+---
+
+# LEG 2 mi, LEG 3 mü: CAR poliçesinde farkı ne? | The Insured Side
+
+İnşaat ve Montaj All Risks poliçelerinde LEG 2 ve LEG 3 kusur klozlarının farkı, örnekli anlatım ve imzadan önce nelere bakmalı.
+
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+
+İki kloz da tasarım, malzeme ya da işçilik kusurunun yol açtığı hasarı karşılar. Fark, kusurun kendisini gidermenin maliyetindedir. LEG 2'de poliçe sonuçta oluşan hasarı öder, ama kusuru hasardan hemen önce gidermenin maliyetini düşer. LEG 3'te poliçe kusurlu parçayı orijinal şartnamesine göre düzeltmenin maliyetini de öder; yalnızca iyileştirme maliyeti teminat dışıdır.
+
+## Nelere bakmalı
+
+1. **Örnek:** Kusurlu bir kaynak test sırasında açılır ve tesisin bir bölümünü su basar. LEG 2'de su hasarı karşılanır, kaynağın yeniden yapılması karşılanmaz. LEG 3'te kaynağın orijinal şartnameye göre yeniden yapılması da karşılanır; daha güçlü bir kaynak tasarımı karşılanmaz. Metinler farklıdır, kendi klozunuzu okuyun.
+2. **Karşılaştırma için LEG 1:** LEG 1 üçünün en dar olanıdır: kusurdan doğan kayıp ya da hasar istisnadır, bu yüzden kusur hasarlarında teminat çok daha zayıftır.
+3. **Gerçekte hangi kloz var:** Poliçe çizelgesinde LEG 3 yazabilir, ama bir zeyil onu sınırlayabilir ya da yalnızca işlerin bir bölümüne uygulayabilir.
+4. **Alt limitler ve muafiyetler:** LEG 3 çoğu zaman alt limit ya da daha yüksek muafiyetle sunulur. Bu tutarı kusurlu olma ihtimali en yüksek parçaların değeriyle karşılaştırın.
+5. **Sözleşme ve kredi veren şartları:** Birçok EPC sözleşmesi ve kredi veren sigorta eki asgari LEG seviyesini belirtir. Poliçenin bunu kelimesi kelimesine karşıladığını kontrol edin.
+6. **Fiyat ve bulunabilirlik:** LEG 3 daha pahalıdır ve her proje ya da teknoloji için sunulmaz. LEG 2 alırsanız kusuru gidermenin maliyetini kimin taşıyacağını netleştirin.
+
+## Sık görülen açıklar
+
+- Çizelgede LEG 3 olması, ama alt limitin gerçek bir kusur hasarının çok azını karşılayacak kadar düşük olması.
+- İnşaat işleri ve tesis için farklı LEG klozları olması ve bunun fark edilmemesi.
+- İşverenin, yüklenicinin yalnızca LEG 2 ile aldığı teminatı LEG 3 sanması.
+
+## Sorular
+
+### LEG 3 her zaman daha mı iyi?
+
+Kusur hasarlarında daha geniş teminat verir, ama daha yüksek fiyatla ve çoğu zaman alt limitle. Herkes hangi maliyetlerin kendisinde kaldığını biliyorsa LEG 2 doğru seçim olabilir.
+
+### LEG klozları DE klozlarıyla aynı mı?
+
+Benzer bir iş görürler. DE1 ile DE5 arası klozlar, çoğunlukla İngiltere inşaat poliçelerinde kullanılan başka bir kusur metni ailesidir. Seviyeler birebir eşleşmez, metinleri karşılaştırın.
+
+
+*Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
+
+## LEG klozunuzu ücretsiz inceleyelim
+
+CAR ya da EAR poliçenizdeki kusur klozunu isimleri ve rakamları çıkararak gönderin. 48 saat içinde neyi karşıladığı ve neyi size bıraktığı hakkında yazılı yorum alırsınız. Ücretsiz, yükümlülük yok.
+
+Ücretsiz inceleme için tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
