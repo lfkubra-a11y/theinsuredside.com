@@ -12,6 +12,42 @@ Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredsid
 
 Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. Ücretsiz ilk adım: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
 
+## Paketler: Benimle çalışmanın üç yolu.
+
+Tek bir klozla ücretsiz başlayın. Uyum incelemesi ana ücretli hizmettir. Atölye, bu yetkinliği şirket içinde kurmak isteyen ekipler içindir.
+
+### Ücretsiz ön inceleme (Buradan başlayın · Ücretsiz)
+
+Poliçenizden, teklifinizden ya da sözleşmenizden isimleri ve rakamları çıkarılmış tek bir kloz. 48 saat içinde neyi karşıladığı, neyi size bıraktığı ve brokerınıza ne sormanız gerektiği hakkında yazılı not alırsınız. İsterseniz bunun yerine 30 dakikalık görüşme ayarlayın.
+
+- Tek kloz ya da tek soru
+- 48 saat içinde yazılı not
+- Yükümlülük yok, hesap açmak yok
+
+**Ücretsiz.** Tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
+
+### Poliçe ve sözleşme uyum incelemesi (Ana hizmet)
+
+Poliçeleriniz ve broker teklifleriniz; EPC, FIDIC ya da tedarik sözleşmelerinizle ve kredi verenin sigorta ekiyle karşılaştırılır. İmzadan, kapanıştan ya da yenilemeden önce.
+
+- Sözleşme ile poliçe arasındaki açıklar, madde madde
+- Bu proje için limit ve muafiyet yeterliliği
+- Önerilen metin değişiklikleriyle yazılı açık raporu
+- Brokerınıza ya da sigortacınıza sorulacak sorular
+
+**Kapsam ve ücret baştan kararlaştırılır.** Projenizi konuşalım: https://calendly.com/lfkubra/30min
+
+### Ekip atölyesi (Yarım gün)
+
+Proje, finans ve satın alma ekipleri için uygulamalı yarım günlük bir oturum. Gerçek klozlar üzerinde, mümkünse sizin klozlarınızla çalışırız; ekip bir sonraki sözleşme ya da yenileme öncesinde neye bakacağını bilir.
+
+- CAR, DSU ve sorumluluk poliçelerini okumak
+- Sözleşme sigorta maddelerinde ve kredi veren eklerinde neye bakılır
+- Brokera nasıl brif verilir ve nasıl sorgulanır
+- Çevrim içi ya da yerinde
+
+**Ücret baştan kararlaştırılır.** Atölye hakkında sorun: kubra@theinsuredside.com
+
 ## Yardımcı olduğum bir karar · Kurgusal örnek
 
 **Poliçe dört haftalık test dönemi öngörüyor, proje programı on iki hafta.** Hangi hükmü değiştirmeliyiz? Değişmezse hangi risk açıkta kalır?

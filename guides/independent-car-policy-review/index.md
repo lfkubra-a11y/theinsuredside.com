@@ -2,7 +2,7 @@
 
 An independent, fee-only insurance consultant can review a Construction All Risks policy for the owner or contractor before signing: what is checked, what you get, and what it costs.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
 
 An independent insurance consultant who works only for the buyer and takes no commission. The consultant reads the draft Construction All Risks (CAR) or Erection All Risks (EAR) wording and the broker's quote against your EPC or FIDIC contract, the lenders' requirements and the project schedule, and gives you a short list of gaps and the changes to ask for. The Insured Side, run by Kubra Oztas, does this review for construction, infrastructure and energy projects worldwide.
 

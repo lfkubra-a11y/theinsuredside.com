@@ -2,7 +2,7 @@
 
 What a buyer-side insurance review before financial close checks on a project finance deal, what you receive, and how it differs from the lenders' insurance adviser report.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
 
 It checks that the insurance the project will actually buy meets what the facility agreement, the EPC contract and the lenders' insurance adviser expect, before those terms are locked in. You receive a prioritised list of gaps, recommended wording changes and questions for the broker, so the sponsor can fix them before close rather than seek waivers after it. The Insured Side offers this as the Pre-Financial Close Insurance Review.
 

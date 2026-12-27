@@ -12,6 +12,42 @@ Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside
 
 Independent: I don't sell policies, place cover or take commission. Free first step: a 30-minute call, or one clause with names and figures removed.
 
+## Packages: Three ways to work with me.
+
+Start free with one clause. The alignment review is the main paid service. The workshop is for teams that want to build the skill in house.
+
+### Free first look (Start here · Free)
+
+One clause from your policy, quote or contract, with names and figures removed. You get a written note within 48 hours on what it covers, what it leaves with you and what to ask your broker. Or book a 30-minute call instead.
+
+- One clause or one question
+- Written note within 48 hours
+- No obligation, no account
+
+**Free.** Send one clause: https://theinsuredside.com/policy-review/
+
+### Policy and contract alignment review (Main service)
+
+Your policies and broker quotes read against your EPC, FIDIC or supply contracts and the lenders' insurance schedule, before you sign, close or renew.
+
+- Contract versus policy gaps, clause by clause
+- Limit and deductible adequacy for this project
+- Written gap report with recommended wording changes
+- Questions to put to your broker or insurer
+
+**Fixed scope and fee, agreed upfront.** Discuss your project: https://calendly.com/lfkubra/30min
+
+### Team workshop (Half day)
+
+A practical half day session for project, finance and procurement teams. We work through real clauses, ideally your own, so the team knows what to check before the next contract or renewal.
+
+- How to read CAR, DSU and liability wordings
+- What to check in contract insurance clauses and lender schedules
+- How to brief and challenge a broker
+- Online or on site
+
+**Fixed fee, agreed upfront.** Ask about a workshop: kubra@theinsuredside.com
+
 ## A decision I help with · Fictional example
 
 **The policy allows four weeks of testing. The project schedule has twelve.** Which clause should we change? If it can't be changed, what risk stays open?

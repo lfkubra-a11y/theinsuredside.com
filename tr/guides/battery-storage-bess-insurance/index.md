@@ -2,7 +2,7 @@
 
 Batarya enerji depolama projeleri için inşaat, işletme ve iş durması teminatları ve sigortacıların odaklandığı noktalar: yangın, seri kusurlar, garantiler ve tedarik süreleri.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
 
 İnşaat döneminde, gecikme (DSU) ve üçüncü şahıs sorumluluk teminatlarıyla birlikte İnşaat veya Montaj All Risks poliçesi; işletmede maddi hasar, makine kırılması ve iş durması ile sorumluluk teminatı. Batarya depolamayı farklı kılan, sigortacıların lityum iyon yangın riskine ve seri kusurlara bakışıdır; bu yüzden size sunulan şartlar büyük ölçüde hücre teknolojisine, yangından korunma tasarımına ve üreticinin garantilerine bağlıdır.
 

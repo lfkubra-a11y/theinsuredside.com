@@ -2,7 +2,7 @@
 
 Construction, operational and business interruption cover for battery energy storage projects, and the points insurers focus on: fire, serial defects, warranties and lead times.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-24.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
 
 During construction, a Construction or Erection All Risks policy with delay in start-up and third-party liability; in operation, property damage, machinery breakdown and business interruption, plus liability. What makes battery storage different is how insurers view lithium-ion fire risk and serial defects, so the terms you are offered depend heavily on the cell technology, the fire protection design and the manufacturer's warranties.
 

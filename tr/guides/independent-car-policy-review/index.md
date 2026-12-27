@@ -2,7 +2,7 @@
 
 Yalnızca ücret alan bağımsız bir sigorta danışmanı, CAR poliçesini imzadan önce işveren ya da yüklenici için inceleyebilir: neye bakılır, ne alırsınız, maliyeti nedir.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-24.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
 
 Yalnızca sigortalı tarafı için çalışan ve komisyon almayan bağımsız bir sigorta danışmanı. Danışman, İnşaat All Risks (CAR) ya da Montaj All Risks (EAR) poliçe taslağını ve broker teklifini EPC veya FIDIC sözleşmeniz, kredi veren şartları ve proje programıyla karşılaştırır; size açıkların ve istenecek değişikliklerin kısa bir listesini verir. Kübra Öztaş'ın yürüttüğü The Insured Side, dünyanın her yerindeki inşaat, altyapı ve enerji projeleri için bu incelemeyi yapar.
 
