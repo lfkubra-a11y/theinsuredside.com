@@ -2,7 +2,7 @@
 
 İşveren ile yüklenici arasında muafiyeti kimin ödeyeceğine CAR poliçesi değil inşaat sözleşmesi karar verir. Hasardan önce nelere bakmalı, sık görülen tuzaklar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-28.
 
 Buna poliçe değil inşaat sözleşmesi karar verir. CAR poliçesi yalnızca her hasardan ne kadar düşüleceğini söyler; bu tutarı yüklenicinin mi işverenin mi taşıyacağına EPC veya FIDIC sözleşmesinin sigorta ve risk maddeleri karar verir. Birçok sözleşme muafiyeti, riski hasara yol açan tarafa yükler, ama metinler farklıdır; bu yüzden maddeyi hasar olmadan kontrol edin.
 

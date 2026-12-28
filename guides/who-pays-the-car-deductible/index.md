@@ -2,7 +2,7 @@
 
 The construction contract, not the CAR policy, decides who pays the deductible between owner and contractor. What to check before a loss, and common traps.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-28.
 
 The construction contract decides, not the policy. The CAR policy only says how much is deducted from each claim; the EPC or FIDIC contract's insurance and risk clauses decide whether the contractor or the owner carries that amount. Many contracts put it on the party whose risk caused the loss, but wording varies, so check the clause before a loss happens.
 

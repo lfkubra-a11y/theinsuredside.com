@@ -2,9 +2,19 @@
 
 How the LEG 2 and LEG 3 defects clauses differ in Construction and Erection All Risks policies, with a worked example, and what to check before you sign.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-28.
 
 Both clauses cover damage that a design, material or workmanship defect causes. The difference is the cost of fixing the defect itself. Under LEG 2 the policy pays for the resulting damage but deducts what it would have cost to put the defect right just before the loss. Under LEG 3 the policy also pays to put the defective part right to its original specification, and excludes only the cost of improving it.
+
+**Example:** a defective weld fails during testing and water floods part of the plant.
+
+| | LEG 1 | LEG 2 | LEG 3 |
+|---|---|---|---|
+| Flood damage to the rest of the plant | Not covered | Covered | Covered |
+| Redoing the weld to the original specification | Not covered | Not covered | Covered |
+| Improving the weld design | Not covered | Not covered | Not covered |
+
+*Simplified view of the London Engineering Group 1996 defects clauses. Real wordings and endorsements differ, so read your own clause.*
 
 ## What to check
 

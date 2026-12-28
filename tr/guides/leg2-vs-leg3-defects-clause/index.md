@@ -2,9 +2,19 @@
 
 İnşaat ve Montaj All Risks poliçelerinde LEG 2 ve LEG 3 kusur klozlarının farkı, örnekli anlatım ve imzadan önce nelere bakmalı.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-28.
 
 İki kloz da tasarım, malzeme ya da işçilik kusurunun yol açtığı hasarı karşılar. Fark, kusurun kendisini gidermenin maliyetindedir. LEG 2'de poliçe sonuçta oluşan hasarı öder, ama kusuru hasardan hemen önce gidermenin maliyetini düşer. LEG 3'te poliçe kusurlu parçayı orijinal şartnamesine göre düzeltmenin maliyetini de öder; yalnızca iyileştirme maliyeti teminat dışıdır.
+
+**Örnek:** kusurlu bir kaynak test sırasında açılır ve tesisin bir bölümünü su basar.
+
+| | LEG 1 | LEG 2 | LEG 3 |
+|---|---|---|---|
+| Tesisin geri kalanındaki su hasarı | Karşılanmaz | Karşılanır | Karşılanır |
+| Kaynağın orijinal şartnameye göre yeniden yapılması | Karşılanmaz | Karşılanmaz | Karşılanır |
+| Kaynak tasarımının iyileştirilmesi | Karşılanmaz | Karşılanmaz | Karşılanmaz |
+
+*London Engineering Group 1996 kusur klozlarının basitleştirilmiş gösterimi. Gerçek metinler ve zeyiller farklıdır, kendi klozunuzu okuyun.*
 
 ## Nelere bakmalı
 

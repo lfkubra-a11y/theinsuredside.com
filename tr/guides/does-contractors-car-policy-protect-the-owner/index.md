@@ -2,7 +2,7 @@
 
 İnşaat All Risks teminatını yüklenici yaptırdığında işveren ancak poliçe metni öyle diyorsa korunur. İşverenin ya da proje sahibinin kontrol etmesi gereken klozlar.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-28.
 
 Ancak poliçe metni öyle diyorsa. İnşaat All Risks (CAR) poliçesini yüklenici yaptırdığında işveren yalnızca kendi menfaati için sigortalı olarak adı geçiyorsa, sigortacılar ona rücudan feragat ediyorsa ve poliçe yüklenicinin bir eylemi yüzünden düşemiyor ya da geçersiz olamıyorsa korunur. Bunları yalnızca sertifikada değil, poliçe metninin kendisinde kontrol edin.
 

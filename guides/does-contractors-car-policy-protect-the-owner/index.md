@@ -2,7 +2,7 @@
 
 When the contractor arranges Construction All Risks cover, the owner is protected only if the wording says so. The clauses an employer or project owner should check.
 
-By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-27.
+By Kubra Oztas (https://www.linkedin.com/in/kubra-oztas-0346847b). Updated 2026-12-28.
 
 Only if the wording says so. When the contractor arranges the Construction All Risks (CAR) policy, the owner (the employer) is protected only if it is named as an insured for its own interest, insurers waive subrogation against it, and the policy cannot lapse or be voided because of something the contractor does. Check those points in the wording itself, not only in the certificate.
 

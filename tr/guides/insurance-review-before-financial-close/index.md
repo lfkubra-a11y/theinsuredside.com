@@ -2,7 +2,7 @@
 
 Proje finansmanında kapanıştan önce alıcı tarafı sigorta incelemesi neyi kontrol eder, size ne verir ve kredi verenin sigorta danışmanı raporundan farkı nedir.
 
-Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-27.
+Yazar: Kübra Öztaş (https://www.linkedin.com/in/kubra-oztas-0346847b). Güncelleme 2026-12-28.
 
 Projenin fiilen satın alacağı sigortanın, kredi sözleşmesi, EPC sözleşmesi ve kredi verenin sigorta danışmanının beklentilerini karşılayıp karşılamadığını, bu şartlar kesinleşmeden önce kontrol eder. Önceliklendirilmiş açık listesi, önerilen metin değişiklikleri ve brokera sorular alırsınız; böylece sponsor bunları kapanıştan sonra muafiyet isteyerek değil, kapanıştan önce düzeltebilir. The Insured Side bunu Finansman Kapanışı Öncesi Sigorta İncelemesi olarak sunar.
 
