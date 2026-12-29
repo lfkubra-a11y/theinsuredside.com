@@ -10,6 +10,22 @@ Kurucular ve fonlar için D&O, siber ve suistimal sigortası.
 - **CYBER (Siber):** Muafiyetler, bekleme süreleri ve sosyal mühendislik alt limitleri.
 - **CRIME (Ticari Suistimal):** Çalışan sadakatsizliği, dolandırıcılık ve fon transferi kayıpları.
 
+## Tek klozda ücretsiz inceleme
+
+D&O, siber veya suistimal poliçenizden tek bir klozu gönderin. 48 saat içinde yazılı yorum alın.
+
+Yalnızca fon portföyleri için değil, her şirket ve kurucu için geçerli. Poliçenizden ya da bir tekliften tek bir klozu isimleri, tarafları ve rakamları çıkararak yapıştırın. Kübra bizzat okur ve 48 saat içinde yazılı olarak yanıtlar. Ücretsizdir, yükümlülük yoktur, sigorta satmayız.
+
+En sık gönderilen klozlar:
+
+- Sosyal mühendislik veya sahte fatura dolandırıcılığı alt limiti (suistimal veya siber)
+- Bilgisayar dolandırıcılığı ve fon transferi dolandırıcılığı tanımları (suistimal)
+- İş durması için bekleme süresi ve muafiyet (siber)
+- İdari para cezaları teminatı veya sigortalıya karşı sigortalı istisnası (D&O)
+
+Tek bir kloz gönderin: kubra@theinsuredside.com
+Ücretsiz ön inceleme nasıl işliyor: https://theinsuredside.com/tr/policy-review/
+
 ## Oturumlar
 
 - **Kurucular için D&O ve Siber: yatırımcılar ve müşteriler ne bekliyor?:** Talep edilen teminatlar, teklif karşılaştırmaları ve teminat boşlukları.

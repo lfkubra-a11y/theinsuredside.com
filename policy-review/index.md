@@ -10,6 +10,8 @@ Free, no obligation, no account. Please do not send a full policy or financing f
 2. Or email one clause you are unsure about, for example the testing clause, the DSU indemnity period or the lender endorsement, with project names, parties and figures removed. You receive written comments on that clause within 48 hours.
 3. If the full documents are needed, we agree the scope, the fee and a secure way to share them before anything is sent.
 
+D&O, cyber and crime clauses are welcome too, for example the social engineering sub-limit, the computer fraud definition or cover for fines and penalties. https://theinsuredside.com/founders/
+
 Book a 30-minute call: https://calendly.com/lfkubra/30min
 
 Contact: kubra@theinsuredside.com

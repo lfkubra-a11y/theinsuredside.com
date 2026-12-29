@@ -10,6 +10,22 @@ A separate service from our construction and energy work: independent, buyer-sid
 - **CYBER (Cyber):** Retentions, waiting periods and social-engineering sub-limits.
 - **CRIME (Commercial Crime):** Employee dishonesty, fraud and funds-transfer losses.
 
+## Free one-clause review
+
+Send one clause of your D&O, cyber or crime policy. Get written comments within 48 hours.
+
+Open to any company or founder, not only fund portfolios. Paste one clause from your policy or a quote, with names, parties and figures removed. Kubra reads it personally and replies in writing within 48 hours. Free, no obligation, and we sell no insurance.
+
+Clauses people often send:
+
+- The social engineering or fake invoice fraud sub-limit (crime or cyber)
+- The computer fraud and funds transfer fraud definitions (crime)
+- The waiting period and retention for business interruption (cyber)
+- Cover for fines and penalties, or the insured vs insured exclusion (D&O)
+
+Email one clause: kubra@theinsuredside.com
+How the free first look works: https://theinsuredside.com/policy-review/
+
 ## Sessions
 
 - **D&O and Cyber for founders: what investors and customers require:** Requested cover, quote comparisons and coverage gaps.
