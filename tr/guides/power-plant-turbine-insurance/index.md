@@ -37,7 +37,7 @@ Aynı kusur birçok ünitede tekrarlayan hasarlara yol açtığında, örneğin 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Kısa bir tanışma görüşmesiyle başlayalım. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

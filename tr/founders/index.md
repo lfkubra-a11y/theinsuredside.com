@@ -10,11 +10,11 @@ Kurucular ve fonlar için D&O, siber ve suistimal sigortası.
 - **CYBER (Siber):** Muafiyetler, bekleme süreleri ve sosyal mühendislik alt limitleri.
 - **CRIME (Ticari Suistimal):** Çalışan sadakatsizliği, dolandırıcılık ve fon transferi kayıpları.
 
-## Tek klozda ücretsiz inceleme
+## Tek kloz, tek görüşme
 
-D&O, siber veya suistimal poliçenizden tek bir klozu gönderin. 48 saat içinde yazılı yorum alın.
+D&O, siber veya suistimal poliçenizden tek bir klozu kısa bir tanışma görüşmesine getirin.
 
-Yalnızca fon portföyleri için değil, her şirket ve kurucu için geçerli. Poliçenizden ya da bir tekliften tek bir klozu isimleri, tarafları ve rakamları çıkararak yapıştırın. Kübra bizzat okur ve 48 saat içinde yazılı olarak yanıtlar. Ücretsizdir, yükümlülük yoktur, sigorta satmayız.
+Yalnızca fon portföyleri için değil, her şirket ve kurucu için geçerli. Poliçenizden ya da bir tekliften tek bir klozu isimleri, tarafları ve rakamları çıkararak gönderin, 30 dakikalık bir görüşmede birlikte ele alalım. Sigortalı tarafında çalışan bağımsız bir uzmanla konuşursunuz; sigorta yerleştirme ve satış yoktur.
 
 En sık gönderilen klozlar:
 
@@ -24,7 +24,7 @@ En sık gönderilen klozlar:
 - İdari para cezaları teminatı veya sigortalıya karşı sigortalı istisnası (D&O)
 
 Tek bir kloz gönderin: kubra@theinsuredside.com
-Ücretsiz ön inceleme nasıl işliyor: https://theinsuredside.com/tr/policy-review/
+Tanışma görüşmesi nasıl işliyor: https://theinsuredside.com/tr/policy-review/
 
 ## Oturumlar
 
@@ -33,8 +33,8 @@ Tek bir kloz gönderin: kubra@theinsuredside.com
 
 ## Fonlar için
 
-Portföy kurucularınız için D&O, Siber ve Ticari Suistimal üzerine ücretsiz 45 dakikalık oturum.
-Ayrıca bir portföy şirketinin poliçesi ya da teklifleri için ücretsiz bağımsız inceleme.
+Portföy kurucularınız için D&O, Siber ve Ticari Suistimal üzerine 45 dakikalık çalışma oturumu.
+Ayrıca bir portföy şirketinin poliçesi ya da teklifleri için sigortalı tarafından bağımsız bir değerlendirme.
 
 Görüşelim: https://calendly.com/lfkubra/30min
 

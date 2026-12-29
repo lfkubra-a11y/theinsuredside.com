@@ -44,11 +44,11 @@ They do a similar job. The DE1 to DE5 clauses are another family of defects word
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-## Free check of your LEG clause
+## Talk through your LEG clause
 
-Send the defects clause from your CAR or EAR policy, with names and figures removed. You get written comments within 48 hours on what it covers and what it leaves with you. Free, no obligation.
+Bring the defects clause from your CAR or EAR policy, with names and figures removed, to a 30-minute introductory call. We go through what it covers and what it leaves with you. No placement, no sales.
 
-Send one clause for a free check: https://theinsuredside.com/policy-review/
+Send one clause for an introductory call: https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 

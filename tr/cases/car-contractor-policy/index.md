@@ -72,9 +72,9 @@ Devamını okuyun: https://theinsuredside.com/tr/guides/insurance-review-before-
 
 ## Bunu gerçek poliçenizde kontrol edelim mi?
 
-CAR poliçenizden tek bir klozu isimleri ve rakamları çıkararak gönderin, 48 saat içinde yazılı yorum alın. Ücretsiz, yükümlülük yok.
+CAR poliçenizden tek bir klozu isimleri ve rakamları çıkararak, sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesine getirin. Sigorta yerleştirme ve satış yok.
 
-Ücretsiz inceleme için tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
+Tanışma görüşmesi için tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
 Ya da 30 dakikalık görüşme ayarlayın: https://calendly.com/lfkubra/30min
 
 İletişim: kubra@theinsuredside.com

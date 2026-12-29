@@ -10,21 +10,21 @@ Dünya genelinde inşaat, altyapı ve enerji projeleri için bağımsız, alıc�
 
 Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
 
-Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. Ücretsiz ilk adım: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
+Bağımsızım: poliçe satmıyor, yerleştirme yapmıyor ve komisyon almıyorum. İlk adım: 30 dakikalık tanışma görüşmesi.
 
 ## Paketler: Benimle çalışmanın üç yolu.
 
-Tek bir klozla ücretsiz başlayın. Uyum incelemesi ana ücretli hizmettir. Atölye, bu yetkinliği şirket içinde kurmak isteyen ekipler içindir.
+Kısa bir tanışma görüşmesiyle başlayın. Uyum incelemesi ana ücretli hizmettir. Atölye, bu yetkinliği şirket içinde kurmak isteyen ekipler içindir.
 
-### Ücretsiz ön inceleme (Buradan başlayın · Ücretsiz)
+### Tanışma görüşmesi (Buradan başlayın)
 
-Poliçenizden, teklifinizden ya da sözleşmenizden isimleri ve rakamları çıkarılmış tek bir kloz. 48 saat içinde neyi karşıladığı, neyi size bıraktığı ve brokerınıza ne sormanız gerektiği hakkında yazılı not alırsınız. İsterseniz bunun yerine 30 dakikalık görüşme ayarlayın.
+Sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakika. Poliçenizden, teklifinizden ya da sözleşmenizden isimleri ve rakamları çıkarılmış tek bir klozu ya da tek bir sorunuzu getirin; neyi karşıladığını, neyi size bıraktığını ve brokerınıza ne sormanız gerektiğini birlikte konuşalım.
 
 - Tek kloz ya da tek soru
-- 48 saat içinde yazılı not
-- Yükümlülük yok, hesap açmak yok
+- 30 dakika, çevrim içi
+- Sigorta yerleştirme ve satış yok
 
-**Ücretsiz.** Tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
+**30 dakika.** Tanışma görüşmesi ayarlayın: https://theinsuredside.com/tr/policy-review/
 
 ### Poliçe ve sözleşme uyum incelemesi (Ana hizmet)
 
@@ -159,14 +159,14 @@ The Insured Side, dünya genelindeki inşaat, altyapı ve enerji projeleri için
 - **Kazancımız:** Asla komisyon değil. Ücretli her çalışma için sizinle önceden anlaşırız.
 - **Sunduğumuz:** İmzadan önce, sözleşmeniz ve kredi verenlerin şartlarıyla karşılaştırılmış, poliçe metni düzeyinde bulgular.
 
-## Ücretsiz ilk adım
+## İlk adım
 
-Küçük başlayalım: kısa bir görüşme ya da tek bir kloz.
+Kısa bir tanışma görüşmesiyle başlayalım.
 
-Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 dakikalık bir görüşmeyle ya da isimleri ve rakamları çıkarılmış tek bir klozla başlayın. Tam belgeler gerekirse kapsamı ve güvenli paylaşım yöntemini önce birlikte belirleriz.
+Sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesiyle başlayın; sigorta yerleştirme ve satış yoktur. İsterseniz öncesinde isimleri ve rakamları çıkarılmış tek bir kloz gönderin, görüşmede kendi metniniz üzerinden konuşalım. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. Tam belgeler gerekirse kapsamı ve güvenli paylaşım yöntemini önce birlikte belirleriz.
 
-01. **Konuşalım:** Proje, kredi verenler ve sigortanın durumu üzerine 30 dakikalık görüşme. Belge gerekmez.
-02. **Ya da tek bir kloz gönderin:** Emin olmadığınız tek bir kloz; isimler, taraflar ve rakamlar çıkarılmış olarak. O kloz için 48 saat içinde yazılı yorum.
+01. **Konuşalım:** Proje, kredi verenler ve sigortanın durumu üzerine 30 dakikalık tanışma görüşmesi. Belge gerekmez.
+02. **Tek bir kloz getirin:** İsterseniz emin olmadığınız tek bir klozu isimler, taraflar ve rakamlar çıkarılmış olarak önceden gönderin, görüşmede birlikte ele alalım.
 03. **Kapsamda anlaşalım:** Tam belgeler gerekirse, hiçbir şey gönderilmeden önce kapsamı, ücreti ve güvenli paylaşım yöntemini belirleriz.
 
 ## Branşlar
@@ -179,7 +179,7 @@ Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin. 30 d
 
 ## Nasıl çalışıyoruz
 
-1. **Ücretsiz ilk adım:** 30 dakikalık görüşme ya da isimleri çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+1. **Tanışma görüşmesi:** sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakika; isterseniz isimleri çıkarılmış tek bir kloz üzerinden.
 1. **Kapsamda anlaşalım:** tek seferlik dosya incelemesi veya kapanışa kadar danışmanlık; ücret ve güvenli belge paylaşım yöntemi önceden belirlenir.
 1. **İmzaya kadar sizin tarafınızda:** teminat kesinleşene kadar şartlar, poliçe metnine ilişkin sorular ve müzakere desteği; hasar olursa yine yanınızda.
 
@@ -209,9 +209,9 @@ Dünya genelinde. İnşaat ve enerji programları genellikle yerel bir sigortac�
 
 Proje sahipleri ve sponsorlar, EPC yüklenicileri, proje finansmanı ekipleri ve borçlular ile santral, enerji ve altyapı varlıkları işletenler; inşaattan işletmeye kadar.
 
-### Ücretsiz olan ne?
+### Nasıl başlıyoruz?
 
-30 dakikalık bir görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
+30 dakikalık bir tanışma görüşmesiyle. İsterseniz öncesinde isimleri ve rakamları çıkarılmış tek bir kloz gönderebilirsiniz. Lütfen ilk mesajınızda tam poliçe veya finansman dosyası göndermeyin.
 
 ### Ücretiniz nasıl belirleniyor?
 

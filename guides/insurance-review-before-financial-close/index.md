@@ -36,7 +36,7 @@ As soon as the draft insurance schedule and first broker quotes exist, ideally w
 
 ## Want this checked on your project?
 
-Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+Book a 30-minute introductory call with an independent expert from the insured's side. You can send one clause beforehand, with names and figures removed. No placement, no sales.
 
 Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
 Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

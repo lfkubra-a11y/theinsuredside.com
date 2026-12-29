@@ -29,14 +29,14 @@ Usually yes, because of the fire and serial defect concerns. Good fire protectio
 
 ### Can you review a BESS insurance programme?
 
-Yes. The Insured Side reviews construction and operational programmes for energy projects. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
+Yes. The Insured Side reviews construction and operational programmes for energy projects. The first step is a 30-minute introductory call with an independent expert from the insured's side, with no placement and no sales.
 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
 ## Want this checked on your project?
 
-Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+Book a 30-minute introductory call with an independent expert from the insured's side. You can send one clause beforehand, with names and figures removed. No placement, no sales.
 
 Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
 Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

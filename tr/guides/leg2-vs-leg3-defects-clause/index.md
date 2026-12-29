@@ -44,11 +44,11 @@ Benzer bir iş görürler. DE1 ile DE5 arası klozlar, çoğunlukla İngiltere i
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-## LEG klozunuzu ücretsiz inceleyelim
+## LEG klozunuzu birlikte konuşalım
 
-CAR ya da EAR poliçenizdeki kusur klozunu isimleri ve rakamları çıkararak gönderin. 48 saat içinde neyi karşıladığı ve neyi size bıraktığı hakkında yazılı yorum alırsınız. Ücretsiz, yükümlülük yok.
+CAR ya da EAR poliçenizdeki kusur klozunu isimleri ve rakamları çıkararak 30 dakikalık bir tanışma görüşmesine getirin. Neyi karşıladığını ve neyi size bıraktığını birlikte ele alalım. Sigorta yerleştirme ve satış yok.
 
-Ücretsiz inceleme için tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
+Tanışma görüşmesi için tek kloz gönderin: https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

@@ -10,11 +10,11 @@ A separate service from our construction and energy work: independent, buyer-sid
 - **CYBER (Cyber):** Retentions, waiting periods and social-engineering sub-limits.
 - **CRIME (Commercial Crime):** Employee dishonesty, fraud and funds-transfer losses.
 
-## Free one-clause review
+## One clause, one call
 
-Send one clause of your D&O, cyber or crime policy. Get written comments within 48 hours.
+Bring one clause of your D&O, cyber or crime policy to a short introductory call.
 
-Open to any company or founder, not only fund portfolios. Paste one clause from your policy or a quote, with names, parties and figures removed. Kubra reads it personally and replies in writing within 48 hours. Free, no obligation, and we sell no insurance.
+Open to any company or founder, not only fund portfolios. Send one clause from your policy or a quote, with names, parties and figures removed, and we talk it through on a 30-minute call. You speak with an independent expert from the insured's side, with no placement and no sales.
 
 Clauses people often send:
 
@@ -24,7 +24,7 @@ Clauses people often send:
 - Cover for fines and penalties, or the insured vs insured exclusion (D&O)
 
 Email one clause: kubra@theinsuredside.com
-How the free first look works: https://theinsuredside.com/policy-review/
+How the introductory call works: https://theinsuredside.com/policy-review/
 
 ## Sessions
 
@@ -33,8 +33,8 @@ How the free first look works: https://theinsuredside.com/policy-review/
 
 ## For funds
 
-A free 45-minute session for your portfolio founders on D&O, Cyber and Commercial Crime.
-Plus a free independent review of a portfolio company's policy or quotes.
+A 45-minute working session for your portfolio founders on D&O, Cyber and Commercial Crime.
+Plus an independent view, from the insured's side, on one portfolio company's policy or quotes.
 
 Talk it through: https://calendly.com/lfkubra/30min
 

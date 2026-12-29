@@ -23,7 +23,7 @@ Before financial close, before testing and commissioning starts, before a renewa
 
 ## How I work
 
-Every review is done by me personally. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed. Paid work is agreed upfront, with a fixed scope.
+Every review is done by me personally. The first step is a 30-minute introductory call, where you can bring one clause with names and figures removed. Paid work is agreed upfront, with a fixed scope.
 
 ## Areas I advise on
 

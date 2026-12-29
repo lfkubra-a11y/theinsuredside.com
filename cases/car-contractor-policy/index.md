@@ -72,9 +72,9 @@ Read more: https://theinsuredside.com/guides/insurance-review-before-financial-c
 
 ## Want this checked on your real policy?
 
-Send one clause from your CAR policy, with names and figures removed, and you get written comments within 48 hours. Free, no obligation.
+Bring one clause from your CAR policy, with names and figures removed, to a 30-minute introductory call with an independent expert from the insured's side. No placement, no sales.
 
-Send one clause for a free check: https://theinsuredside.com/policy-review/
+Send one clause for an introductory call: https://theinsuredside.com/policy-review/
 Or book a 30-minute call: https://calendly.com/lfkubra/30min
 
 Contact: kubra@theinsuredside.com

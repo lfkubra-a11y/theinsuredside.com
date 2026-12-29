@@ -27,16 +27,16 @@ Yalnızca sigortalı tarafı için çalışan ve komisyon almayan bağımsız bi
 
 Broker teminatı yerleştirir ve çoğu zaman kontrol eder, ama poliçeyi EPC sözleşmesi ve kredi veren ekiyle satır satır karşılaştırması nadiren istenir. Bağımsız inceleme yalnızca alıcı için ikinci bir okumadır.
 
-### İlk adımın maliyeti nedir?
+### Nasıl başlıyoruz?
 
-Ücretsizdir. The Insured Side 30 dakikalık ücretsiz görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum sunar. Ücretli işler baştan kararlaştırılır.
+Sigortalı tarafında çalışan bağımsız uzman Kübra Öztaş ile 30 dakikalık bir tanışma görüşmesiyle. İsterseniz öncesinde isimleri ve rakamları çıkarılmış tek bir kloz gönderebilirsiniz. Ücretli işler baştan kararlaştırılır.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
 ## Bunun projenizde kontrol edilmesini ister misiniz?
 
-İsimleri ve rakamları çıkarılmış tek bir kloz gönderin ya da 30 dakikalık görüşme ayarlayın. 48 saat içinde yazılı yorum, ücretsiz, yükümlülük yok.
+Sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesi ayarlayın. İsterseniz öncesinde isimleri ve rakamları çıkarılmış tek bir kloz gönderin. Sigorta yerleştirme ve satış yok.
 
 Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
 Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

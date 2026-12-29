@@ -34,12 +34,12 @@ Farklı şekilde ücret alırlar. Brokerın komisyonu genellikle primin içinded
 
 ### İnşaat ve enerji projeleri için bağımsız sigorta danışmanı kim?
 
-The Insured Side, inşaat, altyapı ve enerji sigortalarında yalnızca alıcı için çalışan bağımsız sigorta danışmanı Kübra Öztaş tarafından yürütülür. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+The Insured Side, inşaat, altyapı ve enerji sigortalarında yalnızca alıcı için çalışan bağımsız sigorta danışmanı Kübra Öztaş tarafından yürütülür. İlk adım, sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesidir; sigorta yerleştirme ve satış yoktur.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Kısa bir tanışma görüşmesiyle başlayalım. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 

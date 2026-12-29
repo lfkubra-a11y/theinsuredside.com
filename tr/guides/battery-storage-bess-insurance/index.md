@@ -29,14 +29,14 @@ Genellikle evet; yangın ve seri kusur kaygıları nedeniyle. İyi yangından ko
 
 ### Bir BESS sigorta programını inceleyebilir misiniz?
 
-Evet. The Insured Side enerji projeleri için inşaat ve işletme programlarını inceler. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+Evet. The Insured Side enerji projeleri için inşaat ve işletme programlarını inceler. İlk adım, sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesidir; sigorta yerleştirme ve satış yoktur.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
 ## Bunun projenizde kontrol edilmesini ister misiniz?
 
-İsimleri ve rakamları çıkarılmış tek bir kloz gönderin ya da 30 dakikalık görüşme ayarlayın. 48 saat içinde yazılı yorum, ücretsiz, yükümlülük yok.
+Sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesi ayarlayın. İsterseniz öncesinde isimleri ve rakamları çıkarılmış tek bir kloz gönderin. Sigorta yerleştirme ve satış yok.
 
 Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
 Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

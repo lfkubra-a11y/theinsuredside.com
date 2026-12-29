@@ -40,7 +40,7 @@ Hayır. Kredi verenlerin danışmanı programı kredi verenler için kontrol ede
 
 ## Bunun projenizde kontrol edilmesi mi gerekiyor?
 
-Bu, Finansal Kapanış Öncesi Sigorta İncelemesi'nin konusu: kredi verenlerin sigorta ekini, taslak poliçe metinlerini ve broker tekliflerini birbirleriyle ve piyasanın sunabileceğiyle karşılaştırırız; finansal kapanıştan önce önceliklendirilmiş açıklar, değişiklik önerileri ve brokerınıza sorulacak sorular listesini alırsınız. Tek dosyalık inceleme ya da kapanışa kadar destek olabilir. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz.
+Bu, Finansal Kapanış Öncesi Sigorta İncelemesi'nin konusu: kredi verenlerin sigorta ekini, taslak poliçe metinlerini ve broker tekliflerini birbirleriyle ve piyasanın sunabileceğiyle karşılaştırırız; finansal kapanıştan önce önceliklendirilmiş açıklar, değişiklik önerileri ve brokerınıza sorulacak sorular listesini alırsınız. Tek dosyalık inceleme ya da kapanışa kadar destek olabilir. İlk adım 30 dakikalık bir tanışma görüşmesi; isterseniz isimleri ve rakamları çıkarılmış tek bir klozu getirebilirsiniz.
 
 Finansal Kapanış Öncesi Sigorta İncelemesi: https://theinsuredside.com/tr/#pfc
 Projenizi konuşalım: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

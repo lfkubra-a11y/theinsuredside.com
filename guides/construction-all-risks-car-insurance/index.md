@@ -38,7 +38,7 @@ CAR is written for civil works such as buildings, roads and foundations. EAR is 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start with a short introductory call. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 

@@ -29,12 +29,12 @@ On large or financed projects owners often prefer an owner-controlled programme,
 
 ### Can you check our contractor's policy?
 
-Yes. The Insured Side reviews contractor-arranged policies for owners. The first step is free: a 30-minute call, or written comments within 48 hours on one clause with names and figures removed.
+Yes. The Insured Side reviews contractor-arranged policies for owners. The first step is a 30-minute introductory call with an independent expert from the insured's side, with no placement and no sales.
 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
-Want your own policy or quotes checked? Start small: a short call or one clause. https://theinsuredside.com/policy-review/
+Want your own policy or quotes checked? Start with a short introductory call. https://theinsuredside.com/policy-review/
 
 Contact: kubra@theinsuredside.com
 

@@ -27,16 +27,16 @@ An independent insurance consultant who works only for the buyer and takes no co
 
 A broker places the cover and often checks it, but is rarely asked to read it against the EPC contract and the lenders' schedule line by line. An independent review is a second reading for the buyer only.
 
-### What does the first step cost?
+### How do we start?
 
-Nothing. The Insured Side offers a free 30-minute call, or written comments within 48 hours on one clause with names and figures removed. Paid work is agreed upfront.
+With a 30-minute introductory call with Kubra Oztas, an independent expert from the insured's side. You can send one clause beforehand, with names and figures removed. Paid work is agreed upfront.
 
 
 *General information for insurance buyers, not advice on a specific policy. Policy wordings differ; always read your own.*
 
 ## Want this checked on your project?
 
-Send one clause with names and figures removed, or book a 30-minute call. Written comments within 48 hours, free, no obligation.
+Book a 30-minute introductory call with an independent expert from the insured's side. You can send one clause beforehand, with names and figures removed. No placement, no sales.
 
 Pre-Financial Close Insurance Review: https://theinsuredside.com/#pfc
 Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com

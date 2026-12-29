@@ -23,7 +23,7 @@ Finansman kapanışından önce, test ve devreye alma başlamadan önce, yenilem
 
 ## Nasıl çalışıyorum
 
-Her incelemeyi bizzat ben yapıyorum. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum. Ücretli işler kapsamı belli olarak baştan kararlaştırılır.
+Her incelemeyi bizzat ben yapıyorum. İlk adım 30 dakikalık bir tanışma görüşmesi; isterseniz isimleri ve rakamları çıkarılmış tek bir klozu getirebilirsiniz. Ücretli işler kapsamı belli olarak baştan kararlaştırılır.
 
 ## Danışmanlık verdiğim alanlar
 

@@ -10,21 +10,21 @@ I help construction, infrastructure and energy teams decide which insurance gaps
 
 Discuss your project: https://calendly.com/lfkubra/30min · kubra@theinsuredside.com
 
-Independent: I don't sell policies, place cover or take commission. Free first step: a 30-minute call, or one clause with names and figures removed.
+Independent: I don't sell policies, place cover or take commission. First step: a 30-minute introductory call.
 
 ## Packages: Three ways to work with me.
 
-Start free with one clause. The alignment review is the main paid service. The workshop is for teams that want to build the skill in house.
+Start with a short introductory call. The alignment review is the main paid service. The workshop is for teams that want to build the skill in house.
 
-### Free first look (Start here · Free)
+### Introductory call (Start here)
 
-One clause from your policy, quote or contract, with names and figures removed. You get a written note within 48 hours on what it covers, what it leaves with you and what to ask your broker. Or book a 30-minute call instead.
+30 minutes with an independent expert from the insured's side. Bring one clause from your policy, quote or contract, with names and figures removed, or one question, and we talk through what it covers, what it leaves with you and what to ask your broker.
 
 - One clause or one question
-- Written note within 48 hours
-- No obligation, no account
+- 30 minutes, online
+- No placement, no sales
 
-**Free.** Send one clause: https://theinsuredside.com/policy-review/
+**30 minutes.** Book an introductory call: https://theinsuredside.com/policy-review/
 
 ### Policy and contract alignment review (Main service)
 
@@ -159,14 +159,14 @@ The Insured Side is an independent insurance advisory for construction, infrastr
 - **We earn:** Never commission. Any paid work is agreed with you upfront.
 - **We deliver:** Wording-level findings, compared against your contract and your lenders' requirements, before you sign.
 
-## Free first step
+## First step
 
-Start small: a short call or one clause.
+Start with a short introductory call.
 
-Please do not send a full policy or financing file in your first message. Start with a 30-minute call, or send one clause with names and figures removed. If the full documents are needed, we agree the scope and a secure way to share them first.
+Start with a 30-minute introductory call with an independent expert from the insured's side, with no placement and no sales. You can send one clause beforehand, with names and figures removed, so we talk about your actual wording. Please do not send a full policy or financing file in your first message. If the full documents are needed, we agree the scope and a secure way to share them first.
 
-01. **Talk:** A 30-minute call about the project, the lenders and where the insurance stands. No documents needed.
-02. **Or send one clause:** One clause you are unsure about, with names, parties and figures removed. Written comments on that clause within 48 hours.
+01. **Talk:** A 30-minute introductory call about the project, the lenders and where the insurance stands. No documents needed.
+02. **Bring one clause:** If you like, send one clause you are unsure about beforehand, with names, parties and figures removed, and we talk it through on the call.
 03. **Agree the scope:** If full documents are needed, we agree the scope, the fee and a secure way to share them before anything is sent.
 
 ## Lines
@@ -179,7 +179,7 @@ Please do not send a full policy or financing file in your first message. Start 
 
 ## How we work
 
-1. **Free first step:** a 30-minute call, or one clause with names removed and written comments within 48 hours.
+1. **Introductory call:** 30 minutes with an independent expert from the insured's side, optionally about one clause with names removed.
 1. **Agree the scope:** a one-off file review or advisory through financial close, with the fee and a secure way to share documents agreed upfront.
 1. **On your side through signing:** requirements, wording questions and negotiation support until the cover is bound, and beside you if a claim follows.
 
@@ -209,9 +209,9 @@ Worldwide. Construction and energy programmes are usually placed through a local
 
 Project owners and sponsors, EPC contractors, project finance teams and lenders' borrowers, and operators of power, energy and infrastructure assets, from construction through to operations.
 
-### What is free?
+### How do we start?
 
-A 30-minute call, or written comments within 48 hours on one clause with names and figures removed. Please do not send a full policy or financing file in your first message.
+With a 30-minute introductory call. You can send one clause beforehand, with names and figures removed. Please do not send a full policy or financing file in your first message.
 
 ### How are you paid?
 

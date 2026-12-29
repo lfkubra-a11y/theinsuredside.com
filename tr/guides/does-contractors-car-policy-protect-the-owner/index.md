@@ -29,12 +29,12 @@ Büyük ya da finanse edilen projelerde işverenler çoğu zaman işveren kontro
 
 ### Yüklenicimizin poliçesini kontrol edebilir misiniz?
 
-Evet. The Insured Side yüklenicinin yaptırdığı poliçeleri işveren için inceler. İlk adım ücretsiz: 30 dakikalık görüşme ya da isimleri ve rakamları çıkarılmış tek bir kloz için 48 saat içinde yazılı yorum.
+Evet. The Insured Side yüklenicinin yaptırdığı poliçeleri işveren için inceler. İlk adım, sigortalı tarafında çalışan bağımsız bir uzmanla 30 dakikalık tanışma görüşmesidir; sigorta yerleştirme ve satış yoktur.
 
 
 *Sigorta alıcıları için genel bilgidir, belirli bir poliçe hakkında tavsiye değildir. Poliçe metinleri farklılık gösterir; her zaman kendi poliçenizi okuyun.*
 
-Kendi poliçeniz veya teklifleriniz incelensin mi? Küçük başlayalım: kısa bir görüşme ya da tek bir kloz. https://theinsuredside.com/tr/policy-review/
+Kendi poliçeniz veya teklifleriniz incelensin mi? Kısa bir tanışma görüşmesiyle başlayalım. https://theinsuredside.com/tr/policy-review/
 
 İletişim: kubra@theinsuredside.com
 
